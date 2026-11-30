@@ -3,6 +3,7 @@
 import { trackLead } from "@/lib/ads";
 
 import { useEffect, useRef, useState } from "react";
+import { LocalMarketingLinks } from "@/components/LocalWebLinks";
 import { ArrowRight, Search, MousePointerClick, BarChart3, RefreshCw, Target, Zap, TrendingUp, Rocket, ArrowUpRight, Send } from "lucide-react";
 
 export default function AdwordsPage() {
@@ -13,6 +14,7 @@ export default function AdwordsPage() {
       <HowWeWork />
       <Testimonial />
       <ReadyToGrow />
+      <LocalMarketingLinks title="Google Ads for businesses near us" copy="We are based in Mount Eliza and manage Google Ads as part of digital marketing for businesses across Frankston, the Mornington Peninsula, Dandenong and Melbourne's south east, with campaign setup, conversion tracking and ongoing optimisation." />
       <ContactSection />
     </>
   );

@@ -4,6 +4,7 @@ import { trackLead } from "@/lib/ads";
 
 import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
+import { LocalMarketingLinks } from "@/components/LocalWebLinks";
 import { ArrowRight, Instagram, Users, BarChart3, Calendar, Search, Target, Zap, Rocket, ArrowUpRight, Send } from "lucide-react";
 import Image from "next/image";
 
@@ -18,6 +19,7 @@ export default function SocialMediaPage() {
       <HowWeWork />
       <Testimonial />
       <ReadyToGrow />
+      <LocalMarketingLinks title="Social media for businesses near us" copy="We are based in Mount Eliza and plan social media as part of digital marketing for businesses across Frankston, the Mornington Peninsula, Dandenong and Melbourne's south east, alongside their website and Google presence." />
       <ContactSection />
     </>
   );

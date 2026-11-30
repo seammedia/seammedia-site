@@ -66,3 +66,22 @@ export function AlliedLocalSeoLinks({ title }: { title: string }) {
     />
   );
 }
+
+// Digital marketing strip for the national service pages (added 30 Nov 2026, seo-loop-seam, money search
+// "digital marketing frankston", owner /frankston). /adwords and /social-media linked no suburb hub, so the owners of
+// the "digital marketing (agency) <suburb>" searches got nothing from them. Frankston leads because it was worked that day.
+export function LocalMarketingLinks({ title, copy }: { title: string; copy: string }) {
+  return (
+    <LocalWebLinks
+      eyebrow="Where we work"
+      title={title}
+      copy={copy}
+      links={[
+        { href: "/frankston", label: "Digital marketing in Frankston" },
+        { href: "/mount-eliza", label: "Digital marketing agency in Mount Eliza" },
+        { href: "/mornington", label: "Digital marketing on the Mornington Peninsula" },
+        { href: "/dandenong", label: "Digital marketing agency in Dandenong" },
+      ]}
+    />
+  );
+}
