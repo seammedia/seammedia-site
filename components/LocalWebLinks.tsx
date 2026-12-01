@@ -34,10 +34,11 @@ export default function LocalWebLinks({ eyebrow, title, copy, links }: {
 // 21 Nov 2026 (money search "seo cranbourne"): also on /landscaper-marketing and /roofer-marketing.
 // 24 Nov 2026 (money search "seo mornington peninsula"): AlliedLocalSeoLinks on /ndis-marketing and /allied-health-marketing.
 // 26 Nov 2026 (money search "seo frankston"): also on /google-ads-management and /tradie-websites.
+// 1 Dec 2026 (money search "seo mornington peninsula"): peninsula anchor now uses the search; also on /construction-marketing.
 export const localSeoLinks = [
   { href: "/dandenong/seo", label: "SEO in Dandenong" },
   { href: "/frankston/seo", label: "SEO in Frankston" },
-  { href: "/mornington/seo", label: "SEO in Mornington and the peninsula" },
+  { href: "/mornington/seo", label: "SEO on the Mornington Peninsula" },
   { href: "/cranbourne", label: "SEO in Cranbourne" },
   { href: "/case-studies/the-south-east-fencer", label: "The South East Fencer case study" },
 ];
