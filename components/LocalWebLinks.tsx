@@ -35,10 +35,12 @@ export default function LocalWebLinks({ eyebrow, title, copy, links }: {
 // 24 Nov 2026 (money search "seo mornington peninsula"): AlliedLocalSeoLinks on /ndis-marketing and /allied-health-marketing.
 // 26 Nov 2026 (money search "seo frankston"): also on /google-ads-management and /tradie-websites.
 // 1 Dec 2026 (money search "seo mornington peninsula"): peninsula anchor now uses the search; also on /construction-marketing.
+// 2 Dec 2026 (money search "seo mount eliza"): "SEO in Mount Eliza" added to the strip.
 export const localSeoLinks = [
   { href: "/dandenong/seo", label: "SEO in Dandenong" },
   { href: "/frankston/seo", label: "SEO in Frankston" },
   { href: "/mornington/seo", label: "SEO on the Mornington Peninsula" },
+  { href: "/mount-eliza/seo", label: "SEO in Mount Eliza" },
   { href: "/cranbourne", label: "SEO in Cranbourne" },
   { href: "/case-studies/the-south-east-fencer", label: "The South East Fencer case study" },
 ];
@@ -48,7 +50,7 @@ export function LocalSeoLinks({ title = "Local SEO for trades near us" }: { titl
     <LocalWebLinks
       eyebrow="Local SEO"
       title={title}
-      copy="We are based in Mount Eliza and do local SEO for businesses across Dandenong, Frankston, Cranbourne, the Mornington Peninsula and Melbourne's south east, including The South East Fencer in the Frankston area."
+      copy="We are based in Mount Eliza and do local SEO for businesses across Dandenong, Frankston, Cranbourne, Mount Eliza, the Mornington Peninsula and Melbourne's south east, including The South East Fencer in the Frankston area."
       links={localSeoLinks}
     />
   );
