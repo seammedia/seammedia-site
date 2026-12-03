@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { caseStudies } from "@/lib/case-studies";
 import { createMetadata } from "@/lib/seo";
+import { LocalSeoLinks } from "@/components/LocalWebLinks";
 
 export const metadata = createMetadata({ title: "Case Studies | Seam Media", description: "Explore Seam Media’s case studies in SEO, Google Ads and ecommerce. See A$4.77M in Shopify sales for an ecommerce business, The South East Fencer’s search growth and The Florist Client’s sales and local results.", path: "/case-studies" });
 
@@ -37,6 +38,7 @@ export default function CaseStudiesPage() {
           ))}
         </div>
       </section>
+      <LocalSeoLinks title="Local SEO across Frankston and the south east" lead={{ href: "/frankston/seo", label: "SEO in Frankston" }} />
       <section className="px-6 py-20 text-center"><h2 className="text-3xl font-bold sm:text-4xl">What could growth look like for your business?</h2><p className="mx-auto mb-8 mt-5 max-w-xl text-gray-600">Let’s talk about your goals and where SEO, advertising or a better website could help.</p><Link href="/contact" className="inline-flex rounded-full bg-black px-7 py-4 font-semibold text-white">Talk to Seam Media</Link></section>
     </>
   );

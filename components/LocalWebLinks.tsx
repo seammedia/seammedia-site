@@ -45,13 +45,20 @@ export const localSeoLinks = [
   { href: "/case-studies/the-south-east-fencer", label: "The South East Fencer case study" },
 ];
 
-export function LocalSeoLinks({ title = "Local SEO for trades near us" }: { title?: string }) {
+// 3 Dec 2026 (money search "seo frankston"): optional lead link, so a page can put one suburb owner first with its
+// own anchor (used on /about, /why-seam and /case-studies, which linked no suburb SEO page before).
+export function LocalSeoLinks({ title = "Local SEO for trades near us", eyebrow = "Local SEO", lead }: {
+  title?: string;
+  eyebrow?: string;
+  lead?: { href: string; label: string };
+}) {
+  const links = lead ? [lead, ...localSeoLinks.filter(link => link.href !== lead.href)] : localSeoLinks;
   return (
     <LocalWebLinks
-      eyebrow="Local SEO"
+      eyebrow={eyebrow}
       title={title}
       copy="We are based in Mount Eliza and do local SEO for businesses across Dandenong, Frankston, Cranbourne, Mount Eliza, the Mornington Peninsula and Melbourne's south east, including The South East Fencer in the Frankston area."
-      links={localSeoLinks}
+      links={links}
     />
   );
 }

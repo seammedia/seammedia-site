@@ -2,6 +2,7 @@ import { createMetadata } from "@/lib/seo";
 import Section from "@/components/ui/Section";
 import Button from "@/components/ui/Button";
 import Link from "next/link";
+import { LocalSeoLinks } from "@/components/LocalWebLinks";
 
 export const metadata = createMetadata({
   title: "About | Seam Media",
@@ -110,6 +111,8 @@ export default function AboutPage() {
           ))}
         </div>
       </Section>
+
+      <LocalSeoLinks eyebrow="Where we work" title="Local SEO from our Mount Eliza base" lead={{ href: "/frankston/seo", label: "SEO company in Frankston" }} />
 
       {/* CTA Section */}
       <Section background="pink">
