@@ -39,6 +39,7 @@ const psychologyBoard = { title: "Psychology Board of Australia: guidelines and 
 const googleSpam = { title: "Google: spam policies for web search", url: "https://developers.google.com/search/docs/essentials/spam-policies" };
 const podiatryBoard = { title: "Podiatry Board of Australia", url: "https://www.podiatryboard.gov.au/" };
 const essa = { title: "Exercise and Sports Science Australia", url: "https://www.essa.org.au/" };
+const otBoard = { title: "Occupational Therapy Board of Australia: codes and guidelines", url: "https://www.occupationaltherapyboard.gov.au/Codes-Guidelines.aspx" };
 
 export const guideQueue: ScheduledGuide[] = [
   {
@@ -2507,6 +2508,317 @@ export const guideQueue: ScheduledGuide[] = [
       ],
       sources: [googleLocal, googleServiceArea, googleReviews, googleReviewPolicy, metaLocations, googleHelpful],
       links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-08",
+    category: "NDIS & allied health",
+    excerpt: "Mobile OT marketing on the Mornington Peninsula: be clear about the towns you visit, keep a Google profile without a shopfront, make referrals easy for coordinators and aged care, follow Ahpra's advertising rules and track where clients come from.",
+    guide: {
+      title: "Mobile OT marketing on the Mornington Peninsula: reaching families, coordinators and aged care",
+      path: "/blog/mobile-ot-marketing-mornington-peninsula",
+      description: "Mobile OT marketing on the Mornington Peninsula: service areas, a Google profile without a clinic, referral pages, Ahpra rules and tracking.",
+      published: "2026-12-08", modified: "2026-12-08",
+      intro: [
+        "A mobile occupational therapy practice on the Mornington Peninsula doesn't wait for people to walk in. It goes to homes, schools, aged care residences and workplaces from Frankston to Rosebud and Hastings. That changes how marketing works. Most new clients arrive through a support coordinator, a GP, an aged care provider or a family recommendation, and almost all of them check you on Google before they call.",
+        "This guide covers how a mobile OT practice can be easy to find and easy to refer to across the peninsula, while staying within the rules that apply to registered health practitioners.",
+      ],
+      sections: [
+        { title: "Say exactly where you travel", paragraphs: [
+          "Distance matters more on the peninsula than in most parts of Melbourne. A trip from Mornington to Rye or Flinders takes a big part of a morning, so families and coordinators want to know straight away whether you can reach them and how long the wait is.",
+          "List the towns you visit regularly, such as Frankston, Langwarrin, Mornington, Mount Martha, Dromana, Rosebud, Hastings and Somerville, and say where your range stops. If some services only run in part of the region, such as home modification assessments across the whole peninsula but paediatric sessions only near Mornington, say so on each service page.",
+        ], checklist: ["Towns you visit, listed on each service page.", "Where your range stops, stated plainly.", "Current wait times, updated when they change."] },
+        { title: "Set up Google properly without a clinic", paragraphs: [
+          "Google lets businesses that visit customers hide their address and set a service area instead, so a mobile practice can still have a Google Business Profile. Choose the category that best describes the practice, list each service you offer and set the service area to the towns you really cover.",
+          "Google says local results depend mainly on relevance, distance and prominence. A complete profile helps with relevance, and genuine reviews and activity help with prominence. Add photos of your team, your car and the equipment you bring, never clients, and keep hours and contact details current.",
+        ], checklist: ["Address hidden, service area set to real towns.", "Every service listed in the profile.", "Team and equipment photos, no client photos."] },
+        { title: "Give each type of work its own page", paragraphs: [
+          "People search for the problem, not the profession. A family might search \"OT for kids Mornington\", an aged care manager \"home modifications assessment Frankston\" and a participant \"NDIS occupational therapist Rosebud\". One general services page can't answer all of those well.",
+          "Write a page for each main area, such as paediatrics, NDIS functional capacity assessments, home modifications and equipment, aged care and driving assessments if you offer them. Explain who it is for, what happens at the first visit, what reports you provide and how funding works, whether through the NDIS, aged care packages, Medicare referrals or private fees.",
+        ] },
+        { title: "Make referrals easy for coordinators and aged care", paragraphs: [
+          "Support coordinators, plan managers, discharge planners and aged care staff refer to the OTs who make their job easy. Give them a referral page with a short form, the information you need, current availability by area and a named person who answers.",
+          "Reply to every referral quickly, including when you can't take it. A coordinator who hears \"we can't reach Sorrento until February\" on the same day is more likely to send the next one.",
+          "Our guide to occupational therapy marketing in Frankston covers clinic-based referral relationships in more detail.",
+        ], checklist: ["A referral page with a named contact.", "Availability by area, kept current.", "Same-day replies, even when the answer is no."], links: [{ title: "Occupational therapy marketing in Frankston", path: "/blog/occupational-therapy-marketing-frankston" }] },
+        { title: "Follow the advertising rules for OTs", paragraphs: [
+          "Occupational therapists are registered through Ahpra and the Occupational Therapy Board of Australia, so the advertising rules for regulated health services apply to your website, Google profile and social media. Ahpra's guidelines rule out misleading claims, offers that encourage unnecessary services and testimonials about clinical care in your advertising.",
+          "In practice, describe what you do and who it helps in plain terms, avoid words like \"best\" or promises of outcomes, and get written consent before using any client's image or story. If you work with NDIS participants, the NDIS Code of Conduct also applies.",
+        ] },
+        { title: "Track where clients come from", paragraphs: [
+          "Ask every new client or referrer how they found you and record it: coordinator, GP, aged care provider, Google, a family recommendation. Note the town too. After a few months you will see which relationships and which parts of the peninsula are worth more of your time.",
+          "If you run Google Ads, keep them to the services and towns you can actually reach this month, and pause them when the waitlist is full. Google's personalised advertising policy limits targeting people based on health, so match what people search instead.",
+          "Seam Media works with health practices across the peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses show up on Google, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+      ],
+      sources: [googleServiceArea, googleLocal, otBoard, ahpraGuidelines, ndisCode, googlePersonalisedAds],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-09",
+    category: "Trades",
+    excerpt: "SEO for plumbers in Carrum Downs: a Google Business Profile set up for Frankston's north, a page for each plumbing job, real area pages, reviews, local listings and tracking calls, not rankings.",
+    guide: {
+      title: "SEO for plumbers in Carrum Downs: getting found across Frankston's north",
+      path: "/blog/seo-plumbers-carrum-downs",
+      description: "SEO for plumbers in Carrum Downs: Google profile, a page per plumbing job, real area pages, reviews, local listings and call tracking.",
+      published: "2026-12-09", modified: "2026-12-09",
+      intro: [
+        "Carrum Downs sits between Frankston, Seaford, Skye and Patterson Lakes, with family homes on one side of town and a large industrial area on the other. That gives a plumber two quite different kinds of work close together: urgent household jobs like blocked drains and hot water, and commercial maintenance for factories and warehouses. People searching for either want someone nearby who can come soon.",
+        "This guide covers the SEO that gets a plumber found for those searches across Carrum Downs and Frankston's north, and how to tell whether it is bringing calls.",
+      ],
+      sections: [
+        { title: "Set your Google Business Profile up for the area", paragraphs: [
+          "For searches like \"plumber Carrum Downs\" or \"blocked drain Skye\", Google shows map results first. Google says local results depend mainly on relevance, distance and prominence. Pick the primary category that fits, list every service you offer and set your service area to the suburbs you actually want, such as Carrum Downs, Skye, Sandhurst, Seaford, Langwarrin and Frankston.",
+          "If you work from home, hide your address and use the service area instead. Keep the business name exactly as it appears on your van and invoices, because adding suburbs or keywords to the name breaks Google's guidelines.",
+        ], checklist: ["Correct primary category and full service list.", "Service area set to the suburbs you want.", "Business name exactly as you trade."] },
+        { title: "Give each plumbing job its own page", paragraphs: [
+          "Blocked drains, hot water, burst pipes, gas fitting and leak detection are different searches from different people in different situations. A page for each lets you explain what you do, how quickly you can attend in Frankston's north and what affects the cost.",
+          "If you do commercial work in the Carrum Downs industrial area, give it its own page too. Factory and warehouse managers look for different things from homeowners: maintenance agreements, after-hours availability, licence and insurance details and examples of similar sites.",
+          "Our guide to SEO for plumbers covers the service page basics in more depth.",
+        ], checklist: ["One page per high-value plumbing job.", "A separate page for commercial and industrial work.", "Attendance times and what affects cost on each page."], links: [{ title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }] },
+        { title: "Write area pages that say something real", paragraphs: [
+          "A page for Carrum Downs and the suburbs around it can help, but only if it says something a copy for another suburb wouldn't. Mention the jobs you do most there, the types of homes and sites you see, and recent work in the area, with photos and the customer's permission.",
+          "Avoid making dozens of near-identical suburb pages with the name swapped. Google's spam policies treat pages made only to rank for place names as doorway pages, and they rarely help.",
+        ] },
+        { title: "Get reviews and local listings working for you", paragraphs: [
+          "Ask every customer for a Google review after the job, with a direct link sent by text. Google doesn't allow offering anything in return or only asking customers you expect to be happy, so ask everyone. Reply to each review calmly, and mention the job type where it is natural.",
+          "Keep your business name, phone number and address the same on your website, your Google profile and the directories customers use, such as hipages, Oneflare and Yellow Pages. Local suppliers, builders and property managers you work with can link to your site too, which helps more than any bulk directory package.",
+        ], checklist: ["A review request after every job.", "Consistent name, number and address everywhere.", "Links from businesses you already work with."] },
+        { title: "Make the website easy to use on a phone", paragraphs: [
+          "Urgent plumbing searches happen on phones, often in a hurry. Put a tap-to-call number at the top of every page, keep the quote form to a few fields and make sure the site loads quickly on mobile data. Show your licence details and the areas you cover where people can see them without scrolling far.",
+          "Give each page a clear title that names the job and area, as Google's SEO starter guide recommends. That helps Google and the person reading the results understand what the page is about.",
+        ] },
+        { title: "Measure calls, not just rankings", paragraphs: [
+          "Rankings change from street to street, so a single report can mislead. Track calls from your Google profile and website, completed forms and the searches in Search Console that bring visitors. If you run Google Ads, count calls as conversions so you can compare paid and free enquiries.",
+          "Seam Media helps plumbers across Frankston and the south-east get found. Our page on SEO in Frankston explains how we work with local businesses, and our plumber marketing page covers local SEO, Google Maps and Google Ads for plumbers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
+      ],
+      sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviewPolicy, googleSpam, googleSeoStarter, googleCalls],
+      links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, fencerLink, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-10",
+    category: "NDIS & allied health",
+    excerpt: "Marketing for psychologists in Frankston: a calm, clear website, an accurate Google profile, information on fees and referrals, GP relationships, Ahpra's advertising rules and careful use of ads.",
+    guide: {
+      title: "Marketing for psychologists in Frankston: being easy to find and choose",
+      path: "/blog/marketing-psychologists-frankston",
+      description: "Marketing for psychologists in Frankston: a clear website, Google profile, fees and referrals explained, GP relationships, Ahpra rules and careful ads.",
+      published: "2026-12-10", modified: "2026-12-10",
+      intro: [
+        "Choosing a psychologist is a personal decision, and people often put it off. When someone in Frankston, Seaford or Langwarrin finally searches for help, they usually look at a few practices, read about the psychologists and check practical things: availability, fees, whether they need a referral and whether telehealth is an option. The practice that answers those questions clearly and calmly is often the one they contact.",
+        "This guide covers how a psychology practice in Frankston can be easy to find and easy to choose, within the rules that apply to registered health practitioners.",
+      ],
+      sections: [
+        { title: "Answer the practical questions first", paragraphs: [
+          "Many people delay booking because they're unsure about the process. Put the answers on your website where they're easy to find: current wait times, session fees, how rebates and referrals work at your practice, whether you see children, couples or adults, and whether sessions are in person, by telehealth or both.",
+          "Keep it honest and current. If a psychologist has closed their books, say so and point people to someone who has availability. A dated note on availability saves calls for both sides.",
+        ], checklist: ["Wait times and availability, kept current.", "Fees and how referrals work at your practice.", "In person, telehealth or both, stated clearly."] },
+        { title: "Introduce each psychologist properly", paragraphs: [
+          "People want to know who they will be talking to. Give each psychologist a page or profile with a photo, their registration type, the areas they work with, such as anxiety, trauma or adolescents, and the approaches they use, in plain words.",
+          "A short, warm introduction does more than a list of qualifications. Keep it factual, and avoid claims that one psychologist is better than another or that a treatment will work for everyone.",
+        ] },
+        { title: "Keep your Google profile accurate", paragraphs: [
+          "Searches like \"psychologist Frankston\" show map results first. Fill in the primary category, the services you offer, accurate hours and your address, and make sure the details match your website. Google says local results depend mainly on relevance, distance and prominence, so a complete profile and genuine activity both help.",
+          "Reviews are a sensitive area for psychologists. Ahpra's advertising guidelines restrict the use of testimonials about clinical care in advertising, and confidentiality matters when replying to any review. Reply in general terms, never confirm that the reviewer is a client, and invite them to contact the practice directly.",
+        ], checklist: ["Category, services, hours and address complete.", "Details matching your website.", "Review replies that never confirm someone is a client."] },
+        { title: "Build relationships with referrers", paragraphs: [
+          "GPs, schools, community health services and other allied health practices in the Frankston area are a major source of new clients. Make referring easy: a page for referrers explaining how to refer, what you need, current availability by psychologist and who to contact.",
+          "Keep referrers updated when a psychologist opens or closes their books. A short email to local GP practices each quarter is often enough.",
+          "Our guide to marketing for psychologists in Dandenong covers referral relationships and multilingual information in more detail.",
+        ], links: [{ title: "Marketing for psychologists in Dandenong", path: "/blog/marketing-psychologists-dandenong" }] },
+        { title: "Follow Ahpra's advertising rules", paragraphs: [
+          "Psychologists are registered through Ahpra and the Psychology Board of Australia, so the advertising rules for regulated health services apply to your website, Google profile, social media and ads. That rules out misleading claims, guarantees of outcomes, offers that encourage unnecessary sessions and testimonials about clinical care.",
+          "Write in a calm, factual tone. Describe what you help with, how sessions work and how to book. That reads well to someone who is anxious about reaching out, and it stays inside the rules.",
+        ] },
+        { title: "Use ads carefully and measure enquiries", paragraphs: [
+          "Google Ads can help when you have availability, especially for specific services such as adolescent or couples therapy. Google's personalised advertising policy restricts targeting people based on health conditions, so use search ads that match what people type, keep the wording factual and pause ads when books are closed.",
+          "Ask every new client how they found you, and record it: GP, Google, a friend, another health practice. After a few months, you will know where to spend your time.",
+          "Seam Media works with health practices in Frankston and across the south-east. Our page on digital marketing in Frankston explains how we help local businesses, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+      ],
+      sources: [psychologyBoard, ahpraGuidelines, ahpraAdvertising, googleLocal, googlePersonalisedAds, googleHealthAds],
+      links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-11",
+    category: "Trades",
+    excerpt: "Google Ads for roofers in Mornington: separate campaigns for leak calls and planned re-roofs, tight local targeting, ad scheduling, negative keywords, call tracking and budgets that follow the weather.",
+    guide: {
+      title: "Google Ads for roofers in Mornington: storm calls, re-roofs and local targeting",
+      path: "/blog/google-ads-roofers-mornington",
+      description: "Google Ads for roofers in Mornington: leak and re-roof campaigns, local targeting, scheduling, negative keywords, call tracking and weather budgets.",
+      published: "2026-12-11", modified: "2026-12-11",
+      intro: [
+        "Roofing work around Mornington comes in two very different shapes. After a storm, people with water coming through the ceiling search on their phone and call the first roofer who answers. The rest of the year, homeowners with older tile or tin roofs research re-roofs and restorations over weeks before asking for quotes. Google Ads can win both, but not with the same campaign.",
+        "This guide covers how a roofer can set up Google Ads around Mornington and the peninsula so the budget goes to the jobs worth having.",
+      ],
+      sections: [
+        { title: "Split urgent and planned work", paragraphs: [
+          "Leak repairs and storm damage are urgent searches with short decisions. Re-roofs, restorations, guttering and roof painting are planned jobs with a higher value and a longer decision. Put them in separate campaigns, or at least separate ad groups, so each has its own budget, keywords, ads and landing page.",
+          "That lets you spend more on the jobs that matter. A full re-roof is worth far more than a few replaced tiles, so it can justify a higher bid, while leak calls can be turned up when the weather turns.",
+        ], checklist: ["A campaign or ad group for leaks and storm repairs.", "Another for re-roofs and restorations.", "A landing page that matches each one."] },
+        { title: "Target the area you can reach quickly", paragraphs: [
+          "Set your location targeting to the suburbs you want, such as Mornington, Mount Martha, Mount Eliza, Dromana and Frankston, or a radius around your base. Google Ads lets you target people in or regularly in your locations rather than people who have only shown interest in them, which avoids paying for clicks from far away.",
+          "If a storm hits one part of the peninsula, you can add a bid adjustment for that area for a few days rather than raising the whole budget.",
+        ] },
+        { title: "Choose keywords and block the wrong ones", paragraphs: [
+          "Start with searches that name the job and place: \"roof leak repair Mornington\", \"roof restoration Mount Martha\", \"re-roofing Mornington Peninsula\". Use phrase or exact match for the main keywords so Google doesn't stretch them to loosely related searches.",
+          "Check the search terms report every week. Add negative keywords for searches you don't want, such as roofing jobs, courses, DIY, materials or suburbs you don't cover. Over a few weeks, the wasted spend falls a long way.",
+        ], checklist: ["Job plus place keywords on phrase or exact match.", "Search terms report checked weekly.", "Negatives for jobs, DIY, materials and far suburbs."] },
+        { title: "Run ads when you can answer", paragraphs: [
+          "An urgent leak call that goes to voicemail is usually lost to the next roofer. Use ad scheduling so leak and storm ads run when someone can answer, and lower bids or pause them outside those hours. Planned-work ads can run more widely, because people researching re-roofs often fill in a form at night.",
+          "Send ads to a page about that job, not your homepage. The page should show the phone number at the top, photos of your own roofs, the suburbs you cover, your licence or registration details where they apply and a short quote form.",
+        ], links: [{ title: "SEO for roofers in Frankston", path: "/blog/seo-roofers-frankston" }] },
+        { title: "Track calls and quotes, not clicks", paragraphs: [
+          "Set up call tracking so Google Ads records calls from ads and from the website as conversions, along with completed quote forms. Without it, the account optimises for clicks, and clicks don't pay the bills.",
+          "Once a month, compare the calls and forms against the jobs you quoted and won. If re-roof enquiries are converting and leak calls aren't, move budget toward re-roofs, and the other way around after a storm season.",
+        ], checklist: ["Calls from ads counted as conversions.", "Quote forms tracked.", "Monthly check of enquiries against jobs won."] },
+        { title: "Let the budget follow the weather and your calendar", paragraphs: [
+          "Roofing demand jumps after storms and quietens in long dry spells. Keep a steady base budget for planned work, raise leak campaigns when storms are forecast and lower them when your crews are booked out. Paying for enquiries you can't take on wastes money and annoys people.",
+          "Seam Media runs Google Ads for trades across the peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses get found, our Google Ads management page covers how we run accounts, and our roofer marketing page includes an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
+      ],
+      sources: [googleLocationTargeting, googleMatchTypes, googleSearchTerms, googleNegatives, googleAdSchedule, googleCalls],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-12",
+    category: "NDIS & allied health",
+    excerpt: "Website for allied health clinics in Dandenong: what clients and referrers check first, a page per service and practitioner, fees and funding explained, accessibility, clear language, the right advertising rules for each profession and online booking.",
+    guide: {
+      title: "Website for allied health clinics in Dandenong: what clients and referrers check",
+      path: "/blog/website-allied-health-dandenong",
+      description: "Website for allied health clinics in Dandenong: services, practitioners, fees and funding, accessibility, plain language, advertising rules and booking.",
+      published: "2026-12-12", modified: "2026-12-12",
+      intro: [
+        "An allied health clinic in Dandenong serves a very culturally diverse community. Clients may be reading in their second or third language, using a phone with limited data or checking the site on behalf of a parent. GPs, support coordinators and plan managers referring to you want to know quickly whether you can help and how soon. A clinic website that answers those questions simply usually turns more visits into bookings than a bigger, fancier one.",
+        "This guide covers what clients and referrers look for on an allied health clinic's website, and the rules to keep in mind when writing it.",
+      ],
+      sections: [
+        { title: "Answer the first questions on the homepage", paragraphs: [
+          "Most visitors want the same few things: what you treat, who works there, where you are, whether you have availability, what it costs and how to book. Put those near the top of the homepage, with a clear booking button and a tap-to-call number on mobile.",
+          "Say which suburbs you mainly see clients from, such as Dandenong, Noble Park, Springvale, Keysborough and Doveton, and whether you offer home visits or telehealth.",
+        ], checklist: ["Services, location and booking visible without scrolling far.", "Tap-to-call number on mobile.", "Home visits and telehealth stated clearly."] },
+        { title: "A page for each service and practitioner", paragraphs: [
+          "Physiotherapy, occupational therapy, speech pathology, dietetics and exercise physiology are different searches. Give each service its own page explaining who it helps, what happens at the first appointment and how long sessions run.",
+          "Give each practitioner a short profile with a photo, the areas they work in and the languages they speak. Languages matter in Dandenong: a page that says a practitioner speaks Vietnamese, Dari or Khmer can be the reason a family chooses you.",
+          "Our guide to physio marketing in Dandenong covers the Google and referral side for physiotherapists in more depth.",
+        ], links: [{ title: "Physio marketing in Dandenong", path: "/blog/physio-marketing-dandenong" }] },
+        { title: "Explain fees and funding plainly", paragraphs: [
+          "Funding is often the deciding question. Explain which pathways you work with, such as private fees, private health, Medicare referrals, the NDIS, aged care packages or WorkSafe and TAC, and what the client needs to bring. If you are a registered NDIS provider, say so, and say which plan management types you accept.",
+          "Publish standard fees or a clear range where you can. Referrers and families appreciate not having to call to find out.",
+        ], checklist: ["Funding pathways listed in plain words.", "NDIS registration and plan types stated.", "Standard fees or ranges published."] },
+        { title: "Write clearly and make the site accessible", paragraphs: [
+          "Use short sentences, everyday words and headings that say what the section is about. Avoid clinical jargon on pages meant for clients. If many of your clients speak another language, consider a short page in that language covering the basics: services, fees, how to book and whether an interpreter can be arranged.",
+          "Follow the main points of the Web Content Accessibility Guidelines: readable text sizes, good colour contrast, alt text on images, forms that work with a keyboard and screen reader, and pages that load quickly on a phone.",
+        ] },
+        { title: "Apply the right advertising rules for each profession", paragraphs: [
+          "A clinic website often covers professions with different rules. Physiotherapists, occupational therapists and podiatrists are registered through Ahpra, and Ahpra's advertising guidelines apply to how their services are described, including limits on testimonials about clinical care and claims that could mislead. Speech pathologists, dietitians and exercise physiologists are not Ahpra-registered; they are self-regulated through their professional associations, which have their own codes.",
+          "The simplest approach is to write every page to the Ahpra standard: factual descriptions, no promises of outcomes and no clinical testimonials. If you work with NDIS participants, the NDIS Code of Conduct also applies.",
+        ] },
+        { title: "Make booking and referring easy, then measure it", paragraphs: [
+          "Offer online booking if your practice software supports it, plus a short enquiry form for people who prefer to be called. Give referrers their own page with a referral form, what you need and who to contact.",
+          "Track bookings, calls and referral forms from the website, and ask every new client how they found you. Search Console shows which searches bring visitors to each page.",
+          "Seam Media builds websites and runs local search for health practices in the south-east. Our page on SEO in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+      ],
+      sources: [ahpraBoards, ahpraGuidelines, nasrhpMembers, ndisCode, wcag, googleHelpful],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-13",
+    category: "Trades",
+    excerpt: "SEO for concreters in Cranbourne: a Google profile full of finished driveways and slabs, a page for each concreting job, area pages for Casey's new estates, reviews, photos and tracking which searches bring quotes.",
+    guide: {
+      title: "SEO for concreters in Cranbourne: driveways, slabs and Casey's new estates",
+      path: "/blog/seo-concreters-cranbourne",
+      description: "SEO for concreters in Cranbourne: Google profile, a page per concreting job, real area pages for Casey's estates, reviews, photos and tracking.",
+      published: "2026-12-13", modified: "2026-12-13",
+      intro: [
+        "Cranbourne and the estates around it, such as Cranbourne East, Cranbourne North, Clyde, Clyde North and Botanic Ridge, are full of new homes that need driveways, paths, patios and shed slabs once the builder hands over the keys. Owners usually search Google, look at photos, check reviews and ask two or three concreters for quotes. The concreters who show up with good photos and clear information get most of those requests.",
+        "This guide covers the SEO that helps a concreting business get found across Cranbourne and Casey, and how to tell whether it is bringing in quotes.",
+      ],
+      sections: [
+        { title: "Fill your Google Business Profile with finished work", paragraphs: [
+          "For searches like \"concreter Cranbourne\" or \"exposed aggregate driveway Clyde North\", Google shows map results first. Google says local results depend mainly on relevance, distance and prominence. Choose the right primary category, list each service you offer and set your service area to the suburbs you want.",
+          "Add photos of finished jobs every few weeks: driveways, coloured and exposed aggregate finishes, paths, patios and slabs. For a concreter, photos are often what gets the call.",
+        ], checklist: ["Correct primary category and full service list.", "Service area set to the suburbs you want.", "New job photos added every few weeks."] },
+        { title: "Give each concreting job its own page", paragraphs: [
+          "Driveways, exposed aggregate, coloured concrete, house slabs, shed slabs and paths are different searches. A page for each lets you explain the finishes available, what affects the cost, how long the job takes, how long before the owner can drive on it and how you handle drainage and council requirements.",
+          "Answer the questions you get asked on site. New-home owners often want to know about crossovers, when they can start after handover and how to avoid cracks. Those answers make a page genuinely useful, which is what Google says it wants to show.",
+        ], checklist: ["One page per main concreting job.", "Finishes, timing and what affects cost on each page.", "Common customer questions answered."] },
+        { title: "Write area pages for the estates you work in", paragraphs: [
+          "A page about your work in Cranbourne and its new estates can help, as long as it says something real: the types of jobs you do there, finishes that suit the newer homes and photos of completed local work, with the owner's permission.",
+          "Avoid near-identical pages for dozens of suburbs with only the name changed. Google's spam policies treat pages made only to rank for place names as doorway pages. A few strong area pages linked to your service pages do far more.",
+          "Our guide to marketing for concreters on the Mornington Peninsula covers project photos and planned-work ads in more detail.",
+        ], links: [{ title: "Marketing for concreters on the Mornington Peninsula", path: "/blog/marketing-concreters-mornington-peninsula" }] },
+        { title: "Collect reviews after every pour", paragraphs: [
+          "Ask every customer for a Google review once the job is finished and they're happy with it, with a direct link sent by text. Google doesn't allow offering anything in return or only asking customers you expect to be happy, so ask everyone.",
+          "Reply to each review and mention the job and suburb where it is natural, such as thanking someone for their exposed aggregate driveway in Clyde North. Never include their street.",
+        ] },
+        { title: "Make the website do the quoting groundwork", paragraphs: [
+          "Put a short quote form on every page asking for name, phone, suburb, the type of job, the rough size and photos of the area if they have them. Say how quickly you reply and how far ahead you are booked. Keep the site fast on a phone, because many owners look at it standing in their front yard.",
+          "Give each page a clear title that names the job and area, as Google's SEO starter guide suggests, so it is obvious in the results what the page offers.",
+        ], checklist: ["Quote form with photo upload on every page.", "Reply time and lead time stated.", "Clear titles naming the job and area."] },
+        { title: "Track which searches bring quotes", paragraphs: [
+          "Ask every new customer how they found you and record it with the job type and value. Check Search Console each month to see which searches and pages bring visitors, and Google Business Profile insights for calls and direction requests.",
+          "Seam Media helps trades across Casey and the south-east get found on Google. Our page on SEO in Cranbourne explains how we work with local businesses, and our tradie marketing page covers websites, Google Maps and Google Ads for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
+      ],
+      sources: [googleLocal, googleServiceArea, googleHelpful, googleSpam, googleReviewPolicy, googleSeoStarter],
+      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
+    },
+  },
+  {
+    date: "2026-12-14",
+    category: "NDIS & allied health",
+    excerpt: "Website for NDIS providers in Frankston: what participants, families and support coordinators check first, a page per support, registration and pricing explained, accessibility, consent and an easy referral path.",
+    guide: {
+      title: "Website for NDIS providers in Frankston: what participants and coordinators look for",
+      path: "/blog/website-ndis-providers-frankston",
+      description: "Website for NDIS providers in Frankston: supports, areas, registration, pricing, accessibility, consent and an easy referral path for coordinators.",
+      published: "2026-12-14", modified: "2026-12-14",
+      intro: [
+        "Participants, families and support coordinators in Frankston usually look at several providers before making contact. A coordinator might have a participant in Carrum Downs who needs community access on weekdays, and a parent in Langwarrin might be looking for a support worker who can help after school. Both open your website on a phone and look for the same things: do you offer this support, do you cover this area, do you have availability and how do I get in touch.",
+        "This guide covers what a Frankston NDIS provider's website needs so those people can find the answers in seconds, and how to stay within the NDIS rules while doing it.",
+      ],
+      sections: [
+        { title: "Put the essentials where people look first", paragraphs: [
+          "The top of the homepage should say what supports you provide, the areas you cover, whether you are taking new participants and how to contact you. A phone number that can be tapped on mobile and a short enquiry form should be on every page.",
+          "Name the suburbs you actually cover, such as Frankston, Frankston North, Seaford, Carrum Downs, Langwarrin and Karingal, and say where your range ends. \"All of Melbourne\" makes coordinators wonder whether you can staff a shift in their participant's suburb.",
+        ], checklist: ["Supports, areas and availability at the top of the homepage.", "Tap-to-call number and enquiry form on every page.", "Where your range ends, stated plainly."] },
+        { title: "Give each support its own page", paragraphs: [
+          "Participants and families search for what they need in everyday words: \"support worker Frankston\", \"community access\", \"help at home\", \"respite\". Give each support a page explaining what it involves, who it suits, how you match workers to participants and what the first steps are.",
+          "Add an honest availability note to each page and update it when things change. A dated line such as \"taking new participants for weekday community access in Frankston\" is more useful than a general promise.",
+        ] },
+        { title: "Be clear about registration, pricing and agreements", paragraphs: [
+          "Say plainly whether you are a registered NDIS provider and which plan management types you work with: NDIA-managed, plan-managed or self-managed. Coordinators and plan managers often check this before anything else.",
+          "Explain how pricing works, how service agreements are set up and how participants can give feedback or make a complaint. The NDIS Code of Conduct asks all providers to be honest and transparent, and registered providers must also meet the NDIS Practice Standards, so clear information here is both good marketing and part of your obligations.",
+        ], checklist: ["Registration status stated.", "Plan management types listed.", "Pricing, agreements and complaints explained."] },
+        { title: "Make the site accessible and easy to read", paragraphs: [
+          "Many visitors use screen readers, magnification or simplified layouts, and some are reading on behalf of someone else. Follow the main points of the Web Content Accessibility Guidelines: good colour contrast, readable text, alt text on images, captions on videos and forms that work with a keyboard.",
+          "Write in plain language with short sentences and clear headings. Consider an Easy Read version of key pages, such as how to get started and how to make a complaint.",
+        ] },
+        { title: "Use photos and stories only with consent", paragraphs: [
+          "Real photos of your team and community activities build trust far more than stock images. Get written consent before using any participant's photo, name or story, explain where it will appear and make it easy to withdraw.",
+          "Many providers find that photos of staff, vehicles and local places, like the Frankston foreshore or community venues, tell the story without featuring participants at all.",
+          "Our guide to websites for NDIS providers in Cranbourne covers referral pages and availability notes in more depth.",
+        ], links: [{ title: "Website for NDIS providers in Cranbourne", path: "/blog/website-ndis-providers-cranbourne" }] },
+        { title: "Build an easy path for coordinators, then measure it", paragraphs: [
+          "Give support coordinators their own referral page with a short form, the information you need, current availability by area and a named contact who replies quickly. Make sure every referral gets an answer, even when it is no.",
+          "Track enquiries and referral forms from the website, and ask every new participant how they found you. Search Console shows which searches bring visitors to each page, and your Google Business Profile shows calls and website clicks.",
+          "Seam Media builds websites for providers in Frankston and the south-east. Our page on web design in Frankston explains how we build local sites, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including a written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }] },
+      ],
+      sources: [ndisCode, ndisPracticeStandards, wcag, googleServiceArea, googleHelpful],
+      links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }, packagesLink],
     },
   },
 ];
