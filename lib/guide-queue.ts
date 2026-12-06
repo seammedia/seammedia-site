@@ -820,11 +820,11 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Fast, mobile-friendly pages.", "Search Console set up and checked monthly.", "Real local mentions, never bought links."] },
         { title: "Be patient and measure calls", paragraphs: [
           "SEO builds over months, not days. The South East Fencer case study shows a trade website going from about 3 clicks a day from Google in August 2025 to more than 20 a day by mid-2026, with normal ups and downs along the way. Results vary by trade, area and competition, so judge progress over several months.",
-          "Measure the outcome that matters: calls and quote requests from search and Maps, not just rankings. Seam Media's tradie SEO page explains how we approach local SEO for trade businesses, and the case study shows what that visibility looked like for one of them.",
+          "Measure the outcome that matters: calls and quote requests from search and Maps, not just rankings. Seam Media's tradie SEO page explains how we approach local SEO for trade businesses, our pages on SEO in Dandenong and SEO in Frankston show how that works in those areas, and the case study shows what that visibility looked like for one of them.",
         ] },
       ],
       sources: [googleLocal, googleSeoStarter, googleHelpful, googleProfileRules, googleReviewPolicy],
-      links: [{ title: "SEO for tradies", path: "/tradie-seo" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
+      links: [{ title: "SEO for tradies", path: "/tradie-seo" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
     },
   },
   {
@@ -1864,11 +1864,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Count calls and forms, not clicks", paragraphs: [
           "Set up conversion tracking for calls from your ads and website, and for completed forms. Google Ads lets you count calls only above a minimum length, which filters out wrong numbers. Without tracking, you can't tell which jobs or suburbs are paying for themselves.",
-          "Seam Media manages Google Ads for local trades, with an ad, budget and bid for each type of plumbing job. Our page for a digital marketing agency in Dandenong covers how we work in the area, and our plumber marketing page explains our approach, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
+          "Seam Media manages Google Ads for local trades, with an ad, budget and bid for each type of plumbing job. Our page for a digital marketing agency in Dandenong covers how we work in the area, our page on SEO in Dandenong covers showing up in the local results below the ads, and our plumber marketing page explains our approach, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
       ],
       sources: [googleLocationTargeting, googleNegatives, googleSearchTerms, googleMatchTypes, googleAdSchedule, googleCalls],
-      links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
+      links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
     },
   },
   {
@@ -1907,11 +1907,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Use ads carefully and track enquiries", paragraphs: [
           "If you advertise on Google, use search ads for the services you have capacity for, in the suburbs you serve. Google's personalised advertising policy restricts targeting people based on health conditions, so match what people type rather than trying to reach a health audience. Check the search terms report for students, job seekers and searches you don't help with, and pause ads when your waitlist is full.",
-          "Ask every new client how they found you and record referrals by source. After a few months you'll know whether search, GPs or other referrers bring the people you can help. Seam Media works with businesses across the south-east: our page for a digital marketing agency in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
+          "Ask every new client how they found you and record referrals by source. After a few months you'll know whether search, GPs or other referrers bring the people you can help. Seam Media works with businesses across the south-east: our page for a digital marketing agency in Dandenong explains how we help local businesses get found, our page on SEO in Dandenong covers local search for practices in the area, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [ahpraGuidelines, psychologyBoard, ahpraAdvertising, googlePersonalisedAds, googleHealthAds, googleSearchTerms],
-      links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {
