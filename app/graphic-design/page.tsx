@@ -1,6 +1,7 @@
 "use client";
 
 import { trackLead } from "@/lib/ads";
+import { LocalMarketingLinks } from "@/components/LocalWebLinks";
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Palette, PenTool, Image, Layers, Search, Lightbulb, Brush, Rocket, ArrowUpRight, Send } from "lucide-react";
@@ -13,6 +14,7 @@ export default function GraphicDesignPage() {
       <HowWeWork />
       <Testimonial />
       <ReadyToCreate />
+      <LocalMarketingLinks title="Graphic design for businesses near us" copy="We are based in Mount Eliza and design logos, marketing materials and digital graphics as part of digital marketing for businesses across Frankston, the Mornington Peninsula, Dandenong and Melbourne's south east." />
       <ContactSection />
     </>
   );

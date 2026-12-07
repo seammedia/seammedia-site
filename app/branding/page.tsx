@@ -4,6 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Link from "next/link";
 import { ServiceStructuredData } from "@/components/StructuredData";
 import { createMetadata } from "@/lib/seo";
+import { LocalMarketingLinks } from "@/components/LocalWebLinks";
 
 const title = "Brand Strategy & Development | Seam Media";
 const description =
@@ -99,6 +100,8 @@ export default function BrandingPage() {
           </Link>
         </div>
       </Section>
+
+      <LocalMarketingLinks title="Branding for businesses near us" copy="We are based in Mount Eliza and build brand strategy, visual identity and brand guidelines as part of digital marketing for businesses across Frankston, the Mornington Peninsula, Dandenong and Melbourne's south east." />
 
       {/* Contact Form */}
       <ContactForm />

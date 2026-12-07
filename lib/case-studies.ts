@@ -127,6 +127,8 @@ const allCaseStudies = [
         { label: "SEO services in Cranbourne", href: "/cranbourne" },
         // 29 Nov 2026 (money search "seo dandenong").
         { label: "SEO in Dandenong", href: "/dandenong/seo" },
+        // 7 Dec 2026 (money search "digital marketing frankston").
+        { label: "digital marketing in Frankston", href: "/frankston" },
         { label: "marketing for tradies", href: "/tradie-marketing" },
       ],
     },

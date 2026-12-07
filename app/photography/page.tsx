@@ -4,6 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Link from "next/link";
 import { ServiceStructuredData } from "@/components/StructuredData";
 import { createMetadata } from "@/lib/seo";
+import { LocalMarketingLinks } from "@/components/LocalWebLinks";
 
 const title = "Professional Photography Services | Seam Media";
 const description =
@@ -93,6 +94,8 @@ export default function PhotographyPage() {
           </Link>
         </div>
       </Section>
+
+      <LocalMarketingLinks title="Photography for businesses near us" copy="We are based in Mount Eliza and shoot product, headshot, commercial and event photography as part of digital marketing for businesses across Frankston, the Mornington Peninsula, Dandenong and Melbourne's south east." />
 
       {/* Contact Form */}
       <ContactForm />
