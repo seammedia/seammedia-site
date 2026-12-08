@@ -1175,11 +1175,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track calls and forms", paragraphs: [
           "Count calls from ads with a minimum call length and completed quote forms as conversions, not taps on a phone number. Then compare cost per enquiry by job and town and move budget to what pays.",
-          "Seam Media is based on the Mornington Peninsula. Our page for a digital marketing agency in Mount Eliza covers how we work with peninsula businesses, and our tradie marketing and Google Ads management pages explain how we run Google Ads for trades, including our enquiry guarantee for new Google Ads clients, with the full terms on those pages.",
+          "Seam Media is based on the Mornington Peninsula. Our page for a digital marketing agency in Mount Eliza covers how we work with peninsula businesses, our page on SEO on the Mornington Peninsula explains how trades can also show up in the free results across the towns they serve, and our tradie marketing and Google Ads management pages explain how we run Google Ads for trades, including our enquiry guarantee for new Google Ads clients, with the full terms on those pages.",
         ] },
       ],
       sources: [googleLocationTargeting, googleAdSchedule, googleMatchTypes, googleNegatives, googleSearchTerms, googleCalls],
-      links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }],
+      links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }],
     },
   },
   {
@@ -1562,8 +1562,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Use ads to match the model", paragraphs: [
           "If you use Google Ads, a clinic can target a tight radius around the door. A mobile service should target the suburbs it visits, with ads naming those areas, and run them only when it has capacity. Google's personalised advertising policy restricts targeting people based on health, so search ads are usually the right starting point.",
           "Then count calls of a reasonable length, completed bookings and referral forms rather than taps on a phone number, and ask new patients how they found you.",
-          "Seam Media is based on the Mornington Peninsula. Our page on SEO in Mount Eliza explains how we help local businesses show up here, and our allied health page covers websites, Google Maps and Google Ads for practices, including the written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
+          "Seam Media is based on the Mornington Peninsula. Our page on SEO in Mount Eliza explains how we help local businesses show up here, our page on SEO on the Mornington Peninsula covers practices that draw patients from Mornington and Mount Martha too, and our allied health page covers websites, Google Maps and Google Ads for practices, including the written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, ahpraGuidelines, ahpraBoards, googlePersonalisedAds, googleLocationTargeting, ndisCode],
       links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
@@ -1952,8 +1952,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track calls, not rankings", paragraphs: [
           "Rankings change from suburb to suburb and day to day, so a single ranking report can mislead. Track calls and quote requests from your profile and website, and check Search Console each month to see which searches and pages bring visitors. Over three to six months those numbers show whether the work is paying off.",
-          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }] },
+          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, our page on SEO on the Mornington Peninsula covers roofers working further down the peninsula, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviews, googleReviewPolicy, googleSeoStarter],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, fencerLink, packagesLink],
@@ -2135,8 +2135,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Get the basics right for Google, and track enquiries", paragraphs: [
           "Give each page a clear title and heading that names the project type and area, make sure the site loads quickly on a phone, and link your project and service pages from the menu. Keep your Google Business Profile complete, with project photos and genuine reviews. Then record where each enquiry came from and which became jobs.",
           "Search Console, which is free, shows which searches bring people to each page. Check it monthly, and when a project page starts appearing for searches in a suburb you want more work in, add another project from that area.",
-          "Seam Media builds websites and runs local search for builders across the peninsula. Our page for a digital marketing agency in Mount Eliza explains how we work with local businesses, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
+          "Seam Media builds websites and runs local search for builders across the peninsula. Our page for a digital marketing agency in Mount Eliza explains how we work with local businesses, our page on SEO on the Mornington Peninsula covers how builders can show up for searches in the towns they build in, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
       ],
       sources: [bpcEngagingBuilder, googleHelpful, googleTitleLinks, googleSeoStarter],
       links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for builders", path: "/builder-marketing" }, { title: "Web design in Mount Eliza", path: "/mount-eliza/web-design" }, packagesLink],
