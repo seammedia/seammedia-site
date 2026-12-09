@@ -955,7 +955,7 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure enquiries, then tune keywords", paragraphs: [
           "Keyword decisions are only as good as your tracking. Count calls from ads with a minimum call length and completed enquiry or referral forms, not taps on a phone number. In one allied health account Seam Media audited, taps made up 97% of the reported conversions, so the ads were optimising for the wrong result.",
-          "Once tracking is right, compare cost per enquiry by ad group and move budget to the supports and areas that bring participants you can help. Seam Media's allied health page explains how we run Google Ads for NDIS and allied health providers, including our enquiry guarantee for new Google Ads clients, with the full terms on that page.",
+          "Once tracking is right, compare cost per enquiry by ad group and move budget to the supports and areas that bring participants you can help. Seam Media's allied health page explains how we run Google Ads for NDIS and allied health providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
         ] },
       ],
       sources: [googleNegatives, googleMatchTypes, googleSearchTerms, googlePersonalisedAds, googleHealthAds, googleCalls],
@@ -1043,7 +1043,7 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure enquiries, not clicks", paragraphs: [
           "Track calls of a reasonable length, completed enquiry forms and referral forms. In one allied health account Seam Media audited, taps on a phone number made up 97% of the reported conversions, so the ads were optimising for the wrong result. Counting real enquiries tells you which services and areas bring clients.",
-          "Seam Media is based on the Mornington Peninsula and works with allied health providers across Frankston. Our SEO in Frankston page explains how we help local businesses rank in the area, and our allied health page covers Google Ads for physio, OT, speech and NDIS providers, including our enquiry guarantee for new Google Ads clients, with the full terms on that page.",
+          "Seam Media is based on the Mornington Peninsula and works with allied health providers across Frankston. Our SEO in Frankston page explains how we help local businesses rank in the area, and our allied health page covers Google Ads for physio, OT, speech and NDIS providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
         ] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, ahpraGuidelines, googlePersonalisedAds],
@@ -1131,11 +1131,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track bookings from search", paragraphs: [
           "Count booking requests, calls of a reasonable length and online bookings, and check Search Console for the searches that bring visitors. If you run Google Ads, remember Google restricts personalised advertising based on health, so search ads aimed at people already looking for a physio are the safer route.",
-          "Seam Media is based on the Mornington Peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses rank across the peninsula towns, and our allied health page covers Google Ads and websites for physios, including our enquiry guarantee for new Google Ads clients, with the full terms on that page.",
+          "Seam Media is based on the Mornington Peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses rank across the peninsula towns, our page on SEO in Mount Eliza covers clinics and mobile physios working from Mount Eliza, and our allied health page covers Google Ads and websites for physios, including the written 60-day review for new Google Ads clients, with the details on that page.",
         ] },
       ],
       sources: [ahpraGuidelines, physioBoard, googleLocal, googleServiceArea, googleReviewPolicy],
-      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {
@@ -1219,7 +1219,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Track real enquiries", paragraphs: [
           "Count calls of a reasonable length, completed enquiry forms and referral forms, then look at which supports and suburbs bring participants you can help. In one allied health account Seam Media audited, taps on a phone number made up 97% of the reported conversions, which hid what was really working.",
           "Ask new participants and coordinators how they found you, and record it. Word of mouth, coordinator referrals, Google Maps and your website often work together, and a simple note at intake shows which ones to put more time into.",
-          "Seam Media works with NDIS providers across south-east Melbourne. Our page on SEO in Cranbourne explains how we help local businesses rank in Cranbourne and Casey, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including our enquiry guarantee for new Google Ads clients, with the full terms on that page.",
+          "Seam Media works with NDIS providers across south-east Melbourne. Our page on SEO in Cranbourne explains how we help local businesses rank in Cranbourne and Casey, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
         ] },
       ],
       sources: [ndisCode, ndisPracticeStandards, googleLocal, googleServiceArea, googlePersonalisedAds],
@@ -1605,8 +1605,8 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Review request sent after every finished job.", "Quote form with suburb, job type, size and photo upload.", "A reply within a working day."] },
         { title: "Ads for planned work, and tracking what pays", paragraphs: [
           "If you try Google Ads, advertise the jobs you want most, such as driveways and decorative finishes, rather than \"concreting\" in general. Target the suburbs you actually serve and check the search terms report each week, because concrete searches attract DIY questions and job seekers. Count calls and completed quote forms as results, not clicks.",
-          "Then ask every new customer how they found you. After a few months you'll know whether the profile, the website or the ads are doing the work. Seam Media is based on the peninsula, and our page on SEO on the Mornington Peninsula explains how we help local businesses show up here. Our tradie marketing page covers the full approach for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
+          "Then ask every new customer how they found you. After a few months you'll know whether the profile, the website or the ads are doing the work. Seam Media is based on the peninsula, and our page on SEO on the Mornington Peninsula explains how we help local businesses show up here, with more on the streets around our base on our page for SEO in Mount Eliza. Our tradie marketing page covers the full approach for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleHelpful, googleReviewPolicy, googleSearchTerms, googleLocationTargeting],
       links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
@@ -1778,8 +1778,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure the quotes, not the rankings", paragraphs: [
           "Rankings differ from suburb to suburb and day to day, so judge SEO on calls and quote requests from your profile and website, and on the searches Search Console shows bringing visitors. Give new pages a few months before deciding whether they are working.",
-          "For an example of local search work for a trade business, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Seam Media is based on the peninsula: our page on SEO on the Mornington Peninsula explains how we work locally, and our landscaper marketing page covers SEO, websites and Google Ads for landscapers.",
-        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, fencerLink] },
+          "For an example of local search work for a trade business, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Seam Media is based on the peninsula: our page on SEO on the Mornington Peninsula explains how we work locally, our page on SEO in Mount Eliza covers landscapers working the streets around our home base, and our landscaper marketing page covers SEO, websites and Google Ads for landscapers.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, fencerLink] },
       ],
       sources: [googleLocal, googleProfileRules, googleServiceArea, googleHelpful, googleSeoStarter, googleReviewPolicy],
       links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "SEO for tradies", path: "/tradie-seo" }, packagesLink],
@@ -2226,8 +2226,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Track which searches bring enquiries", paragraphs: [
           "Set up Google Search Console, which is free, and check monthly which searches bring people to each page and where those pages rank. When a project or service page starts showing up for a suburb you want more work in, add another project from that area and link to it.",
           "Record where each enquiry came from and which ones became contracts. Building SEO is slow to show results, because projects are planned months ahead, so judge it over six to twelve months on enquiries and jobs won rather than on rankings alone.",
-          "Seam Media runs local search for building and trade businesses across the south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google and Google Maps, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
+          "Seam Media runs local search for building and trade businesses across the south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google and Google Maps, our page on SEO services in Mount Eliza covers builders working the suburbs just south, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO services in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
       ],
       sources: [bpcEngagingBuilder, googleLocal, googleServiceArea, googleReviews, googleReviewPolicy, googleSeoStarter, googleTitleLinks],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }, fencerLink, packagesLink],
@@ -2498,8 +2498,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track which jobs come from where", paragraphs: [
           "Ask every new client how they found you and record it with the job value: Google Maps, your website, a Facebook ad, a builder or a referral. After a few months you will know which marketing pays for itself.",
-          "Seam Media helps trades across the peninsula get found and chosen. Our page for a digital marketing agency in Mount Eliza explains how we work with local businesses, and our tradie marketing page covers websites, Google Maps and Google Ads for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
+          "Seam Media helps trades across the peninsula get found and chosen. Our page for a digital marketing agency in Mount Eliza explains how we work with local businesses, our page on SEO in Mount Eliza covers how painters can show up for searches like \"painter Mount Eliza\" without paying for every click, and our tradie marketing page covers websites, Google Maps and Google Ads for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleReviews, googleReviewPolicy, metaLocations, googleHelpful],
       links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
