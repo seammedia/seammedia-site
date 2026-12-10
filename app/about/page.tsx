@@ -22,10 +22,10 @@ const stats = [
 ];
 
 const work = [
-  { href: "/tradie-marketing", label: "Tradies" },
-  { href: "/construction-marketing", label: "Builders" },
+  { href: "/tradie-marketing", label: "tradies" },
+  { href: "/construction-marketing", label: "builders" },
   { href: "/ndis-marketing", label: "NDIS providers" },
-  { href: "/allied-health-marketing", label: "Allied health" },
+  { href: "/allied-health-marketing", label: "allied health providers" },
 ];
 
 const results = [
@@ -63,7 +63,7 @@ export default function AboutPage() {
               I work with{" "}
               {work.map((w, i) => (
                 <span key={w.href}>
-                  <Link href={w.href} className="text-[#405e6b] underline underline-offset-4">{w.label.toLowerCase()}</Link>
+                  <Link href={w.href} className="text-[#405e6b] underline underline-offset-4">{w.label}</Link>
                   {i < work.length - 2 ? ", " : i === work.length - 2 ? " and " : ""}
                 </span>
               ))}
