@@ -1001,11 +1001,11 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Four or five form fields at most.", "A stated call-back time.", "Clear titles and headings for every service page."] },
         { title: "Track calls, not just visits", paragraphs: [
           "A website is working when it brings jobs. Count calls from the site and completed forms, send yourself a test enquiry every few months, and check Search Console monthly to see which searches and pages bring visitors. If you run Google Ads, count calls of a reasonable length and completed forms as conversions, not taps on the number.",
-          "Seam Media is based on the Mornington Peninsula and builds websites for plumbers around Frankston. Our web design in Frankston page shows how we approach local business sites, and our plumber marketing page covers how a website fits with Google Maps and Google Ads. The South East Fencer case study shows how a local trade site's search visibility can build over time.",
+          "Seam Media is based on the Mornington Peninsula and builds websites for plumbers around Frankston. Our web design in Frankston page shows how we approach local business sites, our page on SEO in Frankston covers getting the site found in Frankston searches and on Google Maps once it is live, and our plumber marketing page covers how a website fits with Google Maps and Google Ads. The South East Fencer case study shows how a local trade site's search visibility can build over time.",
         ] },
       ],
       sources: [googleHelpful, googleServiceArea, googleLocal, googleTitleLinks],
-      links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Websites for tradies", path: "/tradie-websites" }, fencerLink],
+      links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Websites for tradies", path: "/tradie-websites" }, fencerLink],
     },
   },
   {
@@ -1308,8 +1308,8 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Calls of a reasonable length.", "Enquiry and referral forms.", "New participants started, by source.", "Support and suburb for each enquiry."] },
         { title: "Decide what to do next", paragraphs: [
           "Use the report to make one decision each month. If most enquiries ask for one support, improve that page. If a suburb brings calls you cannot service, change your service areas. If you are full, pause ads rather than paying for enquiries you cannot take.",
-          "Seam Media is based on the Mornington Peninsula and works with local businesses across Frankston. Our page for a digital marketing agency in Frankston covers how we work in the area, and our NDIS marketing page explains websites, Google Maps and Google Ads for providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "Digital marketing agency in Frankston", path: "/frankston" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }] },
+          "Seam Media is based on the Mornington Peninsula and works with local businesses across Frankston. Our page for a digital marketing agency in Frankston covers how we work in the area, our page on SEO services in Frankston explains how we help local providers show up when people search for supports nearby, and our NDIS marketing page explains websites, Google Maps and Google Ads for providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
+        ], links: [{ title: "Digital marketing agency in Frankston", path: "/frankston" }, { title: "SEO services in Frankston", path: "/frankston/seo" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }] },
       ],
       sources: [ndisCode, ndisPracticeStandards, ahpraGuidelines, googleLocal, googleServiceArea],
       links: [{ title: "Digital marketing agency in Frankston", path: "/frankston" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }, packagesLink],
@@ -1520,8 +1520,8 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Who owns the domain and the website?", "If this replaces an old site, will old pages be redirected?", "Will each job get its own page, with a clear title and heading?", "How will calls and forms be tracked?", "What does ongoing care cost, and who makes small changes?", "Who writes the words on the pages?"] },
         { title: "Check it after launch", paragraphs: [
           "Send a test enquiry and confirm it reaches the right inbox. Then check Search Console every month to see which searches and pages are bringing visitors, and record calls and forms so you can tell whether the site is bringing work. For an example of how a trade website's search visibility can grow, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Clicks are visits, not confirmed jobs, so judge any site on the enquiries it brings.",
-          "Seam Media builds and manages websites for local businesses. Our page on web design in Frankston covers how we work in the area, and our electrician marketing page explains how the website, Google Maps and Google Ads fit together for electrical businesses.",
-        ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink] },
+          "Seam Media builds and manages websites for local businesses. Our page on web design in Frankston covers how we work in the area, our page on SEO in Frankston covers getting a new site found in Frankston searches, and our electrician marketing page explains how the website, Google Maps and Google Ads fit together for electrical businesses.",
+        ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink] },
       ],
       sources: [energySafeCoes, googleHelpful, googleSeoStarter, googleServiceArea, googleLocal],
       links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, packagesLink],
@@ -2045,8 +2045,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Count quote requests, not clicks", paragraphs: [
           "Set up conversion tracking for completed quote forms and for calls from your ads and website, counting only calls above a minimum length. Then note which enquiries became jobs. After a few months you will know which job types and suburbs pay for themselves.",
           "Give it time. Landscaping enquiries often take weeks to turn into a signed job, so judge the campaign on quote requests and jobs won over two or three months, not on the first fortnight.",
-          "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, and our landscaper marketing page covers websites, Google Maps and Google Ads for landscapers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }] },
+          "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, our page on SEO in Frankston covers showing up in the unpaid results and on Google Maps as well, and our landscaper marketing page covers websites, Google Maps and Google Ads for landscapers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }] },
       ],
       sources: [googleLocationTargeting, googleNegatives, googleSearchTerms, googleMatchTypes, googleAdSchedule, googleCalls],
       links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
@@ -2318,8 +2318,8 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Starter negative list before launch.", "Search terms checked weekly.", "Urgent ads only when someone can answer."] },
         { title: "Count calls and quotes that become jobs", paragraphs: [
           "Set up conversion tracking for completed quote forms and for calls from your ads and website, counting only calls above a minimum length so wrong numbers don't count. Then note which enquiries became jobs and roughly what they were worth. After a couple of months you will know which campaign and which suburbs pay for themselves.",
-          "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, and our electrician marketing page covers websites, Google Maps and Google Ads for electricians, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for electricians", path: "/electrician-marketing" }] },
+          "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, our page for an SEO company in Frankston covers showing up without paying per click, and our electrician marketing page covers websites, Google Maps and Google Ads for electricians, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO company in Frankston", path: "/frankston/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }] },
       ],
       sources: [googleLocationTargeting, googleMatchTypes, googleNegatives, googleSearchTerms, googleAdSchedule, googleCalls, energySafeCoes],
       links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
