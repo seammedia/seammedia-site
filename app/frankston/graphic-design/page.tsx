@@ -116,7 +116,7 @@ export default function FrankstonGraphicDesignPage() {
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">Creative Excellence</h3>
               <p className="text-gray-700 leading-relaxed">
-                Our talented design team combines creativity with strategic thinking to deliver designs that not only look great but also achieve your business objectives.
+                We combine creativity with strategic thinking to deliver designs that not only look great but also achieve your business objectives.
               </p>
             </div>
 

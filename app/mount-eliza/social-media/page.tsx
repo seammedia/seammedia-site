@@ -111,7 +111,7 @@ export default function MountElizaSocialMediaPage() {
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">Local Expertise</h3>
               <p className="text-gray-700 leading-relaxed">
-                We understand the Mount Eliza market and create content that resonates with your local audience. Our team knows what works for businesses in the area.
+                We understand the Mount Eliza market and create content that resonates with your local audience. Heath does the work himself and knows what works for businesses in the area.
               </p>
             </div>
 

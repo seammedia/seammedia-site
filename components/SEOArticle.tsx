@@ -2,7 +2,7 @@ import Link from "next/link";
 import { StructuredData } from "@/components/StructuredData";
 import { defaultOgImage, siteUrl } from "@/lib/seo";
 
-export type Guide = { title: string; path: string; description: string; published: string; modified: string; intro: string[]; sections: { title: string; paragraphs: string[]; checklist?: string[]; links?: { title: string; path: string }[] }[]; table?: { title: string; headers: string[]; rows: string[][] }; faqs?: { q: string; a: string }[]; sources: { title: string; url: string }[]; links: { title: string; path: string }[] };
+export type Guide = { title: string; seoTitle?: string; path: string; description: string; published: string; modified: string; intro: string[]; sections: { title: string; paragraphs: string[]; checklist?: string[]; links?: { title: string; path: string }[] }[]; table?: { title: string; headers: string[]; rows: string[][] }; faqs?: { q: string; a: string }[]; sources: { title: string; url: string }[]; links: { title: string; path: string }[] };
 
 export default function SEOArticle({ guide }: { guide: Guide }) {
   const url = siteUrl + guide.path;

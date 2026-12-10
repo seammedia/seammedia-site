@@ -1,7 +1,8 @@
 import type { Guide } from "@/components/SEOArticle";
 
 export const localSeoCostGuide: Guide = {
-  title: "Local SEO costs in Australia: compare the scope before the price", path: "/blog/local-seo-cost-australia", description: "Local SEO cost in Australia: our packages with ongoing SEO are $235 or $350 a week plus GST, about $1,018 or $1,517 a month. Compare scope and extras.", published: "2026-10-06", modified: "2026-11-24",
+  // 11 Dec 2026: search title asks the question people type; H1 (title) unchanged. Judge from 25 Dec.
+  title: "Local SEO costs in Australia: compare the scope before the price", seoTitle: "How much does local SEO cost in Australia?", path: "/blog/local-seo-cost-australia", description: "Local SEO cost in Australia: our packages with ongoing SEO are $235 or $350 a week plus GST, about $1,018 or $1,517 a month. Compare scope and extras.", published: "2026-10-06", modified: "2026-11-24",
   // 24 Nov 2026 (seo-loop-seam, intent.py): "seo cost per month australia" 12.2, "seo price in australia" 26.5 and "how much does
   // seo cost australia" 27.3. First paragraph now answers with our own published prices (weekly x 52 / 12); FAQs added.
   intro: [
