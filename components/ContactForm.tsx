@@ -4,11 +4,10 @@ import { HEARD_ABOUT_OPTIONS, trackLead } from "@/lib/ads";
 
 import { useState } from "react";
 import Section from "./ui/Section";
-import DarkSection from "./home/DarkSection";
+import { ArrowUpRight } from "lucide-react";
 
-// variant="dark" is used on the home page; every other page keeps the light form.
-export default function ContactForm({ variant = "light" }: { variant?: "light" | "dark" }) {
-  const dark = variant === "dark";
+export default function ContactForm({ variant = "light" }: { variant?: "light" | "home" }) {
+  const dark = variant === "home";
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
@@ -57,20 +56,19 @@ export default function ContactForm({ variant = "light" }: { variant?: "light" |
   };
 
   const field = dark
-    ? "w-full px-0 py-3 border-0 border-b-2 border-white/20 focus:border-[#00c2d1] focus:outline-none focus:ring-0 bg-transparent text-white placeholder-gray-500"
+    ? "w-full px-0 py-3 border-0 border-b-2 border-white/20 focus:border-[#ff641d] focus:outline-none focus:ring-0 bg-transparent text-white placeholder-gray-500"
     : "w-full px-0 py-3 border-0 border-b-2 border-gray-300 focus:border-gray-900 focus:outline-none focus:ring-0 bg-transparent text-gray-900 placeholder-gray-400";
   const label = `block text-sm mb-2 ${dark ? "text-gray-400" : "text-gray-600"}`;
-  const contactLink = `text-2xl font-medium transition-colors ${dark ? "text-white hover:text-[#00e1f0]" : "text-gray-900 hover:text-gray-600"}`;
+  const contactLink = `text-2xl font-medium transition-colors ${dark ? "text-white hover:text-[#ff641d]" : "text-gray-900 hover:text-gray-600"}`;
 
   const content = (
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         {/* Left: Contact Info */}
         <div>
           {dark ? (
-            <div className="mb-12">
-              <p className="mb-4 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-[#00c2d1]"><span className="h-1.5 w-1.5 rounded-full bg-[#00f0ff] shadow-[0_0_8px_#00f0ff]" aria-hidden="true" />Contact us</p>
-              <h2 className="text-5xl font-bold tracking-tight text-white lg:text-6xl">Let&apos;s talk about your next project.</h2>
-              <p className="mt-5 max-w-md text-lg leading-relaxed text-gray-400">Tell us what you need and we&apos;ll come back to you with ideas and a free quote. No lock-in contracts.</p>
+            <div className="mb-8">
+              <h2>Let’s talk<span>.</span></h2>
+              <p className="mt-5 max-w-md text-lg text-stone-300">Tell us about your project and we’ll get back to you with ideas and a free quote.</p>
             </div>
           ) : (
             <h2 className="text-6xl lg:text-7xl font-bold text-gray-900 mb-16">
@@ -88,7 +86,7 @@ export default function ContactForm({ variant = "light" }: { variant?: "light" |
             </h2>
           )}
 
-          <div className="space-y-8">
+          <div className={dark ? "space-y-2" : "space-y-8"}>
             <div>
               <a
                 href="mailto:contact@seammedia.com.au"
@@ -209,31 +207,36 @@ export default function ContactForm({ variant = "light" }: { variant?: "light" |
               />
             </div>
 
-            {/* Submit Button */}
-            <div className="relative inline-block group">
-              <div className="absolute -bottom-2 left-1/2 -z-10 h-8 w-3/4 -translate-x-1/2 bg-white/20 blur-xl opacity-20 transition-opacity duration-500 group-hover:opacity-50" />
-              <button
-                type="submit"
-                disabled={status === "submitting"}
-                className="relative block overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-950 disabled:opacity-50 disabled:cursor-not-allowed"
-              >
-                <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_0%,#ffffff_10%,#00000000_50%)] opacity-60 transition-opacity duration-300 group-hover:opacity-100" />
-                <span className={`relative flex h-full w-full items-center justify-center rounded-full px-8 py-3 font-medium ring-1 transition-colors duration-300 group-hover:ring-transparent ${dark ? "bg-white text-black ring-white/10 group-hover:bg-gray-200" : "bg-slate-950 text-white ring-white/10 group-hover:bg-slate-900/80"}`}>
-                  <span>{status === "submitting" ? "Sending..." : "Submit"}</span>
-                </span>
+            {dark ? (
+              <button type="submit" disabled={status === "submitting"}>
+                {status === "submitting" ? "Sending…" : "Send enquiry"} <ArrowUpRight />
               </button>
-            </div>
+            ) : (
+              <div className="relative inline-block group">
+                <div className="absolute -bottom-2 left-1/2 -z-10 h-8 w-3/4 -translate-x-1/2 bg-white/20 blur-xl opacity-20 transition-opacity duration-500 group-hover:opacity-50" />
+                <button
+                  type="submit"
+                  disabled={status === "submitting"}
+                  className="relative block overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-950 disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                  <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_0%,#ffffff_10%,#00000000_50%)] opacity-60 transition-opacity duration-300 group-hover:opacity-100" />
+                  <span className={`relative flex h-full w-full items-center justify-center rounded-full px-8 py-3 font-medium ring-1 transition-colors duration-300 group-hover:ring-transparent bg-slate-950 text-white ring-white/10 group-hover:bg-slate-900/80`}>
+                    <span>{status === "submitting" ? "Sending..." : "Submit"}</span>
+                  </span>
+                </button>
+              </div>
+            )}
 
             {/* Success Message */}
             {status === "success" && (
-              <div className={dark ? "rounded border border-green-500/30 bg-green-500/10 px-4 py-3 text-green-300" : "bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded"}>
+              <div role="status" className={dark ? "rounded border border-green-500/30 bg-green-500/10 px-4 py-3 text-green-300" : "bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded"}>
                 <p className="font-medium">✓ Thank you! We&apos;ll be in touch soon.</p>
               </div>
             )}
 
             {/* Error Message */}
             {status === "error" && (
-              <div className={dark ? "rounded border border-red-500/30 bg-red-500/10 px-4 py-3 text-red-300" : "bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded"}>
+              <div role="alert" className={dark ? "rounded border border-red-500/30 bg-red-500/10 px-4 py-3 text-red-300" : "bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded"}>
                 <p className="font-medium">✗ {errorMessage || "Something went wrong. Please try again."}</p>
               </div>
             )}
@@ -242,9 +245,5 @@ export default function ContactForm({ variant = "light" }: { variant?: "light" |
       </div>
   );
 
-  return dark ? (
-    <DarkSection id="contact" image="/images/seam-media-hero-image.png" className="scroll-mt-16 border-t border-white/5">{content}</DarkSection>
-  ) : (
-    <Section background="white">{content}</Section>
-  );
+  return dark ? content : <Section background="white">{content}</Section>;
 }

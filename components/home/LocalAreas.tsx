@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { MapPin } from "lucide-react";
-import DarkSection, { SectionIntro } from "./DarkSection";
+import s from "./home.module.css";
 
 // Added 15 Oct 2026: the home page linked the suburb pages only from the footer. Descriptive links from the
 // strongest page help /mount-eliza and /frankston, which sit at positions 8-15 for agency searches.
@@ -22,24 +21,17 @@ const areas: { href: string; label: string; seo?: { href: string; label: string 
 
 export default function LocalAreas() {
   return (
-    <DarkSection className="border-t border-white/5">
-      <SectionIntro
-        eyebrow="Where we work"
-        title={<>Local marketing across the <span className="bg-gradient-to-r from-white to-[#7ff5ff] bg-clip-text text-transparent">Mornington Peninsula.</span></>}
-        text="Based in Mount Eliza, we work with businesses across the Mornington Peninsula and Melbourne's south-east, and with clients right across Australia."
-      />
-      <div className="grid gap-px overflow-hidden rounded-2xl border border-[#262626] bg-[#262626] sm:grid-cols-2 lg:grid-cols-4">
+    <details className={s.areas}>
+      <summary>Explore our local services</summary>
+      <div>
         {areas.map(({ href, label, seo, web }) => (
-          <div key={href} className="flex items-start gap-3 bg-[#0f0f0f] p-6 transition-colors hover:bg-[#151515]">
-            <MapPin size={20} className="mt-0.5 shrink-0 text-[#00e1f0]" aria-hidden="true" />
-            <div className="flex flex-col gap-2">
-              <Link href={href} className="text-sm font-semibold leading-relaxed text-white hover:text-[#7ff5ff]">{label}</Link>
-              {seo && <Link href={seo.href} className="text-sm leading-relaxed text-gray-400 underline underline-offset-4 hover:text-[#7ff5ff]">{seo.label}</Link>}
-              {web && <Link href={web.href} className="text-sm leading-relaxed text-gray-400 underline underline-offset-4 hover:text-[#7ff5ff]">{web.label}</Link>}
-            </div>
+          <div key={href}>
+            <Link href={href}>{label}</Link>
+            {seo && <Link href={seo.href}>{seo.label}</Link>}
+            {web && <Link href={web.href}>{web.label}</Link>}
           </div>
         ))}
       </div>
-    </DarkSection>
+    </details>
   );
 }

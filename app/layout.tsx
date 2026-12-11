@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/Header";
+import PageFrame from "@/components/PageFrame";
 import Footer from "@/components/Footer";
 import GoogleTag from "@/components/GoogleTag";
 import AttributionCookie from "@/components/AttributionCookie";
@@ -59,9 +59,7 @@ export default function RootLayout({
         <GoogleTag />
         <AttributionCookie />
         <OrganizationStructuredData />
-        <Header />
-        <main className="pt-16">{children}</main>
-        <Footer />
+        <PageFrame footer={<Footer />}>{children}</PageFrame>
       </body>
     </html>
   );

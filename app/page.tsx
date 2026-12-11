@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
-import dynamic from "next/dynamic";
+import localFont from "next/font/local";
+import { createMetadata } from "@/lib/seo";
 import Hero from "@/components/Hero";
-import ClientLogos from "@/components/ClientLogos";
-import StatsBand from "@/components/home/StatsBand";
+import Header from "@/components/Header";
 import FeaturedWork from "@/components/home/FeaturedWork";
 import Services from "@/components/home/Services";
 import WhySeam from "@/components/home/WhySeam";
-import LocalAreas from "@/components/home/LocalAreas";
-import AudioQuote from "@/components/AudioQuote";
-import { createMetadata } from "@/lib/seo";
+import FAQ from "@/components/FAQ";
+import ContactForm from "@/components/ContactForm";
+import HomeFooter from "@/components/home/HomeFooter";
+import styles from "@/components/home/home.module.css";
 
-const FAQ = dynamic(() => import("@/components/FAQ"));
-const ContactForm = dynamic(() => import("@/components/ContactForm"));
+const geist = localFont({
+  src: "../node_modules/next/dist/next-devtools/server/font/geist-latin.woff2",
+  weight: "100 900",
+  display: "swap",
+});
 
 export const metadata: Metadata = createMetadata({
   title: "Digital Marketing Agency Melbourne | Seam Media",
@@ -26,20 +30,23 @@ export const metadata: Metadata = createMetadata({
   ],
 });
 
-// Home page, redesigned 7 October 2026: water hero, white logo band, then dark sections to the footer.
 export default function Home() {
   return (
-    <>
-      <Hero />
-      <ClientLogos />
-      <StatsBand />
-      <FeaturedWork />
-      <Services />
-      <WhySeam />
-      <LocalAreas />
-      <AudioQuote />
-      <FAQ />
-      <ContactForm variant="dark" />
-    </>
+    <div className={`${geist.className} ${styles.page}`} id="top">
+      <Header home />
+      <main>
+        <Hero />
+        <FeaturedWork />
+        <Services />
+        <WhySeam />
+        <FAQ />
+        <section id="contact" className={styles.contact}>
+          <div className={styles.wrap}>
+            <ContactForm variant="home" />
+          </div>
+        </section>
+      </main>
+      <HomeFooter />
+    </div>
   );
 }

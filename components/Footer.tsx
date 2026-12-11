@@ -1,3 +1,4 @@
+import Brand from "./home/Brand";
 import Link from "next/link";
 import { Instagram, Linkedin, Facebook, Youtube } from "lucide-react";
 
@@ -52,10 +53,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <h2 className="text-2xl font-bold mb-4">
-              <span className="text-white">SEAM</span>
-              <span className="text-gray-500">MEDIA</span>
-            </h2>
+            <div className="mb-4 max-w-44 text-white"><Brand /></div>
             <p className="text-gray-400 text-sm leading-relaxed">
               Helping Australian businesses grow through strategic web design, SEO, and digital marketing solutions.
             </p>
