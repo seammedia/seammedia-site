@@ -53,7 +53,31 @@ const plans = [
   },
 ];
 
+const relatedGuides: Record<string, { href: string; label: string }> = {
+  "tradie-marketing": {
+    href: "/blog/facebook-ads-tradies-frankston",
+    label: "How Frankston tradies can use Facebook ads to find local work",
+  },
+  "ndis-marketing": {
+    href: "/blog/ndis-referrals-support-coordinators",
+    label: "How to build referral relationships with support coordinators",
+  },
+  "google-ads-management": {
+    href: "/blog/google-ads-tradies-mornington-peninsula",
+    label: "A guide to Google Ads for Mornington Peninsula tradies",
+  },
+  "allied-health-marketing": {
+    href: "/blog/google-business-profile-mobile-allied-health",
+    label: "Setting up a Google Business Profile for a mobile allied health practice",
+  },
+  "tradie-websites": {
+    href: "/blog/leasing-website-benefits",
+    label: "What to consider before leasing a website",
+  },
+};
+
 export default function NicheLanding({ config }: { config: NicheConfig }) {
+  const guide = relatedGuides[config.slug];
   const offer = config.offer;
   const cta = offer?.cta ?? "Get my free check-up";
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
@@ -370,6 +394,14 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
               </details>
             ))}
           </div>
+          {guide && (
+            <p className="mt-8 text-zinc-300">
+              Related guide{" · "}
+              <Link className="text-seam-400 underline underline-offset-4 hover:text-white" href={guide.href}>
+                {guide.label}
+              </Link>
+            </p>
+          )}
           <div className="mt-14 text-center">
             <a href="#check-up" className="inline-flex items-center gap-2 rounded-full bg-seam-500 px-8 py-4 font-semibold transition hover:bg-seam-600">{offer ? cta : "Get my free Google Maps check-up"} <ArrowRight size={18} /></a>
             <p className="mt-4 text-sm text-zinc-500">Or call Heath on <a href="tel:+61402642746" className="text-seam-400">0402 642 746</a></p>

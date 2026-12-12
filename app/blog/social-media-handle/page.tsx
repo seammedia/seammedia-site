@@ -318,7 +318,7 @@ export default function SocialMediaHandlePage() {
               </Link>{" "}
               works, compare the{" "}
               <Link
-                href="/social-media-packages"
+                href="/marketing-packages"
                 className="text-[#5e7986] hover:text-[#405e6b] font-medium underline transition-colors"
               >
                 social media packages
