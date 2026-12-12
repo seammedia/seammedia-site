@@ -516,8 +516,8 @@ export const guideQueue: ScheduledGuide[] = [
     guide: {
       title: "Marketing for roofers: urgent repairs and big re-roof jobs",
       path: "/blog/marketing-for-roofers",
-      description: "How roofers can win more work: fast contact for leak and storm calls, project photos for re-roofs, a strong Google profile, reviews and tracked ads.",
-      published: "2026-10-24", modified: "2026-10-24",
+      description: "Marketing and SEO for roofing companies: fast contact for leak calls, a page per roofing job, project photos, a strong Google profile and tracked ads.",
+      published: "2026-10-24", modified: "2026-12-12",
       intro: [
         "Roofing enquiries come in two very different moods. When water is coming through a ceiling, the homeowner grabs their phone and calls the first roofer who looks local and reliable. When the roof is just old and tired, the same homeowner might spend weeks comparing quotes for a re-roof or restoration. Good roofing marketing handles both.",
         "This guide covers how to be the easy first call for urgent repairs, how to win the comparison for bigger jobs and how to tell which marketing is bringing work.",
@@ -532,6 +532,11 @@ export const guideQueue: ScheduledGuide[] = [
           "Write for the homeowner, not other roofers. Someone with a leaking tiled roof wants to know whether it can be repaired or needs more work, and how you will find out.",
           "If you cover several suburbs or towns, a small number of area pages with genuinely local detail, such as the roof types common in older parts of the area or jobs you have completed nearby, can help you show up for local searches. Avoid copying the same page and swapping the suburb name.",
         ] },
+        { title: "SEO for roofing companies: where roofing leads come from on Google", paragraphs: [
+          "Roofing SEO is the work that gets your business shown when people search Google without clicking an ad. There are two places to show up. Urgent searches such as \"roofer near me\" or \"roof leak repair\" show the map results first, and those come from your Google Business Profile. Planned work such as \"re-roofing\" or \"roof restoration\" plus a suburb shows more ordinary results, and those come from your website's pages.",
+          "So SEO for a roofing contractor is mostly the steps in this guide done properly: a complete Google profile with the right category, real service areas and regular job photos; a page for each type of roofing work; a few genuine area pages; reviews from every happy customer; and tracking that counts calls and quote requests rather than rankings. Most roofing leads from Google come from those basics, not from tricks.",
+          "Expect it to take months rather than weeks, which is why many roofers run Google Ads for urgent work while their SEO builds. Our guide to SEO for roofers in Frankston walks through the same steps for one area, and our roofer marketing page explains how we handle Google Maps, websites, local SEO and Google Ads for roofing companies.",
+        ], links: [{ title: "SEO for roofers in Frankston", path: "/blog/seo-roofers-frankston" }, { title: "Marketing for roofers", path: "/roofer-marketing" }] },
         { title: "Use photos to sell the big jobs", paragraphs: [
           "A re-roof or restoration is a big decision, and homeowners want to see work like theirs. Before and after photos of your own completed roofs, grouped by job type, are the most persuasive content you can have. Add a sentence or two about each job: the suburb, the problem and what you did. Ask the homeowner's permission before you publish photos of their property.",
           "Avoid stock photos of roofs you did not work on. They undermine trust as soon as someone notices.",
@@ -1866,8 +1871,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Count calls and forms, not clicks", paragraphs: [
           "Set up conversion tracking for calls from your ads and website, and for completed forms. Google Ads lets you count calls only above a minimum length, which filters out wrong numbers. Without tracking, you can't tell which jobs or suburbs are paying for themselves.",
-          "Seam Media manages Google Ads for local trades, with an ad, budget and bid for each type of plumbing job. Our page for a digital marketing agency in Dandenong covers how we work in the area, our page on SEO in Dandenong covers showing up in the local results below the ads, and our plumber marketing page explains our approach, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
+          "Seam Media manages Google Ads for local trades, with an ad, budget and bid for each type of plumbing job. Our page for a digital marketing agency in Dandenong covers how we work in the area, our page on SEO in Dandenong covers showing up in the local results below the ads, and our plumber marketing page explains our approach, including an enquiry guarantee for new Google Ads clients, with the terms on that page. For the free side of Google, our guide to SEO for plumbers explains how a plumbing business ranks in the map and the results underneath it.",
+        ], links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
       ],
       sources: [googleLocationTargeting, googleNegatives, googleSearchTerms, googleMatchTypes, googleAdSchedule, googleCalls],
       links: [{ title: "Digital marketing agency in Dandenong", path: "/dandenong" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
@@ -1954,8 +1959,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track calls, not rankings", paragraphs: [
           "Rankings change from suburb to suburb and day to day, so a single ranking report can mislead. Track calls and quote requests from your profile and website, and check Search Console each month to see which searches and pages bring visitors. Over three to six months those numbers show whether the work is paying off.",
-          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, our page on SEO on the Mornington Peninsula covers roofers working further down the peninsula, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }] },
+          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, our page on SEO on the Mornington Peninsula covers roofers working further down the peninsula, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page. For roofers outside Frankston, our guide to marketing and SEO for roofing companies covers the same ground without the local detail.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO for roofing companies", path: "/blog/marketing-for-roofers" }, { title: "Marketing for roofers", path: "/roofer-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviews, googleReviewPolicy, googleSeoStarter],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, fencerLink, packagesLink],
@@ -2408,8 +2413,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track calls and enquiries", paragraphs: [
           "Set up call tracking and form tracking so you can see which pages bring enquiries, and check Search Console monthly for the searches each page appears for. Ask every new customer how they found you. Then put more effort into the services and suburbs that bring the jobs you want.",
-          "Seam Media builds websites and runs local search for trades across Casey and the south-east. Our page on SEO in Cranbourne explains how we help local businesses show up on Google and Google Maps, and our plumber marketing page covers websites, Google Maps and Google Ads for plumbers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
+          "Seam Media builds websites and runs local search for trades across Casey and the south-east. Our page on SEO in Cranbourne explains how we help local businesses show up on Google and Google Maps, and our plumber marketing page covers websites, Google Maps and Google Ads for plumbers, including an enquiry guarantee for new Google Ads clients, with the terms on that page. Our guide to SEO for plumbers goes further into job pages, suburb pages and reviews.",
+        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
       ],
       sources: [googleHelpful, googleServiceArea, googleTitleLinks, googleSeoStarter, googleLocal],
       links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Tradie websites", path: "/tradie-websites" }, packagesLink],
@@ -2677,8 +2682,8 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Calls from ads counted as conversions.", "Quote forms tracked.", "Monthly check of enquiries against jobs won."] },
         { title: "Let the budget follow the weather and your calendar", paragraphs: [
           "Roofing demand jumps after storms and quietens in long dry spells. Keep a steady base budget for planned work, raise leak campaigns when storms are forecast and lower them when your crews are booked out. Paying for enquiries you can't take on wastes money and annoys people.",
-          "Seam Media runs Google Ads for trades across the peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses get found, our Google Ads management page covers how we run accounts, and our roofer marketing page includes an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
+          "Seam Media runs Google Ads for trades across the peninsula. Our page on SEO on the Mornington Peninsula explains how we help local businesses get found, our guide to SEO for roofing companies covers the unpaid side of Google for roofers, our Google Ads management page covers how we run accounts, and our roofer marketing page includes an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO for roofing companies", path: "/blog/marketing-for-roofers" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
       ],
       sources: [googleLocationTargeting, googleMatchTypes, googleSearchTerms, googleNegatives, googleAdSchedule, googleCalls],
       links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],

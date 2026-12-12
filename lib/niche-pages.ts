@@ -811,6 +811,7 @@ export const roofers: NicheConfig = tradePage({
       { title: "Gutters and small repairs", copy: "Lower bids, or left to your Google profile, so the budget goes to the jobs that pay best." },
       { title: "Suburb pages", copy: "A page for each area you cover, so you show up when people search for a roofer in their suburb." },
     ],
+    guide: { title: "Read our guide to marketing and SEO for roofing companies", path: "/blog/marketing-for-roofers" },
   },
 });
 
