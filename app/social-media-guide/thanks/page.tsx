@@ -58,7 +58,7 @@ export default function GuideThanksPage() {
 
       <section className="px-6 pb-14 pt-14 sm:pt-20">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#f5b5b5]">Rather not do it all yourself?</p>
+          <p className="text-sm font-bold uppercase tracking-[0.14em] text-seam-400">Rather not do it all yourself?</p>
           <h1 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">
             I&apos;ll turn your socials into enquiries, for $235 a week + GST
           </h1>
@@ -84,7 +84,7 @@ export default function GuideThanksPage() {
           <div className="mt-9 grid gap-4 md:grid-cols-3">
             {steps.map(([title, copy]) => (
               <div key={title} className="rounded-2xl border border-white/10 bg-[#141417] p-6">
-                <p className="text-2xl font-black text-[#f5b5b5]">{title}</p>
+                <p className="text-2xl font-black text-seam-400">{title}</p>
                 <p className="mt-3 leading-relaxed text-gray-300">{copy}</p>
               </div>
             ))}
@@ -116,7 +116,7 @@ export default function GuideThanksPage() {
             <p className="mt-2 text-2xl font-black">$140<span className="ml-1 text-base font-bold">a week + GST</span></p>
             <p className="mt-4 leading-relaxed text-gray-300">Branded social posts and captions scheduled on Facebook and Instagram, using your photos.</p>
             <p className="mt-3 text-sm leading-relaxed text-gray-400">It&apos;s social media only, so it doesn&apos;t include a website, ads, SEO, Google Business Profile management or reporting.</p>
-            <Link href="/marketing-packages" className="mt-auto pt-5 font-bold text-[#f5b5b5] hover:underline">Compare every plan</Link>
+            <Link href="/marketing-packages" className="mt-auto pt-5 font-bold text-seam-400 hover:underline">Compare every plan</Link>
           </div>
         </div>
       </section>

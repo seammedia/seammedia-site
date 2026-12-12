@@ -43,7 +43,7 @@ export default function ClientsPage() {
           </p>
           <a
             href="/contact"
-            className="inline-block px-8 py-4 bg-[#f5b5b5] hover:bg-[#e8a5a5] text-white font-medium rounded-md transition-colors text-lg"
+            className="inline-block px-8 py-4 bg-seam-500 hover:bg-seam-600 text-white font-medium rounded-md transition-colors text-lg"
           >
             Contact Us
           </a>

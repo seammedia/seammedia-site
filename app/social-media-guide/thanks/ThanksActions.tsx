@@ -76,13 +76,13 @@ export function CallMeButton({ label = "Yes, call me", storageKey = GUIDE_KEY, f
   if (state === "done") return <p className="rounded-lg bg-white/10 px-5 py-4 font-bold text-white">Thanks. I&apos;ll call you as soon as I can.</p>;
   if (!lead || state === "error") {
     return (
-      <a href="tel:0402642746" className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#f5b5b5] px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
+      <a href="tel:0402642746" className="inline-flex items-center justify-center gap-2 rounded-lg bg-seam-500 px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
         <Phone className="h-5 w-5" /> Call me on 0402 642 746
       </a>
     );
   }
   return (
-    <button type="button" onClick={requestCall} disabled={state === "busy"} className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#f5b5b5] px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90 disabled:opacity-60">
+    <button type="button" onClick={requestCall} disabled={state === "busy"} className="inline-flex items-center justify-center gap-2 rounded-lg bg-seam-500 px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90 disabled:opacity-60">
       <Phone className="h-5 w-5" /> {state === "busy" ? "Sending..." : label}
     </button>
   );

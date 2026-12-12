@@ -38,9 +38,9 @@ export default function WebsiteGuidePage() {
         {/* On phones the form follows the headline, so it's on the first screen. */}
         <div className="mx-auto grid max-w-6xl items-start gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-x-14">
           <div className="lg:col-start-1">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#f5b5b5]">Free guide for trades</p>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-seam-400">Free guide for trades</p>
             <h1 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">
-              Stop losing jobs to <span className="text-[#f5b5b5]">missed calls and slow replies.</span>
+              Stop losing jobs to <span className="text-seam-400">missed calls and slow replies.</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-gray-300 sm:text-xl">
               Your website might look fine and still leak work. This guide shows you where the calls are going, and the 5 fixes I&apos;d make first.
@@ -53,7 +53,7 @@ export default function WebsiteGuidePage() {
             <ul className="space-y-3">
               {bullets.map((b) => (
                 <li key={b} className="flex gap-3 text-gray-200">
-                  <Check className="mt-0.5 h-5 w-5 flex-none text-[#f5b5b5]" />
+                  <Check className="mt-0.5 h-5 w-5 flex-none text-seam-400" />
                   <span>{b}</span>
                 </li>
               ))}
@@ -75,7 +75,7 @@ export default function WebsiteGuidePage() {
             <ol className="mt-6 space-y-4">
               {fixes.map(([title, copy], i) => (
                 <li key={title} className="flex gap-4">
-                  <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#f5b5b5] text-sm font-black text-black">{i + 1}</span>
+                  <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-seam-500 text-sm font-black text-black">{i + 1}</span>
                   <div>
                     <p className="font-bold">{title}</p>
                     <p className="mt-0.5 text-sm leading-relaxed text-gray-400">{copy}</p>
@@ -93,7 +93,7 @@ export default function WebsiteGuidePage() {
           <p className="mt-4 text-lg leading-relaxed text-gray-300">
             I&apos;m Heath from Seam Media. I&apos;ve worked in digital marketing for more than 10 years and built over 100 websites for Australian businesses. I do the work myself, here in Australia. I wrote this because most tradie websites I look at aren&apos;t ugly. They just leak calls.
           </p>
-          <a href="#get-the-guide" className="mt-8 inline-block rounded-lg bg-[#f5b5b5] px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
+          <a href="#get-the-guide" className="mt-8 inline-block rounded-lg bg-seam-500 px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
             Get the free guide
           </a>
         </div>

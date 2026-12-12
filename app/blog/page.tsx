@@ -121,7 +121,7 @@ export default function BlogPage() {
 
               <div className="p-6">
                 {/* Category */}
-                <span className="text-sm font-medium text-[#f5b5b5] uppercase tracking-wide">
+                <span className="text-sm font-medium text-seam-800 uppercase tracking-wide">
                   {post.category}
                 </span>
 
@@ -129,7 +129,7 @@ export default function BlogPage() {
                 <h2 className="text-xl font-bold text-gray-900 mt-2 mb-3">
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="hover:text-[#f5b5b5] transition-colors"
+                    className="hover:text-seam-800 transition-colors"
                   >
                     {post.title}
                   </Link>
@@ -145,7 +145,7 @@ export default function BlogPage() {
                   <span className="text-sm text-gray-500">{post.date}</span>
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+                    className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
                   >
                     Read More →
                   </Link>

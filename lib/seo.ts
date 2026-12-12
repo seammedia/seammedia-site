@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const siteUrl = "https://www.seammedia.com.au";
 export const siteName = "Seam Media";
-export const defaultOgImage = "/images/seam-media-hero-image.png";
+export const defaultOgImage = "/images/seam-media-sm.jpg";
 
 type PageMetadataOptions = {
   title: string;

@@ -7,7 +7,7 @@ import { ArrowRight, ChevronDown } from "lucide-react";
 import { BUDGETS, INDUSTRIES, REVIEW_OPTIONS, isOfferQualified, isQualifiedBudget, phoneProblem } from "@/lib/lead-qualify";
 
 const ACCENTS = {
-  pink: { input: "focus:border-[#f5b5b5]", button: "bg-[#f5b5b5]" },
+  pink: { input: "focus:border-seam-500", button: "bg-seam-500" },
   green: { input: "focus:border-[#4ade80]", button: "bg-[#4ade80]" },
   coral: { input: "focus:border-[#ff8a65]", button: "bg-[#ff8a65]" },
 };

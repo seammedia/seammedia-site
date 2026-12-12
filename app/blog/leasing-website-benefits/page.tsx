@@ -25,11 +25,11 @@ export default function LeasingWebsiteBenefitsPage() {
         <div className="max-w-4xl mx-auto">
           <Link
             href="/blog"
-            className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium mb-4 inline-block transition-colors"
+            className="text-seam-800 hover:text-[#752900] font-medium mb-4 inline-block transition-colors"
           >
             ← Back to Blog
           </Link>
-          <span className="text-sm font-medium text-[#f5b5b5] uppercase tracking-wide">
+          <span className="text-sm font-medium text-seam-800 uppercase tracking-wide">
             Web Design
           </span>
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mt-2 mb-4">
@@ -149,7 +149,7 @@ export default function LeasingWebsiteBenefitsPage() {
             your business needs.{" "}
             <Link
               href="/contact"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               Contact us today
             </Link>{" "}
@@ -159,7 +159,7 @@ export default function LeasingWebsiteBenefitsPage() {
             Running a business around Frankston? Our page on{" "}
             <Link
               href="/frankston/web-design"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               web design in Frankston
             </Link> covers

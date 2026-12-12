@@ -12,7 +12,7 @@ export default function CaseStudiesPage() {
     <>
       <section className="bg-[#0a0a0a] px-6 pb-16 pt-28 text-white lg:px-12 lg:pb-20">
         <div className="mx-auto max-w-7xl">
-          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.2em] text-[#f5b5b5]">Our work, in focus</p>
+          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.2em] text-seam-400">Our work, in focus</p>
           <h1 className="max-w-4xl text-5xl font-bold tracking-tight sm:text-7xl lg:text-8xl">Real businesses.<br /><span className="text-gray-400">Real numbers.</span></h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-gray-300 sm:text-xl">The work behind the results, straight from our clients’ own Google and Shopify reports.</p>
         </div>

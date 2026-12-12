@@ -26,7 +26,7 @@ export default function ServiceCard({
       {/* Learn More Link */}
       <Link
         href={link}
-        className="inline-flex items-center justify-center text-gray-900 font-medium group-hover:text-[#f5b5b5] transition-colors mt-auto"
+        className="inline-flex items-center justify-center text-gray-900 font-medium group-hover:text-seam-800 transition-colors mt-auto"
       >
         Learn More
         <svg

@@ -6,8 +6,8 @@
   --foreground: #1a1a1a;
 
   /* Accent colors from the design */
-  --color-pink: #f5b5b5;
-  --color-coral: #e8a5a5;
+  --color-seam: #ff641f;
+  --color-seam-hover: #ff8148;
   --color-blue: #5865f2;
   --color-purple: #b5a5d5;
   --color-yellow: #f5d45d;
@@ -30,8 +30,11 @@
   --color-foreground: var(--foreground);
 
   /* Custom brand colors */
-  --color-brand-pink: var(--color-pink);
-  --color-brand-coral: var(--color-coral);
+  --color-seam-300: #ffbc97;
+  --color-seam-400: #ff864f;
+  --color-seam-500: var(--color-seam);
+  --color-seam-600: var(--color-seam-hover);
+  --color-seam-800: #a63600;
   --color-brand-blue: var(--color-blue);
   --color-brand-purple: var(--color-purple);
   --color-brand-yellow: var(--color-yellow);
@@ -64,6 +67,11 @@ a {
 
 button {
   font-family: inherit;
+}
+
+/* Solid orange controls use dark text. Translucent panels inherit their page colour. */
+:is(.bg-seam-500, .bg-seam-400) {
+  color: #151512;
 }
 
 /* Border Beam Button Animation */

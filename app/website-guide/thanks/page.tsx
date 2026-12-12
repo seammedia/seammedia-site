@@ -42,7 +42,7 @@ export default function WebsiteGuideThanksPage() {
 
       <section className="px-6 pb-14 pt-14 sm:pt-20">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#f5b5b5]">Rather not do it all yourself?</p>
+          <p className="text-sm font-bold uppercase tracking-[0.14em] text-seam-400">Rather not do it all yourself?</p>
           <h1 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">
             A website that catches every enquiry, for {PRICE} {PRICE_NOTE}
           </h1>
@@ -81,7 +81,7 @@ export default function WebsiteGuideThanksPage() {
             <p className="mt-2 text-2xl font-black">$235<span className="ml-1 text-base font-bold">a week + GST</span></p>
             <p className="mt-4 leading-relaxed text-gray-300">Your Smart Website, plus social media, full local SEO, Google Business Profile management and one ad platform: Google Ads or Meta Ads.</p>
             <p className="mt-3 text-sm leading-relaxed text-gray-400">Ad spend is separate and paid directly to Google or Meta.</p>
-            <Link href="/marketing-packages" className="mt-auto pt-5 font-bold text-[#f5b5b5] hover:underline">Compare every plan</Link>
+            <Link href="/marketing-packages" className="mt-auto pt-5 font-bold text-seam-400 hover:underline">Compare every plan</Link>
           </div>
         </div>
       </section>

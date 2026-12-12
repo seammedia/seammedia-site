@@ -15,7 +15,7 @@ export default function Button({
   const baseStyles = "font-medium rounded-md transition-all duration-200 inline-flex items-center justify-center";
 
   const variants = {
-    primary: "bg-[#f5b5b5] hover:bg-[#e8a5a5] text-white shadow-sm hover:shadow-md",
+    primary: "bg-seam-500 hover:bg-seam-600 text-white shadow-sm hover:shadow-md",
     secondary: "bg-gray-800 hover:bg-gray-900 text-white shadow-sm hover:shadow-md",
     outline: "border-2 border-gray-800 hover:bg-gray-800 hover:text-white text-gray-800",
   };

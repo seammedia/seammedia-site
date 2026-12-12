@@ -4,7 +4,7 @@ interface SectionProps {
   children: React.ReactNode;
   className?: string;
   id?: string;
-  background?: "white" | "gray" | "pink";
+  background?: "white" | "gray" | "orange";
 }
 
 export default function Section({
@@ -16,7 +16,7 @@ export default function Section({
   const backgrounds = {
     white: "bg-white",
     gray: "bg-gray-50",
-    pink: "bg-[#f5b5b5]",
+    orange: "bg-seam-500",
   };
 
   return (

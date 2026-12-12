@@ -42,8 +42,8 @@ const Hero = () => {
       <div className="max-w-6xl mx-auto w-full relative z-10">
         <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-zinc-900/80 border border-zinc-800 mb-8 font-mono text-xs tracking-widest text-zinc-400">
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-pink-500"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-seam-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-seam-500"></span>
           </span>
           IDENTITY: SEAM MEDIA
         </div>
@@ -53,12 +53,12 @@ const Hero = () => {
             <ScrambleText text="Building Your" />
           </span>
           <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-500 to-zinc-700">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-seam-300 to-seam-500">
             <ScrambleText text="Social Media" />
           </span>
           <br />
           <span className="inline-block">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-400 group-hover:from-pink-500 group-hover:to-pink-600 transition-all duration-300">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-400 group-hover:from-seam-500 group-hover:to-seam-600 transition-all duration-300">
               <ScrambleText text="Presence" />
             </span>
           </span>
@@ -76,7 +76,7 @@ const Hero = () => {
               className="relative block overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-950"
             >
               <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_0%,#ffffff_10%,#00000000_50%)] opacity-60 transition-opacity duration-300 group-hover:opacity-100" />
-              <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-slate-950 px-8 py-4 text-base font-medium text-white ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-slate-900/80 group-hover:ring-transparent">
+              <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-seam-500 px-8 py-4 text-base font-medium text-black ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-seam-600 group-hover:ring-transparent">
                 <span>Start Growing</span>
                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform"/>
               </span>
@@ -131,8 +131,8 @@ const WhatWeOffer = () => {
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">What We Offer</span>
             <span className="relative inline-flex ml-2 align-middle">
-              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-pink-400 opacity-75"></span>
-              <span className="relative inline-flex h-3 w-3 rounded-sm bg-pink-500"></span>
+              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-seam-400 opacity-75"></span>
+              <span className="relative inline-flex h-3 w-3 rounded-sm bg-seam-500"></span>
             </span>
           </h2>
           <p className="text-zinc-500 text-lg max-w-2xl">
@@ -157,7 +157,7 @@ const WhatWeOffer = () => {
                  </div>
               </div>
 
-              <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-pink-400 transition-colors">
+              <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-seam-400 transition-colors">
                   {item.title}
               </h3>
               <p className="text-zinc-400 leading-relaxed mb-8 flex-grow">
@@ -227,8 +227,8 @@ const OurWork = () => {
           <h2 className="text-4xl font-bold">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">Our Work</span>
             <span className="relative inline-flex ml-2 align-middle">
-              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-pink-400 opacity-75"></span>
-              <span className="relative inline-flex h-3 w-3 rounded-sm bg-pink-500"></span>
+              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-seam-400 opacity-75"></span>
+              <span className="relative inline-flex h-3 w-3 rounded-sm bg-seam-500"></span>
             </span>
           </h2>
         </div>
@@ -260,7 +260,7 @@ const OurWork = () => {
                   aria-pressed={isActive}
                   className={`
                     group absolute w-48 md:w-56 cursor-pointer overflow-hidden rounded-3xl border border-zinc-700/70 bg-zinc-900/70 shadow-xl backdrop-blur-sm transition-all duration-500 ease-out
-                    ${isActive ? 'z-30 scale-105 shadow-2xl shadow-pink-500/20' : 'z-10 scale-90 opacity-60 hover:opacity-90 hover:scale-95'}
+                    ${isActive ? 'z-30 scale-105 shadow-2xl shadow-seam-500/20' : 'z-10 scale-90 opacity-60 hover:opacity-90 hover:scale-95'}
                   `}
                   style={{
                     transform: `translateX(${translateX}px) translateY(${translateY}px) rotate(${isActive ? 0 : rotation}deg)`,
@@ -291,7 +291,7 @@ const OurWork = () => {
           </div>
 
           {/* Soft glow behind cards */}
-          <div className="pointer-events-none absolute inset-x-10 bottom-4 -z-10 h-40 rounded-full bg-pink-500/20 blur-3xl" />
+          <div className="pointer-events-none absolute inset-x-10 bottom-4 -z-10 h-40 rounded-full bg-seam-500/20 blur-3xl" />
         </div>
       </div>
     </section>
@@ -320,7 +320,7 @@ const HowWeWork = () => {
       id: 3,
       title: "Execute",
       description: "Creating and posting engaging content. Managing your community and driving meaningful engagement.",
-      icon: <Zap className="text-pink-400" size={24} />,
+      icon: <Zap className="text-seam-400" size={24} />,
     },
     {
       id: 4,
@@ -360,8 +360,8 @@ const HowWeWork = () => {
           <h2 className="text-4xl font-bold">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">Our Approach</span>
             <span className="relative inline-flex ml-2 align-middle">
-              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-pink-400 opacity-75"></span>
-              <span className="relative inline-flex h-3 w-3 rounded-sm bg-pink-500"></span>
+              <span className="animate-ping absolute inline-flex h-3 w-3 rounded-sm bg-seam-400 opacity-75"></span>
+              <span className="relative inline-flex h-3 w-3 rounded-sm bg-seam-500"></span>
             </span>
           </h2>
           <div className="text-xs font-mono text-zinc-600 animate-pulse">GROWING...</div>
@@ -375,7 +375,7 @@ const HowWeWork = () => {
           <div className="absolute left-1/2 top-0 w-px bg-zinc-800 transform -translate-x-1/2 hidden md:block" style={{ height: 'calc(100% - 6rem)' }}></div>
 
           <div
-            className="absolute left-1/2 top-0 w-px bg-pink-500 transform -translate-x-1/2 hidden md:block transition-all duration-[2000ms] ease-linear shadow-[0_0_10px_rgba(236,72,153,0.5)]"
+            className="absolute left-1/2 top-0 w-px bg-seam-500 transform -translate-x-1/2 hidden md:block transition-all duration-[2000ms] ease-linear shadow-[0_0_10px_rgba(255,100,31,0.5)]"
             style={{ height: visibleSteps.length === steps.length ? 'calc(100% - 6rem)' : `${(visibleSteps.length / steps.length) * (100 - 15)}%` }}
           ></div>
 
@@ -404,7 +404,7 @@ const HowWeWork = () => {
                 </div>
 
                 <div className="relative z-10 flex items-center justify-center w-8 h-8 order-2">
-                  <div className={`w-4 h-4 rounded-full bg-zinc-800 border border-zinc-700 transition-all duration-500 ${visibleSteps.includes(step.id) ? 'bg-pink-500 border-pink-400 shadow-[0_0_15px_rgba(236,72,153,1)] scale-125' : ''}`}></div>
+                  <div className={`w-4 h-4 rounded-full bg-zinc-800 border border-zinc-700 transition-all duration-500 ${visibleSteps.includes(step.id) ? 'bg-seam-500 border-seam-400 shadow-[0_0_15px_rgba(255,100,31,1)] scale-125' : ''}`}></div>
                 </div>
 
                 <div className={`flex-1 w-full md:w-auto flex ${index % 2 === 0 ? 'md:justify-start md:pl-12 order-3' : 'md:justify-end md:pr-12 order-1'}`}>
@@ -575,7 +575,7 @@ const Testimonial = () => {
                 }}
               >
                 <div className="mb-6">
-                  <span className="inline-block p-3 rounded-2xl bg-zinc-800/50 text-pink-400 mb-6">
+                  <span className="inline-block p-3 rounded-2xl bg-zinc-800/50 text-seam-400 mb-6">
                     <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">
                       <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
                     </svg>
@@ -592,7 +592,7 @@ const Testimonial = () => {
 
             {/* Footer */}
             <div className="relative z-10 pt-6 border-t border-zinc-800/50 flex items-center gap-4">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-pink-500 to-pink-600 flex items-center justify-center text-lg font-bold text-white">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-seam-500 to-seam-600 flex items-center justify-center text-lg font-bold text-white">
                 {activeReview.author.charAt(0)}
               </div>
               <div>
@@ -611,16 +611,16 @@ const Testimonial = () => {
 
           {/* Stat Card */}
           <div className="lg:col-span-5 h-[300px] lg:h-full bg-zinc-950 rounded-[2.5rem] border border-zinc-800 p-8 md:p-12 flex flex-col justify-center relative overflow-hidden group">
-            <div className="absolute -top-24 -right-24 w-64 h-64 bg-pink-600/10 rounded-full blur-[80px] group-hover:bg-pink-600/20 transition-all duration-700" />
+            <div className="absolute -top-24 -right-24 w-64 h-64 bg-seam-600/10 rounded-full blur-[80px] group-hover:bg-seam-600/20 transition-all duration-700" />
 
             <div className="relative z-10">
               <div className="flex items-baseline gap-1 mb-6">
                 <span className="text-5xl md:text-6xl font-bold tracking-tighter text-white">Client</span>
-                <span className="text-3xl md:text-4xl font-bold text-pink-500">feedback</span>
+                <span className="text-3xl md:text-4xl font-bold text-seam-500">feedback</span>
               </div>
 
               <div className="space-y-4">
-                <div className="h-12 w-1 bg-pink-500 rounded-full mb-6" />
+                <div className="h-12 w-1 bg-seam-500 rounded-full mb-6" />
 
                 <h3 className="text-xl md:text-2xl font-medium text-zinc-200">
                   Selected client feedback.
@@ -705,12 +705,12 @@ const Testimonial = () => {
 const ReadyToGrow = () => {
   return (
     <section className="py-40 px-6 bg-black relative overflow-hidden flex items-center justify-center">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(236,72,153,0.05)_0%,rgba(0,0,0,0)_70%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,100,31,0.05)_0%,rgba(0,0,0,0)_70%)]"></div>
 
       <div className="max-w-5xl mx-auto text-center relative z-10">
         <div className="inline-flex items-center gap-2 mb-12 bg-zinc-900/80 border border-zinc-800 px-4 py-1 rounded-full">
-            <div className="w-2 h-2 bg-pink-500 rounded-full animate-pulse"></div>
-            <span className="text-pink-500 font-mono text-xs tracking-widest">GROWTH READY</span>
+            <div className="w-2 h-2 bg-seam-500 rounded-full animate-pulse"></div>
+            <span className="text-seam-500 font-mono text-xs tracking-widest">GROWTH READY</span>
         </div>
 
         <div className="relative mb-12 group cursor-default">
@@ -730,7 +730,7 @@ const ReadyToGrow = () => {
             className="relative block overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-950"
           >
             <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_0%,#ffffff_10%,#00000000_50%)] opacity-60 transition-opacity duration-300 group-hover:opacity-100" />
-            <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-slate-950 px-10 py-5 text-lg font-bold text-white ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-slate-900/80 group-hover:ring-transparent">
+            <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-seam-500 px-10 py-5 text-lg font-bold text-black ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-seam-600 group-hover:ring-transparent">
               <span>Get In Touch</span>
               <ArrowUpRight size={20} />
             </span>
@@ -831,7 +831,7 @@ const ContactSection = () => {
                     id="firstName"
                     name="firstName"
                     required
-                    className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-pink-500/50 focus:ring-1 focus:ring-pink-500/50 transition-all hover:border-white/20"
+                    className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-seam-500/50 focus:ring-1 focus:ring-seam-500/50 transition-all hover:border-white/20"
                   />
                 </div>
                 <div className="space-y-2">
@@ -843,7 +843,7 @@ const ContactSection = () => {
                     id="lastName"
                     name="lastName"
                     required
-                    className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-pink-500/50 focus:ring-1 focus:ring-pink-500/50 transition-all hover:border-white/20"
+                    className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-seam-500/50 focus:ring-1 focus:ring-seam-500/50 transition-all hover:border-white/20"
                   />
                 </div>
               </div>
@@ -859,7 +859,7 @@ const ContactSection = () => {
                   name="email"
                   required
                   placeholder="john@example.com"
-                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-pink-500/50 focus:ring-1 focus:ring-pink-500/50 transition-all hover:border-white/20"
+                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-seam-500/50 focus:ring-1 focus:ring-seam-500/50 transition-all hover:border-white/20"
                 />
               </div>
 
@@ -871,7 +871,7 @@ const ContactSection = () => {
                 <select
                   id="service"
                   name="service"
-                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 focus:outline-none focus:border-pink-500/50 focus:ring-1 focus:ring-pink-500/50 transition-all hover:border-white/20"
+                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 focus:outline-none focus:border-seam-500/50 focus:ring-1 focus:ring-seam-500/50 transition-all hover:border-white/20"
                 >
                   <option value="">Select a service</option>
                   <option value="Content Creation">Content Creation</option>
@@ -893,7 +893,7 @@ const ContactSection = () => {
                   name="message"
                   rows={4}
                   placeholder="What are your social media goals and challenges?"
-                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-pink-500/50 focus:ring-1 focus:ring-pink-500/50 transition-all hover:border-white/20 resize-y min-h-[120px]"
+                  className="w-full bg-zinc-900/30 border border-white/10 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-seam-500/50 focus:ring-1 focus:ring-seam-500/50 transition-all hover:border-white/20 resize-y min-h-[120px]"
                 />
               </div>
 
@@ -906,7 +906,7 @@ const ContactSection = () => {
                   className="relative block overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-950 w-full disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_0%,#ffffff_10%,#00000000_50%)] opacity-60 transition-opacity duration-300 group-hover:opacity-100" />
-                  <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-slate-950 px-8 py-4 font-bold text-white ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-slate-900/80 group-hover:ring-transparent">
+                  <span className="relative flex h-full w-full items-center justify-center gap-2 rounded-full bg-seam-500 px-8 py-4 font-bold text-black ring-1 ring-white/10 transition-colors duration-300 group-hover:bg-seam-600 group-hover:ring-transparent">
                     <span>{status === "submitting" ? "Sending..." : "Submit Inquiry"}</span>
                     <Send size={18} className="group-hover:translate-x-1 transition-transform" />
                   </span>
@@ -915,7 +915,7 @@ const ContactSection = () => {
 
               {/* Success Message */}
               {status === "success" && (
-                <div className="bg-pink-500/10 border border-pink-500/20 text-pink-400 px-4 py-3 rounded-lg">
+                <div className="bg-seam-500/10 border border-seam-500/20 text-seam-400 px-4 py-3 rounded-lg">
                   <p className="font-medium">✓ Thank you! We'll be in touch soon.</p>
                 </div>
               )}

@@ -61,18 +61,18 @@ export default function SocialPackagesClient() {
         <div className="absolute inset-0 z-0 opacity-80"><DotScreenShader /></div>
         <div className="relative z-10 mx-auto w-full max-w-6xl">
           <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-zinc-800 bg-zinc-900/80 px-4 py-1.5 font-mono text-xs tracking-widest text-zinc-400">
-            <span className="h-2 w-2 rounded-full bg-pink-500" /> CONTENT-ONLY PACKAGES
+            <span className="h-2 w-2 rounded-full bg-seam-500" /> CONTENT-ONLY PACKAGES
           </div>
           <h1 className="max-w-5xl text-6xl font-bold leading-[0.95] tracking-tight md:text-8xl">
             Consistent content.<br />
             <span className="bg-gradient-to-r from-zinc-400 to-zinc-700 bg-clip-text text-transparent">Clear boundaries.</span><br />
-            <span className="bg-gradient-to-r from-white to-pink-400 bg-clip-text text-transparent">No guesswork.</span>
+            <span className="bg-gradient-to-r from-white to-seam-400 bg-clip-text text-transparent">No guesswork.</span>
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-zinc-400 md:text-xl">
             Choose a focused content package for dependable social visibility. Need advertising, SEO or website support too? Our marketing growth plans connect the whole system.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
-            <a href="#packages" className="inline-flex items-center gap-2 rounded-full bg-pink-500 px-7 py-3.5 font-semibold text-white transition hover:bg-pink-600">
+            <a href="#packages" className="inline-flex items-center gap-2 rounded-full bg-seam-500 px-7 py-3.5 font-semibold text-white transition hover:bg-seam-600">
               View content packages <ArrowRight size={18} />
             </a>
             <Link href="/marketing-packages" className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-7 py-3.5 font-semibold text-white transition hover:bg-white/10">
@@ -85,15 +85,15 @@ export default function SocialPackagesClient() {
       <section id="packages" className="px-6 py-24">
         <div className="mx-auto max-w-6xl">
           <div className="mb-14 max-w-3xl">
-            <p className="font-mono text-xs tracking-[0.25em] text-pink-400">SOCIAL CONTENT</p>
+            <p className="font-mono text-xs tracking-[0.25em] text-seam-400">SOCIAL CONTENT</p>
             <h2 className="mt-4 text-4xl font-bold md:text-6xl">Start with the level of content support you actually need.</h2>
             <p className="mt-5 text-lg text-zinc-400">Both packages are content-only. Advertising spend, campaign management and original filming are never quietly bundled into the price.</p>
           </div>
 
           <div className="grid gap-8 lg:grid-cols-2">
             {packages.map((pkg) => (
-              <article key={pkg.name} className={`relative flex flex-col rounded-3xl border p-8 md:p-10 ${pkg.featured ? "border-pink-500/40 bg-gradient-to-b from-pink-500/10 to-zinc-950 shadow-2xl shadow-pink-500/10" : "border-white/10 bg-zinc-950"}`}>
-                {pkg.featured && <span className="absolute -top-3 left-8 rounded-full bg-pink-500 px-4 py-1 text-xs font-bold uppercase tracking-wider">Best for growth</span>}
+              <article key={pkg.name} className={`relative flex flex-col rounded-3xl border p-8 md:p-10 ${pkg.featured ? "border-seam-500/40 bg-gradient-to-b from-seam-500/10 to-zinc-950 shadow-2xl shadow-seam-500/10" : "border-white/10 bg-zinc-950"}`}>
+                {pkg.featured && <span className="absolute -top-3 left-8 rounded-full bg-seam-500 px-4 py-1 text-xs font-bold uppercase tracking-wider">Best for growth</span>}
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-500">{pkg.eyebrow}</p>
                 <h3 className="mt-3 text-3xl font-bold">{pkg.name}</h3>
                 <p className="mt-3 min-h-20 text-zinc-400">{pkg.description}</p>
@@ -103,14 +103,14 @@ export default function SocialPackagesClient() {
                 </div>
                 <ul className="mb-7 flex-grow space-y-3">
                   {pkg.features.map((feature) => (
-                    <li key={feature} className="flex gap-3 text-sm text-zinc-300"><Check className="mt-0.5 h-5 w-5 shrink-0 text-pink-400" />{feature}</li>
+                    <li key={feature} className="flex gap-3 text-sm text-zinc-300"><Check className="mt-0.5 h-5 w-5 shrink-0 text-seam-400" />{feature}</li>
                   ))}
                 </ul>
                 <p className="mb-7 rounded-xl border border-white/5 bg-white/[0.03] p-4 text-xs leading-relaxed text-zinc-500">{pkg.exclusions}</p>
                 {pkg.external ? (
                   <a href={pkg.href} className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-black transition hover:bg-zinc-200">{pkg.cta}<ArrowRight size={17} /></a>
                 ) : (
-                  <Link href={pkg.href} className="inline-flex items-center justify-center gap-2 rounded-full bg-pink-500 px-6 py-3.5 font-semibold text-white transition hover:bg-pink-600">{pkg.cta}<ArrowRight size={17} /></Link>
+                  <Link href={pkg.href} className="inline-flex items-center justify-center gap-2 rounded-full bg-seam-500 px-6 py-3.5 font-semibold text-white transition hover:bg-seam-600">{pkg.cta}<ArrowRight size={17} /></Link>
                 )}
               </article>
             ))}
@@ -126,7 +126,7 @@ export default function SocialPackagesClient() {
             { icon: ShieldCheck, title: "Defined approval process", copy: "One revision round keeps delivery moving while protecting quality and scope." },
           ].map(({ icon: Icon, title, copy }) => (
             <div key={title} className="rounded-2xl border border-white/10 bg-black p-7">
-              <Icon className="h-7 w-7 text-pink-400" />
+              <Icon className="h-7 w-7 text-seam-400" />
               <h3 className="mt-5 text-xl font-semibold">{title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-zinc-500">{copy}</p>
             </div>
@@ -135,14 +135,14 @@ export default function SocialPackagesClient() {
       </section>
 
       <section className="px-6 py-24">
-        <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl border border-pink-500/20 bg-gradient-to-br from-pink-500/15 via-zinc-950 to-black p-9 md:p-14">
+        <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl border border-seam-500/20 bg-gradient-to-br from-seam-500/15 via-zinc-950 to-black p-9 md:p-14">
           <div className="grid items-center gap-10 lg:grid-cols-[1fr_auto]">
             <div>
-              <div className="flex items-center gap-2 text-pink-400"><Sparkles size={18} /><span className="font-mono text-xs tracking-[0.2em]">NEED MORE THAN CONTENT?</span></div>
+              <div className="flex items-center gap-2 text-seam-400"><Sparkles size={18} /><span className="font-mono text-xs tracking-[0.2em]">NEED MORE THAN CONTENT?</span></div>
               <h2 className="mt-5 max-w-3xl text-4xl font-bold md:text-5xl">Turn your content into a connected lead-generation system.</h2>
               <p className="mt-5 max-w-2xl text-zinc-400">See plans that combine content, paid advertising, conversion tracking, SEO and website improvements.</p>
             </div>
-            <Link href="/marketing-packages" className="inline-flex items-center justify-center gap-2 rounded-full bg-pink-500 px-7 py-4 font-semibold transition hover:bg-pink-600">
+            <Link href="/marketing-packages" className="inline-flex items-center justify-center gap-2 rounded-full bg-seam-500 px-7 py-4 font-semibold transition hover:bg-seam-600">
               View marketing packages <ArrowRight size={18} />
             </Link>
           </div>

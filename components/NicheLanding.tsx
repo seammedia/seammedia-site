@@ -76,43 +76,43 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
     }
   };
 
-  const field = "w-full rounded-xl border border-white/10 bg-black/40 px-4 py-3 text-white placeholder-zinc-500 outline-none focus:border-pink-400";
+  const field = "w-full rounded-xl border border-white/10 bg-black/40 px-4 py-3 text-white placeholder-zinc-500 outline-none focus:border-seam-400";
 
   return (
     <div className="bg-black text-white">
       {/* Hero + form */}
       <section className="relative overflow-hidden bg-[#09090b] px-6 pb-20 pt-28">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(236,72,153,0.16),transparent_40%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(255,100,31,0.16),transparent_40%)]" />
         <div className="relative z-10 mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
           <div>
             {/* The eyebrow is part of the H1 so the heading says what people searched ("Marketing for tradies"). */}
             <h1>
               <span className="mb-7 flex w-fit items-center gap-3 rounded-full border border-zinc-800 bg-zinc-900/80 px-4 py-1.5 font-mono text-xs font-normal tracking-widest text-zinc-400">
-                <span className="h-2 w-2 rounded-full bg-pink-500" aria-hidden="true" /> {config.eyebrow}
+                <span className="h-2 w-2 rounded-full bg-seam-500" aria-hidden="true" /> {config.eyebrow}
               </span>
               <span className="block text-4xl font-bold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl">
                 {config.headline}
                 <br />
-                <span className="bg-gradient-to-r from-zinc-300 via-white to-pink-400 bg-clip-text text-transparent">{config.headlineAccent}</span>
+                <span className="bg-gradient-to-r from-zinc-300 via-white to-seam-400 bg-clip-text text-transparent">{config.headlineAccent}</span>
               </span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400 md:text-xl">{config.intro}</p>
             <ul className="mt-6 space-y-3">
               {(config.heroPoints ?? ["Google Maps profile and reviews", "A fast website with a page for every suburb you work in", "Google Ads when you want more work, faster"]).map((item) => (
-                <li key={item} className="flex gap-3 text-zinc-300"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-pink-400" />{item}</li>
+                <li key={item} className="flex gap-3 text-zinc-300"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-seam-400" />{item}</li>
               ))}
             </ul>
             {config.guarantee && (
-              <a href="#guarantee" className="mt-7 flex max-w-2xl gap-4 rounded-2xl border border-pink-500/40 bg-pink-500/10 p-5 transition hover:border-pink-400">
-                <ShieldCheck className="mt-0.5 h-7 w-7 shrink-0 text-pink-400" />
+              <a href="#guarantee" className="mt-7 flex max-w-2xl gap-4 rounded-2xl border border-seam-500/40 bg-seam-500/10 p-5 transition hover:border-seam-400">
+                <ShieldCheck className="mt-0.5 h-7 w-7 shrink-0 text-seam-400" />
                 <span>
                   <span className="block text-lg font-semibold leading-snug">{config.guarantee.hero.title}</span>
-                  <span className="mt-1 block text-sm leading-relaxed text-zinc-300">{config.guarantee.hero.copy} <span className="whitespace-nowrap text-pink-400 underline underline-offset-2">See the terms</span></span>
+                  <span className="mt-1 block text-sm leading-relaxed text-zinc-300">{config.guarantee.hero.copy} <span className="whitespace-nowrap text-seam-400 underline underline-offset-2">See the terms</span></span>
                 </span>
               </a>
             )}
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <a href="#check-up" className="inline-flex items-center gap-2 rounded-full bg-pink-500 px-6 py-3 font-semibold transition hover:bg-pink-600">{cta} <ArrowRight size={18} /></a>
+              <a href="#check-up" className="inline-flex items-center gap-2 rounded-full bg-seam-500 px-6 py-3 font-semibold transition hover:bg-seam-600">{cta} <ArrowRight size={18} /></a>
               <a href="tel:+61402642746" className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3 font-semibold transition hover:bg-white/10"><Phone size={18} /> 0402 642 746</a>
               <span className="w-full text-sm text-zinc-500"><Link href="/smart-website" className="underline underline-offset-2 hover:text-zinc-300">Websites from $99 a week + GST</Link> · billed weekly, no setup fee</span>
             </div>
@@ -121,22 +121,22 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
               <a href="#reviews" className="mt-5 block max-w-2xl rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-white/25">
                 <Stars />
                 <p className="mt-3 line-clamp-3 leading-relaxed text-zinc-200">&ldquo;{config.reviews[0].text}&rdquo;</p>
-                <p className="mt-3 text-sm text-zinc-500"><span className="font-semibold text-zinc-300">{config.reviews[0].name}</span> · {config.reviews[0].context} · <span className="text-pink-400 underline underline-offset-2">More reviews</span></p>
+                <p className="mt-3 text-sm text-zinc-500"><span className="font-semibold text-zinc-300">{config.reviews[0].name}</span> · {config.reviews[0].context} · <span className="text-seam-400 underline underline-offset-2">More reviews</span></p>
               </a>
             )}
           </div>
 
-          <div id="check-up" className="scroll-mt-24 rounded-3xl border border-pink-500/40 bg-gradient-to-b from-pink-500/15 to-zinc-950 p-7 shadow-2xl shadow-pink-500/10">
+          <div id="check-up" className="scroll-mt-24 rounded-3xl border border-seam-500/40 bg-gradient-to-b from-seam-500/15 to-zinc-950 p-7 shadow-2xl shadow-seam-500/10">
             {status === "success" ? (
               <div className="py-10 text-center">
-                <CheckCircle2 className="mx-auto h-12 w-12 text-pink-400" />
+                <CheckCircle2 className="mx-auto h-12 w-12 text-seam-400" />
                 <h2 className="mt-5 text-2xl font-bold">Thanks, we&apos;re on it.</h2>
                 <p className="mt-3 text-zinc-400">{offer?.success ?? "We'll run your Google Maps check-up and send your video within one business day."}</p>
               </div>
             ) : (
               <form onSubmit={submit} className="space-y-4">
                 <input type="text" name="fax_number" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-                <div className="flex items-center gap-3"><PlayCircle className="h-7 w-7 text-pink-400" /><h2 className="text-2xl font-bold">{offer?.name ?? "Free Google Maps check-up"}</h2></div>
+                <div className="flex items-center gap-3"><PlayCircle className="h-7 w-7 text-seam-400" /><h2 className="text-2xl font-bold">{offer?.name ?? "Free Google Maps check-up"}</h2></div>
                 <p className="text-sm leading-relaxed text-zinc-400">{offer?.formIntro ?? "A short video showing where your business shows up on Google Maps across your area, and what's holding it back. Free, no obligation."}</p>
                 {/* Short form (17 Oct 2026): only a name and mobile are required; the rest is optional or tucked away. */}
                 <input name="name" required autoComplete="name" placeholder="Your name" className={field} />
@@ -149,7 +149,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
                 </select>
                 {offer?.messagePlaceholder && <textarea name="message" rows={2} placeholder={offer.messagePlaceholder} className={field} />}
                 <details className="group">
-                  <summary className="cursor-pointer list-none text-sm text-zinc-400 hover:text-zinc-200"><span className="text-pink-400 transition group-open:rotate-45 inline-block">+</span> Add more details (optional)</summary>
+                  <summary className="cursor-pointer list-none text-sm text-zinc-400 hover:text-zinc-200"><span className="text-seam-400 transition group-open:rotate-45 inline-block">+</span> Add more details (optional)</summary>
                   <div className="mt-4 space-y-4">
                     <div className="grid grid-cols-2 gap-3">
                       <select name="trade" defaultValue="" className={field}>
@@ -167,7 +167,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
                     )}
                   </div>
                 </details>
-                <button type="submit" disabled={status === "submitting"} className="flex w-full items-center justify-center gap-2 rounded-full bg-pink-500 px-6 py-4 font-semibold transition hover:bg-pink-600 disabled:opacity-60">
+                <button type="submit" disabled={status === "submitting"} className="flex w-full items-center justify-center gap-2 rounded-full bg-seam-500 px-6 py-4 font-semibold transition hover:bg-seam-600 disabled:opacity-60">
                   {status === "submitting" ? "Sending..." : <>{cta} <ArrowRight size={18} /></>}
                 </button>
                 <p className="text-center text-xs text-zinc-500">Free, no obligation. Sent within one business day.</p>
@@ -189,14 +189,14 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       {/* Problems */}
       <section className="px-6 py-24">
         <div className="mx-auto max-w-7xl">
-          <p className="font-mono text-xs tracking-[0.25em] text-pink-400">WHY THE PHONE GOES QUIET</p>
+          <p className="font-mono text-xs tracking-[0.25em] text-seam-400">WHY THE PHONE GOES QUIET</p>
           <h2 className="mt-4 max-w-3xl text-4xl font-bold md:text-5xl">{config.problemsHeading ?? "The jobs are out there. Someone else is getting them."}</h2>
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
             {config.problems.map((p, i) => {
               const Icon = [MapPinned, Search, Star][i % 3];
               return (
                 <article key={p.title} className="rounded-3xl border border-white/10 bg-zinc-950 p-7">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-pink-500/10 text-pink-400"><Icon className="h-6 w-6" /></div>
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-seam-500/10 text-seam-400"><Icon className="h-6 w-6" /></div>
                   <h3 className="mt-6 text-2xl font-semibold">{p.title}</h3>
                   <p className="mt-3 leading-relaxed text-zinc-400">{p.copy}</p>
                 </article>
@@ -210,7 +210,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       {config.tradeSection && (
         <section className="border-t border-white/10 px-6 py-24">
           <div className="mx-auto max-w-7xl">
-            <p className="font-mono text-xs tracking-[0.25em] text-pink-400">HOW WE&apos;D SET IT UP</p>
+            <p className="font-mono text-xs tracking-[0.25em] text-seam-400">HOW WE&apos;D SET IT UP</p>
             <h2 className="mt-4 max-w-3xl text-4xl font-bold md:text-5xl">{config.tradeSection.heading}</h2>
             <p className="mt-5 max-w-3xl text-lg text-zinc-400">{config.tradeSection.intro}</p>
             <div className="mt-12 grid gap-5 md:grid-cols-2">
@@ -222,7 +222,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
               ))}
             </div>
             {config.tradeSection.guide && (
-              <Link href={config.tradeSection.guide.path} className="mt-8 inline-flex items-center gap-2 text-pink-400 hover:text-pink-300">{config.tradeSection.guide.title} <ArrowRight size={16} /></Link>
+              <Link href={config.tradeSection.guide.path} className="mt-8 inline-flex items-center gap-2 text-seam-400 hover:text-seam-300">{config.tradeSection.guide.title} <ArrowRight size={16} /></Link>
             )}
           </div>
         </section>
@@ -232,19 +232,19 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       <section className="border-y border-white/10 bg-zinc-950 px-6 py-24">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="font-mono text-xs tracking-[0.25em] text-pink-400">{offer?.explainerKicker ?? "THE FREE CHECK-UP"}</p>
+            <p className="font-mono text-xs tracking-[0.25em] text-seam-400">{offer?.explainerKicker ?? "THE FREE CHECK-UP"}</p>
             <h2 className="mt-4 text-4xl font-bold md:text-5xl">{offer?.explainerHeading ?? "See exactly where you show up."}</h2>
             <p className="mt-5 text-lg text-zinc-400">{offer?.explainerIntro ?? "Most marketing pitches are guesswork. Ours starts with your real Google results, recorded as a short video you can watch in a minute."}</p>
             <ul className="mt-8 space-y-4">
-              {config.checkupPoints.map((pt) => <li key={pt} className="flex gap-3 text-zinc-300"><Check className="mt-1 h-5 w-5 shrink-0 text-pink-400" />{pt}</li>)}
+              {config.checkupPoints.map((pt) => <li key={pt} className="flex gap-3 text-zinc-300"><Check className="mt-1 h-5 w-5 shrink-0 text-seam-400" />{pt}</li>)}
             </ul>
-            <a href="#check-up" className="mt-10 inline-flex items-center gap-2 rounded-full bg-pink-500 px-7 py-3.5 font-semibold transition hover:bg-pink-600">{cta} <ArrowRight size={18} /></a>
+            <a href="#check-up" className="mt-10 inline-flex items-center gap-2 rounded-full bg-seam-500 px-7 py-3.5 font-semibold transition hover:bg-seam-600">{cta} <ArrowRight size={18} /></a>
           </div>
           {offer ? (
             <div className="rounded-3xl border border-white/10 bg-black p-7">
               <h3 className="text-xl font-semibold">{offer.explainerCardTitle}</h3>
               <ul className="mt-6 space-y-4">
-                {offer.explainerCardItems.map((item) => <li key={item} className="flex gap-3 text-zinc-300"><Search className="mt-0.5 h-5 w-5 shrink-0 text-pink-400" />{item}</li>)}
+                {offer.explainerCardItems.map((item) => <li key={item} className="flex gap-3 text-zinc-300"><Search className="mt-0.5 h-5 w-5 shrink-0 text-seam-400" />{item}</li>)}
               </ul>
             </div>
           ) : (
@@ -264,7 +264,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       {!config.hideCaseStudy && !config.caseStudy?.hidden && (
       <section className="px-6 py-24">
         <div className="mx-auto max-w-7xl">
-          <p className="font-mono text-xs tracking-[0.25em] text-pink-400">{config.caseStudyKicker ?? "A TRADE CLIENT"}</p>
+          <p className="font-mono text-xs tracking-[0.25em] text-seam-400">{config.caseStudyKicker ?? "A TRADE CLIENT"}</p>
           <h2 className="mt-4 text-4xl font-bold md:text-5xl">{config.caseStudy?.name ?? "The South East Fencer"}</h2>
           <p className="mt-4 max-w-3xl text-lg text-zinc-400">{config.caseStudy?.intro ?? "Fencing on the Mornington Peninsula and south-east Melbourne. Their Google Search Console report shows search visibility building through 2025 and 2026."}</p>
           <div className="mt-10 grid grid-cols-2 gap-5 md:grid-cols-4">
@@ -273,7 +273,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
             ))}
           </div>
           <p className="mt-4 text-xs text-zinc-600">{config.caseStudy?.source ?? "Source: client-supplied Google Search Console report. Clicks are website visits from search, not confirmed enquiries."}</p>
-          <Link href={config.caseStudy?.href ?? "/case-studies/the-south-east-fencer"} className="mt-6 inline-flex items-center gap-2 text-pink-400 hover:text-pink-300">Read the case study <ArrowRight size={16} /></Link>
+          <Link href={config.caseStudy?.href ?? "/case-studies/the-south-east-fencer"} className="mt-6 inline-flex items-center gap-2 text-seam-400 hover:text-seam-300">Read the case study <ArrowRight size={16} /></Link>
         </div>
       </section>
       )}
@@ -284,7 +284,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
           <div className="mx-auto max-w-7xl">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
               <div>
-                <p className="font-mono text-xs tracking-[0.25em] text-pink-400">WHAT CLIENTS SAY</p>
+                <p className="font-mono text-xs tracking-[0.25em] text-seam-400">WHAT CLIENTS SAY</p>
                 <h2 className="mt-4 max-w-3xl text-4xl font-bold md:text-5xl">Real reviews from Google.</h2>
               </div>
               <a href={GOOGLE_BUSINESS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-3 rounded-2xl border border-white/10 bg-black px-5 py-4 transition hover:border-white/25">
@@ -298,11 +298,11 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
             <div className="mt-12 grid gap-5 lg:grid-cols-3">
               {config.reviews.map((r) => (
                 <figure key={r.name} className="relative flex flex-col rounded-3xl border border-white/10 bg-black p-7">
-                  <Quote className="absolute right-6 top-6 h-8 w-8 text-pink-500/20" aria-hidden="true" />
+                  <Quote className="absolute right-6 top-6 h-8 w-8 text-seam-500/20" aria-hidden="true" />
                   <Stars />
                   <blockquote className="mt-5 flex-grow leading-relaxed text-zinc-300">&ldquo;{r.text}&rdquo;</blockquote>
                   <figcaption className="mt-6 flex items-center gap-3 border-t border-white/10 pt-5">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-pink-500/15 font-bold text-pink-300" aria-hidden="true">{r.name.charAt(0)}</span>
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-seam-500/15 font-bold text-seam-300" aria-hidden="true">{r.name.charAt(0)}</span>
                     <span>
                       <span className="block font-semibold">{r.name}</span>
                       <span className="block text-sm text-zinc-500">{r.context}</span>
@@ -317,14 +317,14 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       )}
 
       {config.guarantee && (
-        <section id="guarantee" className="scroll-mt-20 border-t border-white/10 bg-gradient-to-b from-pink-500/10 to-black px-6 py-24">
+        <section id="guarantee" className="scroll-mt-20 border-t border-white/10 bg-gradient-to-b from-seam-500/10 to-black px-6 py-24">
           <div className="mx-auto max-w-7xl">
-            <p className="font-mono text-xs tracking-[0.25em] text-pink-400">{config.guarantee.kicker}</p>
+            <p className="font-mono text-xs tracking-[0.25em] text-seam-400">{config.guarantee.kicker}</p>
             <h2 className="mt-4 max-w-3xl text-4xl font-bold md:text-5xl">{config.guarantee.heading}</h2>
             <div className="mt-12 grid gap-5 lg:grid-cols-3">
               {config.guarantee.points.map((g) => (
-                <article key={g.title} className="rounded-3xl border border-pink-500/30 bg-black p-7">
-                  <CheckCircle2 className="h-8 w-8 text-pink-400" />
+                <article key={g.title} className="rounded-3xl border border-seam-500/30 bg-black p-7">
+                  <CheckCircle2 className="h-8 w-8 text-seam-400" />
                   <h3 className="mt-5 text-2xl font-semibold">{g.title}</h3>
                   <p className="mt-3 leading-relaxed text-zinc-400">{g.copy}</p>
                 </article>
@@ -338,19 +338,19 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
       {/* Plans */}
       <section className="border-y border-white/10 bg-zinc-950 px-6 py-24">
         <div className="mx-auto max-w-7xl">
-          <p className="font-mono text-xs tracking-[0.25em] text-pink-400">SIMPLE WEEKLY PACKAGES</p>
+          <p className="font-mono text-xs tracking-[0.25em] text-seam-400">SIMPLE WEEKLY PACKAGES</p>
           <h2 className="mt-4 text-4xl font-bold md:text-5xl">Pick the level that suits your business.</h2>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {plans.map((p) => (
-              <article key={p.name} className={`relative flex flex-col rounded-3xl border p-7 ${(config.featuredPlan ? p.name === config.featuredPlan : p.featured) ? "border-pink-500/50 bg-gradient-to-b from-pink-500/15 to-black" : "border-white/10 bg-black"}`}>
-                {(config.featuredPlan ? p.name === config.featuredPlan : p.featured) && <span className="absolute -top-3 left-6 rounded-full bg-pink-500 px-4 py-1 text-xs font-bold uppercase tracking-wider">Recommended for {config.audience}</span>}
+              <article key={p.name} className={`relative flex flex-col rounded-3xl border p-7 ${(config.featuredPlan ? p.name === config.featuredPlan : p.featured) ? "border-seam-500/50 bg-gradient-to-b from-seam-500/15 to-black" : "border-white/10 bg-black"}`}>
+                {(config.featuredPlan ? p.name === config.featuredPlan : p.featured) && <span className="absolute -top-3 left-6 rounded-full bg-seam-500 px-4 py-1 text-xs font-bold uppercase tracking-wider">Recommended for {config.audience}</span>}
                 <h3 className="text-2xl font-bold">{p.name}</h3>
                 <p className="mt-2 text-sm text-zinc-500">{p.blurb}</p>
                 <div className="my-6"><span className="text-4xl font-bold">{p.weekly}</span><span className="ml-2 text-sm text-zinc-500">per week + GST</span></div>
                 <ul className="flex-grow space-y-3">
-                  {p.features.map((f) => <li key={f} className="flex gap-2.5 text-sm text-zinc-300"><Check className="mt-0.5 h-4 w-4 shrink-0 text-pink-400" />{f}</li>)}
+                  {p.features.map((f) => <li key={f} className="flex gap-2.5 text-sm text-zinc-300"><Check className="mt-0.5 h-4 w-4 shrink-0 text-seam-400" />{f}</li>)}
                 </ul>
-                {"href" in p && p.href && <Link href={p.href} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-pink-400 hover:text-pink-300">How the Smart Website works <ArrowRight size={16} /></Link>}
+                {"href" in p && p.href && <Link href={p.href} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-seam-400 hover:text-seam-300">How the Smart Website works <ArrowRight size={16} /></Link>}
               </article>
             ))}
           </div>
@@ -365,14 +365,14 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
           <div className="mt-10 divide-y divide-white/10 border-y border-white/10">
             {config.faqs.map((f) => (
               <details key={f.q} className="group py-6">
-                <summary className="flex cursor-pointer list-none items-center justify-between text-lg font-semibold">{f.q}<span className="text-pink-400 transition group-open:rotate-45">+</span></summary>
+                <summary className="flex cursor-pointer list-none items-center justify-between text-lg font-semibold">{f.q}<span className="text-seam-400 transition group-open:rotate-45">+</span></summary>
                 <p className="mt-4 leading-relaxed text-zinc-400">{f.a}</p>
               </details>
             ))}
           </div>
           <div className="mt-14 text-center">
-            <a href="#check-up" className="inline-flex items-center gap-2 rounded-full bg-pink-500 px-8 py-4 font-semibold transition hover:bg-pink-600">{offer ? cta : "Get my free Google Maps check-up"} <ArrowRight size={18} /></a>
-            <p className="mt-4 text-sm text-zinc-500">Or call Heath on <a href="tel:+61402642746" className="text-pink-400">0402 642 746</a></p>
+            <a href="#check-up" className="inline-flex items-center gap-2 rounded-full bg-seam-500 px-8 py-4 font-semibold transition hover:bg-seam-600">{offer ? cta : "Get my free Google Maps check-up"} <ArrowRight size={18} /></a>
+            <p className="mt-4 text-sm text-zinc-500">Or call Heath on <a href="tel:+61402642746" className="text-seam-400">0402 642 746</a></p>
           </div>
         </div>
       </section>
@@ -381,7 +381,7 @@ export default function NicheLanding({ config }: { config: NicheConfig }) {
           number was only in the hero. globals.css pads the page bottom while this bar is on the page. */}
       <div data-mobile-call-bar className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-3 border-t border-white/10 bg-black/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur lg:hidden">
         <a href="tel:+61402642746" className="flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 py-3 text-sm font-semibold"><Phone size={16} /> Call Heath</a>
-        <a href="#check-up" className="flex items-center justify-center gap-2 rounded-full bg-pink-500 py-3 text-sm font-semibold">{offer ? "Free audit" : "Free check-up"} <ArrowRight size={16} /></a>
+        <a href="#check-up" className="flex items-center justify-center gap-2 rounded-full bg-seam-500 py-3 text-sm font-semibold">{offer ? "Free audit" : "Free check-up"} <ArrowRight size={16} /></a>
       </div>
     </div>
   );

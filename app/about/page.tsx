@@ -51,7 +51,7 @@ export default function AboutPage() {
 
       <Section background="white">
         <div className="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-10 items-center max-w-4xl mx-auto">
-          <div aria-hidden="true" className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-pink-400 to-pink-600 text-4xl font-bold text-white">H</div>
+          <div aria-hidden="true" className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-seam-400 to-seam-600 text-4xl font-bold text-white">H</div>
           <div className="space-y-4 text-lg text-gray-700 leading-relaxed">
             <h2 className="text-3xl font-bold text-gray-900">You work with the person doing the work</h2>
             <p>
@@ -130,8 +130,8 @@ export default function AboutPage() {
 
       <LocalSeoLinks eyebrow="Where we work" title="Local SEO from our Mount Eliza base" lead={{ href: "/frankston/seo", label: "SEO company in Frankston" }} />
 
-      <Section background="pink">
-        <div className="text-center max-w-3xl mx-auto text-white">
+      <Section background="orange">
+        <div className="text-center max-w-3xl mx-auto text-[#151512]">
           <h2 className="text-4xl font-bold mb-6">
             Ready to grow your business?
           </h2>

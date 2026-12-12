@@ -42,7 +42,7 @@ export default function ServicesPage() {
       description:
         "Graphic design services to suit your business needs, including packaging, logo design, branding, business cards and more. Get in touch to discuss your next project and for a free quote.",
       icon: "✏️",
-      iconBgColor: "#f5b5b5",
+      iconBgColor: "#ff641f",
       link: "/graphic-design",
     },
     {

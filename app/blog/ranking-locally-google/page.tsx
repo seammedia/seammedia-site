@@ -25,11 +25,11 @@ export default function RankingLocallyGooglePage() {
         <div className="max-w-4xl mx-auto">
           <Link
             href="/blog"
-            className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium mb-4 inline-block transition-colors"
+            className="text-seam-800 hover:text-[#752900] font-medium mb-4 inline-block transition-colors"
           >
             ← Back to Blog
           </Link>
-          <span className="text-sm font-medium text-[#f5b5b5] uppercase tracking-wide">
+          <span className="text-sm font-medium text-seam-800 uppercase tracking-wide">
             SEO
           </span>
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mt-2 mb-4">
@@ -304,28 +304,28 @@ export default function RankingLocallyGooglePage() {
             For businesses in the south east of Melbourne, read about our{" "}
             <Link
               href="/frankston/seo"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               SEO company in Frankston
             </Link>
             ,{" "}
             <Link
               href="/mornington/seo"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               SEO on the Mornington Peninsula
             </Link>
             , or{" "}
             <Link
               href="/cranbourne"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               SEO in Cranbourne
             </Link>
             .{" "}
             <Link
               href="/contact"
-              className="text-[#f5b5b5] hover:text-[#e8a5a5] font-medium transition-colors"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               Contact us today
             </Link>{" "}

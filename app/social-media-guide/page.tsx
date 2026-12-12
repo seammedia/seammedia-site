@@ -38,9 +38,9 @@ export default function SocialMediaGuidePage() {
         {/* On phones the form follows the headline, so it's on the first screen. */}
         <div className="mx-auto grid max-w-6xl items-start gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-x-14">
           <div className="lg:col-start-1">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#f5b5b5]">Free 12-page guide for service businesses</p>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-seam-400">Free 12-page guide for service businesses</p>
             <h1 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">
-              Getting likes on your socials, but <span className="text-[#f5b5b5]">no enquiries?</span>
+              Getting likes on your socials, but <span className="text-seam-400">no enquiries?</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-gray-300 sm:text-xl">
               More posts won&apos;t fix it. This guide shows you where your enquiries are leaking, and the 6 fixes I&apos;d make first.
@@ -53,7 +53,7 @@ export default function SocialMediaGuidePage() {
             <ul className="space-y-3">
               {bullets.map((b) => (
                 <li key={b} className="flex gap-3 text-gray-200">
-                  <Check className="mt-0.5 h-5 w-5 flex-none text-[#f5b5b5]" />
+                  <Check className="mt-0.5 h-5 w-5 flex-none text-seam-400" />
                   <span>{b}</span>
                 </li>
               ))}
@@ -75,7 +75,7 @@ export default function SocialMediaGuidePage() {
             <ol className="mt-6 space-y-4">
               {fixes.map(([title, copy], i) => (
                 <li key={title} className="flex gap-4">
-                  <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#f5b5b5] text-sm font-black text-black">{i + 1}</span>
+                  <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-seam-500 text-sm font-black text-black">{i + 1}</span>
                   <div>
                     <p className="font-bold">{title}</p>
                     <p className="mt-0.5 text-sm leading-relaxed text-gray-400">{copy}</p>
@@ -93,7 +93,7 @@ export default function SocialMediaGuidePage() {
           <p className="mt-4 text-lg leading-relaxed text-gray-300">
             I&apos;m Heath from Seam Media. I&apos;ve worked in digital marketing for more than 10 years and created over 30,000 social posts for Australian businesses. I do the work myself, here in Australia. I wrote this because a nice-looking feed doesn&apos;t bring in work on its own, and I&apos;ve had clients leave over it.
           </p>
-          <a href="#get-the-guide" className="mt-8 inline-block rounded-lg bg-[#f5b5b5] px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
+          <a href="#get-the-guide" className="mt-8 inline-block rounded-lg bg-seam-500 px-7 py-4 text-lg font-bold text-black transition-opacity hover:opacity-90">
             Get the free guide
           </a>
         </div>

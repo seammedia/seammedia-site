@@ -127,7 +127,7 @@ export default function TermsAndConditionsPage() {
     <div className="bg-black text-white">
       <section className="border-b border-white/10 bg-[#09090b] px-6 pb-20 pt-28 md:pb-24 md:pt-36">
         <div className="mx-auto max-w-4xl">
-          <p className="font-mono text-xs tracking-[0.25em] text-pink-400">SEAM MEDIA</p>
+          <p className="font-mono text-xs tracking-[0.25em] text-seam-400">SEAM MEDIA</p>
           <h1 className="mt-5 text-5xl font-bold tracking-tight md:text-7xl">Terms and Conditions</h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400">
             The practical terms that apply when Seam Media provides marketing, content, advertising, website and related services.
@@ -150,8 +150,8 @@ export default function TermsAndConditionsPage() {
 
           <div className="mt-16 rounded-2xl border border-white/10 bg-zinc-950 p-6 text-sm leading-7 text-zinc-400 md:p-8">
             <h2 className="text-xl font-semibold text-white">Contact</h2>
-            <p className="mt-3">Questions about these terms can be sent to <a href="mailto:contact@seammedia.com.au" className="text-pink-400 hover:text-pink-300">contact@seammedia.com.au</a>.</p>
-            <p className="mt-2">You can also <Link href="/contact" className="text-pink-400 hover:text-pink-300">contact Seam Media through the website</Link>.</p>
+            <p className="mt-3">Questions about these terms can be sent to <a href="mailto:contact@seammedia.com.au" className="text-seam-400 hover:text-seam-300">contact@seammedia.com.au</a>.</p>
+            <p className="mt-2">You can also <Link href="/contact" className="text-seam-400 hover:text-seam-300">contact Seam Media through the website</Link>.</p>
           </div>
         </div>
       </section>

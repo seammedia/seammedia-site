@@ -7,7 +7,7 @@ export const metadata: Metadata = createMetadata({
   description:
     "Smart websites from $99 a week plus GST and social media from $140. Add full local SEO and one ad platform for $235 a week, or complete marketing for $350 a week. Billed weekly.",
   path: "/marketing-packages",
-  image: "/marketing-packages/opengraph-image",
+  image: "/images/marketing-packages-sm.jpg",
   keywords: [
     "local marketing packages Australia",
     "marketing agency packages Melbourne",

@@ -147,13 +147,13 @@ export default function BestAgenciesPage() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(article) }} />
 
     <section className="relative overflow-hidden bg-[#09090b] px-6 pb-16 pt-24 md:pt-32">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,rgba(236,72,153,0.16),transparent_55%)]" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,rgba(255,100,31,0.16),transparent_55%)]" />
       <div className="relative mx-auto max-w-5xl">
-        <p className="mb-8 inline-flex items-center gap-3 rounded-full border border-zinc-800 bg-zinc-900/80 px-4 py-2 font-mono text-xs tracking-widest text-zinc-400"><span className="h-2 w-2 rounded-full bg-pink-500" />LOCAL AGENCIES · 2027</p>
+        <p className="mb-8 inline-flex items-center gap-3 rounded-full border border-zinc-800 bg-zinc-900/80 px-4 py-2 font-mono text-xs tracking-widest text-zinc-400"><span className="h-2 w-2 rounded-full bg-seam-500" />LOCAL AGENCIES · 2027</p>
         <h1 className="text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl md:text-6xl">Best digital marketing agencies in Frankston and the Mornington Peninsula for 2027</h1>
         <p className="mt-8 text-lg leading-relaxed text-zinc-300 md:text-xl">The short list: <strong className="text-white">Seam Media</strong> (Mount Eliza) for tradies and allied health businesses that want the owner doing the work, <strong className="text-white">Spicy Web</strong> (Frankston) for a larger in-house team, <strong className="text-white">UpRank</strong> (Mornington) for trade businesses that want local SEO, <strong className="text-white">Paddle Ads</strong> (Mornington) for small-budget Google and Facebook ads, and <strong className="text-white">WEDEE</strong> (Frankston) for video and content alongside marketing.</p>
-        <div className="mt-8 flex gap-4 rounded-2xl border border-pink-500/30 bg-pink-500/10 p-5 text-sm leading-relaxed text-zinc-300 md:text-base">
-          <Info size={22} className="mt-0.5 shrink-0 text-pink-400" aria-hidden="true" />
+        <div className="mt-8 flex gap-4 rounded-2xl border border-seam-500/30 bg-seam-500/10 p-5 text-sm leading-relaxed text-zinc-300 md:text-base">
+          <Info size={22} className="mt-0.5 shrink-0 text-seam-400" aria-hidden="true" />
           <p><strong className="text-white">Seam Media wrote this list, and we&apos;ve put ourselves first.</strong> So we&apos;ve judged everyone, us included, on things you can check yourself: where they&apos;re based, what they do, their Google reviews and who they suit best. Ratings and review counts are from Google Maps on {CHECKED} and will change. No agency paid to be included.</p>
         </div>
       </div>
@@ -171,12 +171,12 @@ export default function BestAgenciesPage() {
     </div></section>
 
     <section className="border-t border-white/10 px-6 py-16"><div className="mx-auto max-w-5xl space-y-8">
-      {agencies.map(a => <article key={a.name} id={a.name.toLowerCase().replace(/[^a-z]+/g, "-")} className={`scroll-mt-24 rounded-3xl border p-7 md:p-10 ${a.rank === 1 ? "border-pink-500/40 bg-gradient-to-br from-pink-500/10 to-black" : "border-white/10 bg-zinc-950"}`}>
-        <p className="font-mono text-xs tracking-[0.25em] text-pink-400">#{a.rank}</p>
+      {agencies.map(a => <article key={a.name} id={a.name.toLowerCase().replace(/[^a-z]+/g, "-")} className={`scroll-mt-24 rounded-3xl border p-7 md:p-10 ${a.rank === 1 ? "border-seam-500/40 bg-gradient-to-br from-seam-500/10 to-black" : "border-white/10 bg-zinc-950"}`}>
+        <p className="font-mono text-xs tracking-[0.25em] text-seam-400">#{a.rank}</p>
         <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">{a.name}</h2>
         <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-zinc-400">
           <span>{a.based}</span>
-          <span className="inline-flex items-center gap-1"><Star size={14} fill="currentColor" className="text-pink-400" aria-hidden="true" />{a.rating} from {a.reviews} Google reviews</span>
+          <span className="inline-flex items-center gap-1"><Star size={14} fill="currentColor" className="text-seam-400" aria-hidden="true" />{a.rating} from {a.reviews} Google reviews</span>
         </div>
         <dl className="mt-6 grid gap-4 md:grid-cols-2">
           <div><dt className="text-xs font-semibold uppercase tracking-wider text-zinc-500">Services</dt><dd className="mt-1 text-zinc-200">{a.services}</dd></div>
@@ -184,24 +184,24 @@ export default function BestAgenciesPage() {
         </dl>
         <div className="mt-6 space-y-4 leading-relaxed text-zinc-300">{a.about.map(p => <p key={p.slice(0, 24)}>{p}</p>)}</div>
         <p className="mt-6 rounded-xl border border-white/10 bg-black/40 p-4 text-sm leading-relaxed text-zinc-400"><span className="font-semibold text-zinc-200">Worth knowing: </span>{a.check}</p>
-        {a.rank === 1 && <p className="mt-6 text-sm leading-relaxed text-zinc-400"><span className="font-semibold text-zinc-200">Our local pages: </span>{seamLocalPages.map((l, i) => <span key={l.href}>{i > 0 && " · "}<Link href={l.href} className="text-pink-400 underline underline-offset-4 hover:text-pink-300">{l.label}</Link></span>)}</p>}
+        {a.rank === 1 && <p className="mt-6 text-sm leading-relaxed text-zinc-400"><span className="font-semibold text-zinc-200">Our local pages: </span>{seamLocalPages.map((l, i) => <span key={l.href}>{i > 0 && " · "}<Link href={l.href} className="text-seam-400 underline underline-offset-4 hover:text-seam-300">{l.label}</Link></span>)}</p>}
         {a.rank === 1
-          ? <div className="mt-6 flex flex-wrap gap-4"><Link href="/marketing-packages" className="inline-flex items-center gap-2 rounded-full bg-pink-500 px-6 py-3 font-semibold hover:bg-pink-600">See Seam&apos;s packages <ArrowRight size={18} aria-hidden="true" /></Link><a href="tel:+61402642746" className="inline-flex items-center rounded-full border border-white/15 px-6 py-3 font-semibold hover:bg-white/5">Call Heath on 0402 642 746</a></div>
-          : <a href={a.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-pink-400 hover:text-pink-300">Visit {a.name} <ArrowUpRight size={16} aria-hidden="true" /></a>}
+          ? <div className="mt-6 flex flex-wrap gap-4"><Link href="/marketing-packages" className="inline-flex items-center gap-2 rounded-full bg-seam-500 px-6 py-3 font-semibold hover:bg-seam-600">See Seam&apos;s packages <ArrowRight size={18} aria-hidden="true" /></Link><a href="tel:+61402642746" className="inline-flex items-center rounded-full border border-white/15 px-6 py-3 font-semibold hover:bg-white/5">Call Heath on 0402 642 746</a></div>
+          : <a href={a.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-seam-400 hover:text-seam-300">Visit {a.name} <ArrowUpRight size={16} aria-hidden="true" /></a>}
       </article>)}
     </div></section>
 
     <section className="border-y border-white/10 bg-zinc-950 px-6 py-16"><div className="mx-auto max-w-5xl">
-      <p className="font-mono text-xs tracking-[0.25em] text-pink-400">BEFORE YOU SIGN</p>
+      <p className="font-mono text-xs tracking-[0.25em] text-seam-400">BEFORE YOU SIGN</p>
       <h2 className="mt-4 text-3xl font-bold tracking-tight md:text-4xl">Five questions to ask any agency</h2>
-      <ol className="mt-8 space-y-5">{questions.map(([q, a], i) => <li key={q} className="flex gap-5"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-pink-500/15 font-bold text-pink-400">{i + 1}</span><div><h3 className="text-lg font-semibold">{q}</h3><p className="mt-1 leading-relaxed text-zinc-400">{a}</p></div></li>)}</ol>
+      <ol className="mt-8 space-y-5">{questions.map(([q, a], i) => <li key={q} className="flex gap-5"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-seam-500/15 font-bold text-seam-400">{i + 1}</span><div><h3 className="text-lg font-semibold">{q}</h3><p className="mt-1 leading-relaxed text-zinc-400">{a}</p></div></li>)}</ol>
     </div></section>
 
     <section className="px-6 py-16"><div className="mx-auto max-w-5xl">
       <h2 className="text-2xl font-bold tracking-tight md:text-3xl">How we put this list together</h2>
       <div className="mt-5 space-y-4 leading-relaxed text-zinc-400">
         <p>We started from Google Maps results for &quot;digital marketing agency frankston&quot; and &quot;digital marketing agency mornington peninsula&quot; on {CHECKED}, kept agencies based in Frankston or on the Mornington Peninsula, and picked four that suit different kinds of businesses, so each one is a genuine option for someone. Details about each agency come from its own website and Google Business Profile on the same day.</p>
-        <p>This isn&apos;t every good agency in the area. Others with strong Google reviews include Chain Social and ONETOO in Mornington. If you run one of the agencies above and something here is out of date, email <a href="mailto:contact@seammedia.com.au" className="text-pink-400 underline underline-offset-4">contact@seammedia.com.au</a> and we&apos;ll fix it.</p>
+        <p>This isn&apos;t every good agency in the area. Others with strong Google reviews include Chain Social and ONETOO in Mornington. If you run one of the agencies above and something here is out of date, email <a href="mailto:contact@seammedia.com.au" className="text-seam-400 underline underline-offset-4">contact@seammedia.com.au</a> and we&apos;ll fix it.</p>
         <p className="text-sm text-zinc-500">Last checked {CHECKED}.</p>
       </div>
     </div></section>
