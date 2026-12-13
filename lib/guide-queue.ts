@@ -1226,11 +1226,11 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Track real enquiries", paragraphs: [
           "Count calls of a reasonable length, completed enquiry forms and referral forms, then look at which supports and suburbs bring participants you can help. In one allied health account Seam Media audited, taps on a phone number made up 97% of the reported conversions, which hid what was really working.",
           "Ask new participants and coordinators how they found you, and record it. Word of mouth, coordinator referrals, Google Maps and your website often work together, and a simple note at intake shows which ones to put more time into.",
-          "Seam Media works with NDIS providers across south-east Melbourne. Our page on SEO in Cranbourne explains how we help local businesses rank in Cranbourne and Casey, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
+          "Seam Media works with NDIS providers across south-east Melbourne. Our page on SEO in Cranbourne explains how we help local businesses rank in Cranbourne and Casey, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including the written 60-day review for new Google Ads clients, with the details on that page. If your supports also reach Dandenong, Doveton or Hallam, our page on SEO in Dandenong covers how we work in that area.",
         ] },
       ],
       sources: [ndisCode, ndisPracticeStandards, googleLocal, googleServiceArea, googlePersonalisedAds],
-      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }, { title: "Allied health and NDIS Google Ads", path: "/allied-health-marketing" }],
+      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO in nearby Dandenong", path: "/dandenong/seo" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }, { title: "Allied health and NDIS Google Ads", path: "/allied-health-marketing" }],
     },
   },
   {
@@ -1697,11 +1697,11 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Fast on a phone.", "Clear title and heading on every page.", "You own the domain and the site."] },
         { title: "Check that it brings work", paragraphs: [
           "Send yourself a test enquiry and confirm it arrives. Then check Search Console monthly to see which searches and pages bring visitors, and keep a simple record of calls and forms. For an example of how a trade website's search visibility can grow, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Clicks are visits, not confirmed jobs, so judge the site on the enquiries it brings.",
-          "Seam Media builds and manages websites for local trades. Our page on SEO in Cranbourne covers how we help businesses in Casey show up on Google, and our electrician marketing page explains how the website, Google Maps and Google Ads work together for electrical businesses.",
-        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink] },
+          "Seam Media builds and manages websites for local trades. Our page on SEO in Cranbourne covers how we help businesses in Casey show up on Google, and our electrician marketing page explains how the website, Google Maps and Google Ads work together for electrical businesses. If you also take jobs around Dandenong and Dandenong South, our page on SEO in Dandenong covers that area.",
+        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO in nearby Dandenong", path: "/dandenong/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink] },
       ],
       sources: [energySafeCoes, googleHelpful, googleSeoStarter, googleServiceArea, googleLocal],
-      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "Websites for tradies", path: "/tradie-websites" }, packagesLink],
+      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO in nearby Dandenong", path: "/dandenong/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "Websites for tradies", path: "/tradie-websites" }, packagesLink],
     },
   },
   {
@@ -2005,11 +2005,11 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Help Google find you, and track enquiries", paragraphs: [
           "Give each page a clear title and heading that names the support and the area, keep your Google Business Profile complete, and link your support pages from the homepage. Then record where each enquiry came from, whether a coordinator, Google or word of mouth, so you know what is working.",
           "Keep the site current. Old staff lists, an out-of-date capacity note or a broken form tell visitors nobody is minding the business. A monthly reminder to update the capacity note and test the form takes ten minutes.",
-          "Seam Media builds websites and runs local search for providers across the south-east. Our page on SEO in Cranbourne explains how we help Casey businesses show up on Google, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "NDIS provider marketing", path: "/ndis-marketing" }] },
+          "Seam Media builds websites and runs local search for providers across the south-east. Our page on SEO in Cranbourne explains how we help Casey businesses show up on Google, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including a written 60-day review for new Google Ads clients, with the details on that page. If you also support participants around Dandenong, our page on SEO in Dandenong covers how we work in that area.",
+        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO in nearby Dandenong", path: "/dandenong/seo" }, { title: "NDIS provider marketing", path: "/ndis-marketing" }] },
       ],
       sources: [ndisPracticeStandards, ndisCode, wcag, googleServiceArea, googleTitleLinks],
-      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "NDIS provider marketing", path: "/ndis-marketing" }, packagesLink],
+      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO in nearby Dandenong", path: "/dandenong/seo" }, { title: "NDIS provider marketing", path: "/ndis-marketing" }, packagesLink],
     },
   },
   {
