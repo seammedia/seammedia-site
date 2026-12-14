@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const item = findReleasedGuide(slug);
   if (!item) return { title: "Page not found | Seam Media", robots: { index: false } };
-  return createMetadata({ title: item.guide.title + " | Seam Media", description: item.guide.description, path: item.guide.path, type: "article" });
+  return createMetadata({ title: (item.guide.seoTitle ?? item.guide.title) + " | Seam Media", description: item.guide.description, path: item.guide.path, type: "article" });
 }
 
 export default async function Page({ params }: Props) {

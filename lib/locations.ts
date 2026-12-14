@@ -119,6 +119,8 @@ export const locationProfiles: Record<string, LocationProfile> = {
     nearby: [
       { href: "/frankston", label: "Digital marketing in nearby Frankston" },
       { href: "/frankston/web-design", label: "Web design in Frankston" },
+      // 14 Dec 2026 (sweep page /blog/google-ads-tradies-mornington-peninsula, "google ads mornington" 7.2).
+      { href: "/blog/google-ads-tradies-mornington-peninsula", label: "Google Ads in Mornington for tradies" },
     ],
   },
   "mount-eliza": {

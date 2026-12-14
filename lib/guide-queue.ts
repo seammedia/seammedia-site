@@ -1151,14 +1151,20 @@ export const guideQueue: ScheduledGuide[] = [
     excerpt: "Google Ads for tradies on the Mornington Peninsula: targeting the towns you serve, presence-only location settings, schedules, negatives and tracking real calls.",
     guide: {
       title: "Google Ads for tradies on the Mornington Peninsula: a local setup that pays",
+      // 14 Dec 2026 (seo-loop-seam): search title and description lead with "google ads mornington" (7.2, 273 impressions).
+      seoTitle: "Google Ads Mornington: a local setup for tradies",
       path: "/blog/google-ads-tradies-mornington-peninsula",
-      description: "Google Ads for tradies on the Mornington Peninsula: location targeting by town, presence settings, ad schedules, negatives and call tracking.",
-      published: "2026-11-07", modified: "2026-11-07",
+      description: "Google Ads in Mornington and across the Mornington Peninsula for tradies: target the towns you serve, set schedules, block waste and track real calls.",
+      published: "2026-11-07", modified: "2026-12-14",
       intro: [
         "The Mornington Peninsula is a long stretch of towns, from Mount Eliza and Mornington down to Rosebud, Rye and Sorrento, and across to Hastings. Most tradies do not want to drive all of it for every job. Google Ads can put you at the top of the page for the towns and jobs you choose, but only if the account is set up for the peninsula rather than for all of Melbourne.",
         "This guide covers a practical local setup, using Google's own guidance.",
       ],
       sections: [
+        { title: "Google Ads in Mornington: the short answer", paragraphs: [
+          "Google Ads works for Mornington tradies when the account targets only the peninsula towns you will travel to, runs when someone can answer the phone, blocks searches that will never be paid work, and counts real calls and quote forms rather than clicks. The sections below cover each of those steps, using Google's own guidance.",
+          "If you would rather have it run for you, we manage Google Ads for trades from Mount Eliza, next door to Mornington, and judge the account on enquiries, not clicks. Our Google Ads management page explains how it works, including a free video audit of an existing account within one business day of read-only access.",
+        ] },
         { title: "Target the towns you will travel to", paragraphs: [
           "Set your location targeting to the towns or a radius you are genuinely happy to cover. If a job in Sorrento is not worth the drive from Mornington, leave it out, or put it in a separate campaign with a lower budget. You can add individual suburbs and postcodes, or a radius around your base.",
           "Google lets you target people who are in or regularly in your locations, or people who have shown interest in them. For local trade work, the presence option usually avoids paying for clicks from people elsewhere who are reading about the peninsula, such as someone in another state researching a holiday house.",
@@ -1360,7 +1366,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
       ],
       sources: [googleLocationTargeting, googleMatchTypes, googleNegatives, googleSearchTerms, googleAdSchedule, googleCalls, bpcEngagingBuilder],
-      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, { title: "Google Ads in Mornington for tradies", path: "/blog/google-ads-tradies-mornington-peninsula" }],
     },
   },
   {
@@ -2686,7 +2692,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO for roofing companies", path: "/blog/marketing-for-roofers" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
       ],
       sources: [googleLocationTargeting, googleMatchTypes, googleSearchTerms, googleNegatives, googleAdSchedule, googleCalls],
-      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, { title: "Google Ads in Mornington for tradies", path: "/blog/google-ads-tradies-mornington-peninsula" }, packagesLink],
     },
   },
   {
