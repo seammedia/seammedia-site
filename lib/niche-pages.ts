@@ -728,6 +728,7 @@ export const electricians: NicheConfig = tradePage({
       { title: "Rewires and renovations", copy: "Bigger planned jobs that people research for days, so the page shows your licence, reviews and past work." },
       { title: "Emergency call-outs", copy: "Power outages and tripped safety switches, with ads and a page that lead with your phone number." },
     ],
+    guide: { title: "Read our guide to Google Ads in Frankston for electricians", path: "/blog/google-ads-electricians-frankston" },
   },
 });
 

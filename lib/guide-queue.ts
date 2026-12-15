@@ -2057,7 +2057,8 @@ export const guideQueue: ScheduledGuide[] = [
           "Set up conversion tracking for completed quote forms and for calls from your ads and website, counting only calls above a minimum length. Then note which enquiries became jobs. After a few months you will know which job types and suburbs pay for themselves.",
           "Give it time. Landscaping enquiries often take weeks to turn into a signed job, so judge the campaign on quote requests and jobs won over two or three months, not on the first fortnight.",
           "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, our page on SEO in Frankston covers showing up in the unpaid results and on Google Maps as well, and our landscaper marketing page covers websites, Google Maps and Google Ads for landscapers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }] },
+          "For the same settings worked through for another local trade, see our guide to Google Ads in Frankston for electricians.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads in Frankston for electricians", path: "/blog/google-ads-electricians-frankston" }] },
       ],
       sources: [googleLocationTargeting, googleNegatives, googleSearchTerms, googleMatchTypes, googleAdSchedule, googleCalls],
       links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
@@ -2239,8 +2240,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Track which searches bring enquiries", paragraphs: [
           "Set up Google Search Console, which is free, and check monthly which searches bring people to each page and where those pages rank. When a project or service page starts showing up for a suburb you want more work in, add another project from that area and link to it.",
           "Record where each enquiry came from and which ones became contracts. Building SEO is slow to show results, because projects are planned months ahead, so judge it over six to twelve months on enquiries and jobs won rather than on rankings alone.",
-          "Seam Media runs local search for building and trade businesses across the south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google and Google Maps, our page on SEO services in Mount Eliza covers builders working the suburbs just south, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO services in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
+          "Seam Media runs local search for building and trade businesses across the south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google and Google Maps, our page on SEO services in Mount Eliza covers builders working the suburbs just south, our page on SEO on the Mornington Peninsula covers builders working Mornington, Mount Martha and the towns further down, and our builder marketing page covers websites, Google Maps and Google Ads for builders, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO services in Mount Eliza", path: "/mount-eliza/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }] },
       ],
       sources: [bpcEngagingBuilder, googleLocal, googleServiceArea, googleReviews, googleReviewPolicy, googleSeoStarter, googleTitleLinks],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for builders", path: "/builder-marketing" }, fencerLink, packagesLink],
@@ -2297,14 +2298,19 @@ export const guideQueue: ScheduledGuide[] = [
     excerpt: "Google Ads for electricians in Frankston: target the suburbs you want, split urgent and planned work, bid by job value, send clicks to matching pages, block wasted searches and count calls that become jobs.",
     guide: {
       title: "Google Ads for electricians in Frankston: local targeting and job-value bids",
+      seoTitle: "Google Ads Frankston: a local setup for electricians",
       path: "/blog/google-ads-electricians-frankston",
-      description: "Google Ads for electricians in Frankston: local targeting, urgent vs planned work, bids by job value, landing pages, negatives and call tracking.",
-      published: "2026-12-03", modified: "2026-12-03",
+      description: "Google Ads in Frankston for electricians: target local suburbs, split urgent and planned work, bid by job value, block waste and track real calls.",
+      published: "2026-12-03", modified: "2026-12-15",
       intro: [
         "Electrical work splits into two kinds of search. Someone in Seaford with no power or a tripping safety switch wants an electrician now and will call the first one who looks reliable. Someone in Mount Eliza planning a switchboard upgrade, solar battery or a kitchen rewire will compare a few electricians before asking for quotes. Google Ads can reach both, but they need different ads, pages and budgets.",
         "This guide covers the settings that matter most for an electrical business around Frankston, so your budget goes on the jobs you want.",
       ],
       sections: [
+        { title: "Google Ads in Frankston: the short answer", paragraphs: [
+          "Google Ads works for a Frankston electrician when the account targets only the suburbs you will drive to, keeps urgent call-outs and planned jobs in separate campaigns, puts more budget on the jobs worth most to you, blocks searches that will never be paid work, and counts real calls and quote forms rather than clicks. The sections below cover each of those steps, using Google's own guidance.",
+          "If you would rather have it run for you, we manage Google Ads for trades from Mount Eliza, a short drive from Frankston, and judge the account on enquiries, not clicks. Our Google Ads management page explains how it works, including a free video audit of an existing account within one business day of read-only access.",
+        ], links: [{ title: "Google Ads management", path: "/google-ads-management" }] },
         { title: "Target the suburbs you actually want to drive to", paragraphs: [
           "Set location targeting to the suburbs or radius you are happy to cover, such as Frankston, Frankston South, Seaford, Carrum Downs, Langwarrin, Skye and Mount Eliza, rather than all of Melbourne. An urgent call-out 40 minutes away rarely pays for the travel.",
           "Check the location option too. Google Ads can show ads to people in your area or to people who show interest in it. For a local electrician, people who are in, or regularly in, your area are usually the right choice. Google's help page explains the difference.",
@@ -2512,7 +2518,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Track which jobs come from where", paragraphs: [
           "Ask every new client how they found you and record it with the job value: Google Maps, your website, a Facebook ad, a builder or a referral. After a few months you will know which marketing pays for itself.",
           "Seam Media helps trades across the peninsula get found and chosen. Our page for a digital marketing agency in Mount Eliza explains how we work with local businesses, our page on SEO in Mount Eliza covers how painters can show up for searches like \"painter Mount Eliza\" without paying for every click, and our tradie marketing page covers websites, Google Maps and Google Ads for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
+          "If most of your repaints are further down the peninsula, in Mornington, Mount Martha or beyond, our page on SEO on the Mornington Peninsula covers how we work across those towns.",
+        ], links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleReviews, googleReviewPolicy, metaLocations, googleHelpful],
       links: [{ title: "Digital marketing agency in Mount Eliza", path: "/mount-eliza" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
@@ -2958,7 +2965,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Set a budget you can keep up", paragraphs: [
           "Google Ads works best when it runs steadily long enough to learn which searches turn into calls. Pick a daily budget you can sustain for at least a couple of months, and change one thing at a time so you can see what made the difference.",
           "Seam Media manages Google Ads for plumbers and other trades in Frankston and across the south-east. Our page on digital marketing in Frankston explains how we work with local businesses, our Google Ads management page covers how we run accounts, and our plumber marketing page includes an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }] },
+          "Our guide to Google Ads in Frankston for electricians covers the same local settings for another trade, including splitting urgent call-outs from planned work.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, { title: "Google Ads in Frankston for electricians", path: "/blog/google-ads-electricians-frankston" }] },
       ],
       sources: [googleLocationTargeting, googleMatchTypes, googleSearchTerms, googleNegatives, googleAdSchedule, googleCalls],
       links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
