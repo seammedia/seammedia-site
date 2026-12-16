@@ -71,8 +71,9 @@ const relatedGuides: Record<string, { href: string; label: string }> = {
     label: "Setting up a Google Business Profile for a mobile allied health practice",
   },
   "tradie-websites": {
-    href: "/blog/leasing-website-benefits",
-    label: "What to consider before leasing a website",
+    // 16 Dec 2026 (seo-loop-seam): was the leasing guide, which the footer already links.
+    href: "/blog/tradie-website-design",
+    label: "Web design for tradies: a page-by-page plan",
   },
 };
 

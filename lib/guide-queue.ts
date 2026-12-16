@@ -84,7 +84,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], checklist: ["Send yourself a test enquiry every few months.", "Track calls and forms, not just clicks.", "Review Search Console monthly."] },
       ],
       sources: [googleHelpful, googleServiceArea, googleLocal],
-      links: [{ title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
+      links: [{ title: "Web design for tradies: a page-by-page plan", path: "/blog/tradie-website-design" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
     },
   },
   {
@@ -613,14 +613,20 @@ export const guideQueue: ScheduledGuide[] = [
     excerpt: "Tradie website design, page by page: what the homepage, service pages, area pages, about page and contact page each need to turn visitors into calls and quote requests.",
     guide: {
       title: "Tradie website design: a page-by-page plan",
+      // 16 Dec 2026 (seo-loop-seam): search title and description lead with "web design for tradies" (184 impressions at 23.8).
+      seoTitle: "Web Design for Tradies: a page-by-page plan",
       path: "/blog/tradie-website-design",
-      description: "Tradie website design page by page: what the homepage, service, area, about, project and contact pages need to turn visitors into calls and quotes.",
-      published: "2026-10-26", modified: "2026-10-26",
+      description: "Web design for tradies, page by page: what the homepage, service, area, project and contact pages need to turn phone visitors into calls and quotes.",
+      published: "2026-10-26", modified: "2026-12-16",
       intro: [
         "Most tradie websites have the same handful of pages, but small design decisions on each one decide whether a visitor calls or hits the back button. This guide walks through a typical trade business website page by page and explains what each page needs to do, what to put on it and what to leave off.",
         "It assumes most visitors are on a phone, in a hurry and comparing you with two or three other businesses, because that is how most trade searches happen.",
       ],
       sections: [
+        { title: "Web design for tradies: the short answer", paragraphs: [
+          "Good web design for tradies does one job: it turns a search on a phone into a call or a quote request. That takes a fast site, your phone number one tap away, a separate page for each main service, honest detail on the areas you cover, photos of your own work, genuine reviews and a short quote form. How it looks matters, but mostly because a tidy, current site makes people comfortable calling.",
+          "If you would rather have it built for you, our Smart Website is $99 a week plus GST with no setup fee. It has no cap on pages, texts back missed calls and sends every enquiry to your phone. Ecommerce, custom functionality and complex builds are quoted separately.",
+        ], links: [{ title: "Websites for tradies: what we build", path: "/tradie-websites" }] },
         { title: "Homepage: answer the three questions fast", paragraphs: [
           "The top of the homepage, before any scrolling on a phone, should tell visitors what you do, where you do it and how to contact you. A clear heading such as \"Plumbing and hot water repairs across the Mornington Peninsula\", a tap-to-call button and a short quote button are enough. Big sliders and slogans push those answers down the page.",
           "Below that, link your main services, show a few photos of your own work, add genuine reviews and repeat the contact options. Keep it short; the homepage's job is to send people to the right service page or straight to the phone.",
@@ -646,6 +652,12 @@ export const guideQueue: ScheduledGuide[] = [
           "Use one consistent call to action across the site, such as \"Call now\" and \"Get a quote\", in the same colour and place on every page. Visitors should never have to hunt for how to contact you.",
           "Then measure: Search Console shows which searches and pages bring visitors, and call and form tracking shows which visitors become enquiries. Seam Media builds and looks after websites for tradies; our tradie websites page explains how, and the South East Fencer case study shows a trade website's search visibility building over time.",
         ] },
+      ],
+      faqs: [
+        { q: "What pages does a tradie website need?", a: "Most trade businesses need a homepage, a page for each main service, area pages where you have something genuine to say, a projects or reviews page, an about page and a contact page. Start with the homepage, your most valuable services and contact, then add the rest as you collect photos and reviews." },
+        { q: "How much does web design for tradies cost?", a: "It depends on who builds it and what is included. Our Smart Website is $99 a week plus GST, billed weekly, with no setup fee. Growth, at $235 a week plus GST, adds social media, full local SEO and one ad platform. Ecommerce, custom functionality and complex builds are quoted separately." },
+        { q: "Can I keep my existing website and just improve it?", a: "Often, yes. If the site loads quickly on a phone and you can edit it, adding service pages, real photos and a clear call button may be enough. If you replace it, keep the pages that already bring visits from Google and redirect any addresses that change." },
+        { q: "What should I ask a web designer before signing up?", a: "Ask who owns the domain and the website, whether old pages will be redirected, how calls and forms will be tracked, what ongoing changes cost and what happens to the site if you leave. Get the answers in writing before any work starts." },
       ],
       sources: [googleSeoStarter, googleTitleLinks, googleHelpful, googleServiceArea],
       links: [{ title: "Websites for tradies", path: "/tradie-websites" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
@@ -1142,7 +1154,7 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
       ],
       sources: [ahpraGuidelines, physioBoard, googleLocal, googleServiceArea, googleReviewPolicy],
-      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, { title: "SEO and digital marketing agency in Mount Eliza", path: "/mount-eliza" }, packagesLink],
     },
   },
   {
@@ -1535,7 +1547,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink] },
       ],
       sources: [energySafeCoes, googleHelpful, googleSeoStarter, googleServiceArea, googleLocal],
-      links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, packagesLink],
+      links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "Web design for tradies: a page-by-page plan", path: "/blog/tradie-website-design" }, packagesLink],
     },
   },
   {
@@ -1579,7 +1591,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, ahpraGuidelines, ahpraBoards, googlePersonalisedAds, googleLocationTargeting, ndisCode],
-      links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, { title: "SEO and digital marketing agency in Mount Eliza", path: "/mount-eliza" }, packagesLink],
     },
   },
   {
@@ -1795,7 +1807,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, fencerLink] },
       ],
       sources: [googleLocal, googleProfileRules, googleServiceArea, googleHelpful, googleSeoStarter, googleReviewPolicy],
-      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "SEO for tradies", path: "/tradie-seo" }, packagesLink],
+      links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "SEO for tradies", path: "/tradie-seo" }, { title: "SEO and digital marketing agency in Mount Eliza", path: "/mount-eliza" }, packagesLink],
     },
   },
   {
@@ -2429,7 +2441,7 @@ export const guideQueue: ScheduledGuide[] = [
         ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }] },
       ],
       sources: [googleHelpful, googleServiceArea, googleTitleLinks, googleSeoStarter, googleLocal],
-      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Tradie websites", path: "/tradie-websites" }, packagesLink],
+      links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for plumbers", path: "/plumber-marketing" }, { title: "Tradie websites", path: "/tradie-websites" }, { title: "Web design for tradies: a page-by-page plan", path: "/blog/tradie-website-design" }, packagesLink],
     },
   },
   {
