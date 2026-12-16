@@ -33,9 +33,10 @@ export async function POST(request: NextRequest) {
   const phone = field("phone", 30);
   if (!name || !business) return reply(400, { error: "Please add your name and business." });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply(400, { error: "Please enter a valid email address." });
-  if (!/^\+?\d{8,15}$/.test(phone.replace(/[\s()-]/g, ""))) return reply(400, { error: "Please enter a valid mobile number." });
+  const sample = field("offer") === "social-199";
+  if (!sample && !/^\+?\d{8,15}$/.test(phone.replace(/[\s()-]/g, ""))) return reply(400, { error: "Please enter a valid mobile number." });
   const badPhone = phoneProblem(phone);
-  if (badPhone) return reply(400, { error: field("offer", 30) === "quick-job" ? badPhone.split(" I only use it")[0] : badPhone });
+  if (!sample && badPhone) return reply(400, { error: field("offer", 30) === "quick-job" ? badPhone.split(" I only use it")[0] : badPhone });
 
   // offer "smart-website" comes from /smart-website (8 Nov 2026); the lead manager sends the Smart Website reply instead of the guide
   const offer = field("offer", 30);
@@ -51,13 +52,19 @@ export async function POST(request: NextRequest) {
   // Guide forms (not /smart-website) ask industry and monthly budget (10 Nov 2026)
   const industry = field("industry", 60);
   const budget = field("budget", 60);
+  if (sample) {
+    if (!/^@?[A-Za-z0-9_.]{1,30}$/.test(social) || !trade || /[\r\n]/.test(name+business+trade+email))
+      return reply(400,{error:"Please include your Instagram handle and the service or product to feature."});
+    Object.assign(lead,{offer,social,trade,qualified:"no",measurement:field("measurement")==="yes"?"yes":"no"});
+    delete lead.phone_number;
+  }
   if (quickJob) {
     const fields = readQuickJobFields(field);
     if ("error" in fields) return reply(400, { error: fields.error });
     Object.assign(lead, fields, { offer });
     if (!lead.website) delete lead.website;
   }
-  if (!smart && !quickJob) {
+  if (!smart && !quickJob && !sample) {
     if (!(INDUSTRIES as readonly string[]).includes(industry)) return reply(400, { error: "Please choose your industry." });
     if (!ALL_BUDGETS.includes(budget)) return reply(400, { error: "Please choose a monthly marketing budget." });
     lead.industry = industry;
@@ -105,7 +112,7 @@ export async function POST(request: NextRequest) {
         signal: AbortSignal.timeout(12000),
         cache: "no-store",
       });
-      if (res.ok) return reply(200, { ok: true });
+      if (res.ok) return reply(200, { ok: true, duplicate: sample && (await res.json()).duplicate === true });
     } catch {
       // Fall through to the relay.
     }
@@ -118,13 +125,13 @@ export async function POST(request: NextRequest) {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Seam-Form-Secret": secret },
       body: JSON.stringify({
-        form: quickJob ? "Quick job: REPLY BY HAND (lead manager was unavailable)" : smart ? "Smart Website ($99/wk): REPLY BY HAND (lead manager was unavailable)" : socialManager ? "Social media manager: REPLY BY HAND (lead manager was unavailable)" : websiteOffer ? "Website offer: REPLY BY HAND (lead manager was unavailable)" : websiteGuide ? "Tradie website guide: SEND THE PDF BY HAND (lead manager was unavailable)" : "Social media guide: SEND THE PDF BY HAND (lead manager was unavailable)",
+        form: sample ? "Social $199 sample, email only, prepare by hand" : quickJob ? "Quick job: REPLY BY HAND (lead manager was unavailable)" : smart ? "Smart Website ($99/wk): REPLY BY HAND (lead manager was unavailable)" : socialManager ? "Social media manager: REPLY BY HAND (lead manager was unavailable)" : websiteOffer ? "Website offer: REPLY BY HAND (lead manager was unavailable)" : websiteGuide ? "Tradie website guide: SEND THE PDF BY HAND (lead manager was unavailable)" : "Social media guide: SEND THE PDF BY HAND (lead manager was unavailable)",
         name, business, email, phone,
         ...(quickJob ? { budget: lead.budget, qualified: lead.qualified, message: [`Job: ${lead.job}`, `Timing: ${lead.timing}`, website && `Website: ${website}`, `Details: ${lead.details}`].filter(Boolean).join(" | ") } : {}),
         ...(industry ? { industry, budget, qualified: lead.qualified } : {}),
         ...(reviews ? { reviews } : {}),
-        ...(smart || websiteOffer || socialManager ? { message: [trade && `Does: ${trade}`, website && `Website: ${website}`, social && `Social: ${social}`].filter(Boolean).join(" | ") } : {}),
-        page: quickJob ? "https://www.seammedia.com.au/quick-jobs" : smart ? "https://www.seammedia.com.au/smart-website" : socialManager ? "https://www.seammedia.com.au/social-media-manager" : websiteOffer ? "https://www.seammedia.com.au/website-offer" : websiteGuide ? "https://www.seammedia.com.au/website-guide" : "https://www.seammedia.com.au/social-media-guide",
+        ...(sample || smart || websiteOffer || socialManager ? { message: [trade && `Does: ${trade}`, website && `Website: ${website}`, social && `Social: ${social}`].filter(Boolean).join(" | ") } : {}),
+        page: sample ? "https://www.seammedia.com.au/social-199" : quickJob ? "https://www.seammedia.com.au/quick-jobs" : smart ? "https://www.seammedia.com.au/smart-website" : socialManager ? "https://www.seammedia.com.au/social-media-manager" : websiteOffer ? "https://www.seammedia.com.au/website-offer" : websiteGuide ? "https://www.seammedia.com.au/website-guide" : "https://www.seammedia.com.au/social-media-guide",
         submitted_at: new Date().toISOString(),
         ...(lead.utm_campaign ? { utm_campaign: lead.utm_campaign } : {}),
       }),
