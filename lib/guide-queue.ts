@@ -567,12 +567,16 @@ export const guideQueue: ScheduledGuide[] = [
       title: "NDIS provider website checklist: what participants and coordinators look for",
       path: "/blog/ndis-provider-website-checklist",
       description: "An NDIS provider website checklist: plain-language supports, service areas, capacity, funding details, referral forms, accessibility and ethical content.",
-      published: "2026-10-25", modified: "2026-10-25",
+      published: "2026-10-25", modified: "2026-12-18",
       intro: [
         "An NDIS provider's website is read by several different people: participants, families and carers, support coordinators and plan managers. Each wants slightly different information, but all of them want to find it quickly and in plain language. A website that answers their questions clearly does more than one with polished photos and vague promises.",
         "Use this checklist to review your current site or brief a new one.",
       ],
       sections: [
+        // 18 Dec 2026 (seo-loop-seam): answer-first section for "ndis website checklist" (46 impressions at 16.3).
+        { title: "NDIS website checklist: the short answer", paragraphs: [
+          "A good NDIS provider website lets a participant, family member or support coordinator check in about a minute whether you fit: what you offer, where, whether you have capacity, how they can fund it and how to get in touch. If your site answers those questions in plain language, works for people using assistive technology and stays honest about what you can deliver, it covers what matters most. The sections below explain each item.",
+        ], checklist: ["Your supports, who you help and where, at the top of the homepage.", "A plain-language page for each main support.", "Areas covered, current capacity and registration status.", "Funding types accepted and how service agreements and invoicing work.", "Phone, email, a short form and a referral page for coordinators.", "Pages that meet WCAG basics and work with a keyboard and screen reader.", "A team page with real photos and a named intake contact.", "Accurate, honest content that follows the NDIS Code of Conduct."] },
         { title: "Explain your supports in plain language", paragraphs: [
           "Start the homepage with what you do, who for and where. List your supports in the words participants and families use, and give the main ones their own pages. A support page should explain what the support involves, who it suits, how it is delivered and what happens after someone gets in touch.",
           "Avoid jargon where you can, and explain NDIS terms when you need them. Many participants and families are new to the scheme.",
@@ -1047,7 +1051,7 @@ export const guideQueue: ScheduledGuide[] = [
           "A page each for your main services, such as paediatric OT, NDIS physiotherapy or home visits for older clients, helps people and Google understand what you do. Each page should say who it is for, what a first appointment involves, where you see people and how funding or rebates work with you.",
           "Plain language matters. Families and older clients often search in everyday words, such as help for a child's handwriting or rehab after a knee replacement, rather than clinical terms.",
           "Add a short page about each practitioner with their qualifications and areas of interest, written factually. People choosing a health provider want to know who they will see, and referrers want to match a client to the right person. Keep the details current when staff change.",
-        ] },
+        ], links: [{ title: "Website design in Frankston", path: "/frankston/web-design" }] },
         { title: "Make referrers' lives easy", paragraphs: [
           "Support coordinators, plan managers, GPs and schools want quick answers: do you have capacity, which areas do you cover, which funding do you accept, and how do they refer? Put those answers on a referrals page with a simple form or email address, and keep your capacity information current. A stale waitlist note costs referrals.",
           "If you are an NDIS provider, say whether you are registered and which plan types you can work with, so coordinators can check before they call.",
@@ -1410,7 +1414,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Make the site easy to use", paragraphs: [
           "Your audience includes people with disability, so accessibility is part of doing the job well. The Web Content Accessibility Guidelines are the common reference. Start with readable text sizes, strong colour contrast, descriptive link text, captions on videos, descriptions on meaningful images, and forms that work with a keyboard and a screen reader.",
           "Offer more than one way to contact you, such as phone, email and a form, and say how someone can get help with the form. Test the site on a phone, since that is how many people will find you. Ask someone outside your organisation to find a support and make an enquiry while you watch, because the places they get stuck are usually the things to fix first.",
-        ] },
+        ], links: [{ title: "NDIS website checklist", path: "/blog/ndis-provider-website-checklist" }] },
         { title: "Add the details coordinators look for", paragraphs: [
           "A short referrals page does a lot of work: what you need to receive, who to send it to and how quickly you reply. Add your registration status, the plan types you can work with and a dated note on current capacity. Registered or not, the NDIS Code of Conduct applies, so keep everything accurate and avoid promises about outcomes. If your team includes Ahpra-registered practitioners, Ahpra's advertising guidelines also apply to the website.",
         ], checklist: ["Referrals page with named contact.", "Registration status and plan types stated.", "Dated capacity note."] },
@@ -1744,7 +1748,7 @@ export const guideQueue: ScheduledGuide[] = [
           "If people come to you, show your address, hours, parking and access on your Google Business Profile and website. If you visit homes, schools, kindergartens or aged care, set service areas on your profile and hide the address if clients don't come to you. Name the suburbs you actually reach, such as Frankston, Seaford, Carrum Downs, Langwarrin and Mount Eliza, and say where your range ends.",
           "Google says local results depend mainly on relevance, distance and prominence. Accurate categories, the services you really offer and genuine reviews all help, but setting a wide service area won't make you appear everywhere.",
           "If you do both, keep one Business Profile for the clinic and explain home and school visits on your website, with the suburbs you reach and any difference in wait times. Parents and referrers can then pick the option that suits them without a phone call to find out.",
-        ] },
+        ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }] },
         { title: "Reach referrers, not just searchers", paragraphs: [
           "Much OT work comes through referrers: GPs, paediatricians, support coordinators, schools, case managers and other allied health practitioners. Give them a referral page with a short form, what you need from them, your current wait time and a named contact. Acknowledge every referral quickly.",
           "A short, useful note to local GPs and schools about who you see and how to refer often does more than an advertising campaign. Keep it factual, and keep your capacity information current so referrers trust it.",
@@ -2015,7 +2019,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Make the site accessible", paragraphs: [
           "Build to the Web Content Accessibility Guidelines (WCAG): good colour contrast, text that can be enlarged, headings in order, descriptive link text, images with alt text, captions on videos and forms that work with a keyboard and screen reader. Test it on a phone, because that is how most people will see it.",
           "Write in plain language and keep pages short. If you can, offer an Easy Read version of key information, such as your services and how to make a complaint, and list other ways to contact you, such as phone, text or email.",
-        ], checklist: ["WCAG basics checked on every template.", "Plain-language pages, with Easy Read where you can.", "Several ways to get in touch."] },
+        ], checklist: ["WCAG basics checked on every template.", "Plain-language pages, with Easy Read where you can.", "Several ways to get in touch."], links: [{ title: "The full NDIS website checklist", path: "/blog/ndis-provider-website-checklist" }] },
         { title: "Give coordinators a referral path", paragraphs: [
           "Make a referral page for support coordinators, plan managers and allied health professionals. Include a short form, the information you need, how quickly you respond and a named contact. Then acknowledge every referral promptly, even when the answer is that you are full.",
           "Use photos and stories only with written consent, and never share details that could identify a participant without it.",
@@ -2643,7 +2647,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Answer the practical questions first", paragraphs: [
           "Many people delay booking because they're unsure about the process. Put the answers on your website where they're easy to find: current wait times, session fees, how rebates and referrals work at your practice, whether you see children, couples or adults, and whether sessions are in person, by telehealth or both.",
           "Keep it honest and current. If a psychologist has closed their books, say so and point people to someone who has availability. A dated note on availability saves calls for both sides.",
-        ], checklist: ["Wait times and availability, kept current.", "Fees and how referrals work at your practice.", "In person, telehealth or both, stated clearly."] },
+        ], checklist: ["Wait times and availability, kept current.", "Fees and how referrals work at your practice.", "In person, telehealth or both, stated clearly."], links: [{ title: "Website design for Frankston practices", path: "/frankston/web-design" }] },
         { title: "Introduce each psychologist properly", paragraphs: [
           "People want to know who they will be talking to. Give each psychologist a page or profile with a photo, their registration type, the areas they work with, such as anxiety, trauma or adolescents, and the approaches they use, in plain words.",
           "A short, warm introduction does more than a list of qualifications. Keep it factual, and avoid claims that one psychologist is better than another or that a treatment will work for everyone.",
@@ -2832,7 +2836,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Make the site accessible and easy to read", paragraphs: [
           "Many visitors use screen readers, magnification or simplified layouts, and some are reading on behalf of someone else. Follow the main points of the Web Content Accessibility Guidelines: good colour contrast, readable text, alt text on images, captions on videos and forms that work with a keyboard.",
           "Write in plain language with short sentences and clear headings. Consider an Easy Read version of key pages, such as how to get started and how to make a complaint.",
-        ] },
+        ], links: [{ title: "NDIS provider website checklist", path: "/blog/ndis-provider-website-checklist" }] },
         { title: "Use photos and stories only with consent", paragraphs: [
           "Real photos of your team and community activities build trust far more than stock images. Get written consent before using any participant's photo, name or story, explain where it will appear and make it easy to withdraw.",
           "Many providers find that photos of staff, vehicles and local places, like the Frankston foreshore or community venues, tell the story without featuring participants at all.",
@@ -2909,7 +2913,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Answer the practical questions on your website", paragraphs: [
           "Put the basics where people can find them in seconds: what happens at a first appointment, how long it takes, fees for initial and follow-up visits, whether you offer health fund rebates on the spot, parking and access, and your opening hours, including early mornings, evenings and Saturdays if you open then.",
           "Online booking matters. If people can see available times and book without calling, more of them will book outside business hours. Link to it from every page and from your Google profile.",
-        ], checklist: ["First appointment explained in plain words.", "Fees and rebate information kept current.", "Online booking linked from every page."] },
+        ], checklist: ["First appointment explained in plain words.", "Fees and rebate information kept current.", "Online booking linked from every page."], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }] },
         { title: "Keep your Google profile complete and accurate", paragraphs: [
           "Searches like \"chiropractor Frankston\" show map results before websites. Fill in the primary category, the services you offer, accurate hours, photos of the clinic and your booking link, and make sure the details match your website. Google says local results depend mainly on relevance, distance and prominence, so a complete profile and steady genuine reviews both help.",
           "Ask patients for reviews in a way that follows Google's rules: ask everyone, never offer anything in return. Reply in general terms and never confirm someone is a patient or discuss their care in a public reply.",
