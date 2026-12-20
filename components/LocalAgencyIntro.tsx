@@ -116,8 +116,8 @@ const areas: Record<string, {
     ],
     nearby: "We also work with businesses in Mount Martha, Mount Eliza, Moorooduc, Frankston and across the Mornington Peninsula.",
     seoLabel: "SEO in Mornington and the Mornington Peninsula",
-    // 22 Oct 2026: links the "seo mount eliza" owner page.
-    nearbyLink: { href: "/mount-eliza/seo", label: "SEO in nearby Mount Eliza" },
+    // 22 Oct 2026: links the "seo mount eliza" owner page. 20 Dec 2026: anchor now "SEO company" (money search "seo company mount eliza").
+    nearbyLink: { href: "/mount-eliza/seo", label: "SEO company in nearby Mount Eliza" },
     // 12 Nov 2026 (money search "seo frankston"): links the Frankston SEO owner page.
     nearbySeoLink: { href: "/frankston/seo", label: "SEO services in nearby Frankston" },
     faqs: [
