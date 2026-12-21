@@ -772,6 +772,7 @@ export const landscapers: NicheConfig = tradePage({
       { title: "Turf and maintenance", copy: "Lower bids, or left to your Google profile, so the ad budget follows the bigger jobs." },
       { title: "Photos everywhere", copy: "Project photos on your Google profile and on every page, because landscaping sells on what people can see." },
     ],
+    guide: { title: "Read our guide to marketing for landscapers", path: "/blog/marketing-for-landscapers" },
   },
 });
 

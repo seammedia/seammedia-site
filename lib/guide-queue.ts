@@ -722,13 +722,17 @@ export const guideQueue: ScheduledGuide[] = [
     guide: {
       title: "Marketing for landscapers: more of the projects you want to quote",
       path: "/blog/marketing-for-landscapers",
-      description: "Marketing for landscapers: project photos, a strong Google profile, service pages, better enquiry forms, seasonal planning and tracking what pays.",
-      published: "2026-10-28", modified: "2026-10-28",
+      description: "Marketing for landscapers in plain English: what to do first, SEO, Google Ads, project photos, quote forms, quiet seasons and tracking what pays.",
+      published: "2026-10-28", modified: "2026-12-21",
       intro: [
         "Landscaping is sold on pictures. A homeowner planning a backyard makeover, new paving or a retaining wall wants to see work like theirs, done nearby, by someone who will turn up and answer the phone. The landscapers who win those jobs usually make it easy to see their work, easy to enquire and easy to trust.",
         "This guide covers practical marketing for landscaping businesses, from photos and Google to enquiry forms, seasonal planning and measurement.",
       ],
       sections: [
+        { title: "Marketing for landscapers: the short answer", paragraphs: [
+          "The marketing that works for most landscapers comes down to four things: a complete Google Business Profile with regular project photos and reviews, a website with a page for each type of job you want, a quote form that filters out poor fits, and Google Ads on your highest-value work once the first three are in place.",
+          "Start with the profile and photos, because they cost time rather than money and every other channel relies on them. Add social media if you will keep posting finished jobs, and add ads when you have room in the calendar for more work.",
+        ], checklist: ["First: Google profile, project photos and reviews.", "Next: a website page for each priority job, with a short quote form.", "Then: Google Ads on makeovers, paving or retaining walls.", "Always: record where each quote request came from."] },
         { title: "Decide which jobs you want more of", paragraphs: [
           "Landscaping covers very different work: full design and construct projects, paving and retaining walls, turf and garden makeovers, and ongoing maintenance. Each attracts different customers with different budgets. Before spending on marketing, decide which two or three types of job you want more of, and build your website, Google profile and any ads around those.",
           "If maintenance contracts keep the business steady and projects bring the margin, say both clearly, but give the projects the most space. A homepage that tries to be everything to everyone usually ends up telling nobody much.",
@@ -743,6 +747,11 @@ export const guideQueue: ScheduledGuide[] = [
           "Google says local results depend mainly on relevance, distance and prominence. Accurate services, regular photos and a steady flow of genuine reviews all help. Ask every customer for a review when the job is finished, and never offer a discount or extra work in return, as Google's policies do not allow incentives.",
           "On your website, give each priority job its own page with photos, what affects the price, typical timeframes and a clear way to enquire. Someone searching for retaining walls or paving in their suburb is more likely to find and trust a page about exactly that than a general services list.",
         ] },
+        { title: "SEO for landscapers: what to work on", paragraphs: [
+          "SEO for landscapers is the work that gets you shown on Google without paying for each click. It has two parts: the map results, which come from your Google Business Profile, and the ordinary results below them, which come from the pages on your website.",
+          "For the ordinary results, build a page for each main job, such as paving, retaining walls or garden design, and use the words customers use rather than trade terms. Add a page for an area only where you have finished jobs to show and something specific to say, such as sloping blocks, sandy soil or tight side access. Copying one page and swapping the suburb name does not help customers, and Google's spam policies warn against it.",
+          "Project photos help here too. Give each photo a short, plain description, put it on the matching job page and link that page from your homepage. Then use Search Console to see which searches bring people in, and improve the pages that are already being shown.",
+        ], links: [{ title: "SEO for landscapers on the Mornington Peninsula", path: "/blog/seo-landscapers-mornington-peninsula" }, { title: "Google Ads for landscapers in Frankston", path: "/blog/google-ads-landscapers-frankston" }] },
         { title: "Qualify enquiries before you drive out", paragraphs: [
           "Measuring and quoting takes time, so your enquiry form should collect what you need to decide whether a job is a fit. Ask for the suburb, the type of work, a rough timeframe, a budget range and an option to upload a photo of the area. Keep it short: name, phone, suburb, job type and budget range are usually enough to start.",
           "A budget range on the form saves both sides time. It is easier to explain on the phone that a full makeover usually needs a bigger budget than to discover it on site after an hour's drive. Reply quickly, even if only to book a call, because many people contact two or three businesses at once.",
@@ -756,7 +765,12 @@ export const guideQueue: ScheduledGuide[] = [
           "Record where each enquiry came from and which ones became jobs: Google Maps, search, ads, referrals or social media. Over a season this shows which channels bring the projects you want. Seam Media's landscaper marketing page explains how we run Google profiles, websites and Google Ads for landscaping businesses, and our tradie marketing page covers the wider approach.",
         ] },
       ],
-      sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviewPolicy],
+      faqs: [
+        { q: "What is the best way to market a landscaping business?", a: "Start with a complete Google Business Profile, good photos of finished jobs and a steady flow of genuine reviews. Then give each job you want more of its own website page, and add Google Ads when you have room for more work." },
+        { q: "Should landscapers use SEO or Google Ads?", a: "They do different jobs. Google Ads can bring enquiries soon after it is set up, but you pay for each click. SEO takes longer to build and keeps working between campaigns. Many landscapers use ads for their biggest jobs while their profile and website pages improve." },
+        { q: "Is social media worth it for landscapers?", a: "It can be, because landscaping is visual. Before and after photos and short walk-through videos give people a reason to remember you. Treat it as support for your Google profile and website, which is where people look when they are ready to ask for a quote." },
+      ],
+      sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviewPolicy, googleSpam],
       links: [{ title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
     },
   },
@@ -1070,8 +1084,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure enquiries, not clicks", paragraphs: [
           "Track calls of a reasonable length, completed enquiry forms and referral forms. In one allied health account Seam Media audited, taps on a phone number made up 97% of the reported conversions, so the ads were optimising for the wrong result. Counting real enquiries tells you which services and areas bring clients.",
-          "Seam Media is based on the Mornington Peninsula and works with allied health providers across Frankston. Our SEO in Frankston page explains how we help local businesses rank in the area, and our allied health page covers Google Ads for physio, OT, speech and NDIS providers, including the written 60-day review for new Google Ads clients, with the details on that page.",
-        ] },
+          "Seam Media is based on the Mornington Peninsula and works with allied health providers across Frankston. Our SEO in Frankston page explains how we help local businesses rank in the area, and our allied health page covers Google Ads for physio, OT, speech and NDIS providers, including the written 60-day review for new Google Ads clients, with the details on that page. If you want your website, Google profile, ads and social content planned together, see our page on digital marketing in Frankston.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, ahpraGuidelines, googlePersonalisedAds],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Allied health and NDIS marketing", path: "/allied-health-marketing" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }],
@@ -1767,8 +1781,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure where new clients come from", paragraphs: [
           "Ask every new client or referrer how they found you and record it. After a few months you'll know whether search, particular referrers or word of mouth is doing the work, and where to spend your time.",
-          "Seam Media is a local agency for the south-east, and our page on SEO in Frankston explains how we help Frankston businesses show up on Google. Our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
+          "Seam Media is a local agency for the south-east, and our page on SEO in Frankston explains how we help Frankston businesses show up on Google. Our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. For the whole mix, from the website to social content, see our page on digital marketing in Frankston.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [ahpraGuidelines, ahpraBoards, googleLocal, googleServiceArea, googlePersonalisedAds, googleSearchTerms, ndisCode],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
@@ -1811,8 +1825,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure the quotes, not the rankings", paragraphs: [
           "Rankings differ from suburb to suburb and day to day, so judge SEO on calls and quote requests from your profile and website, and on the searches Search Console shows bringing visitors. Give new pages a few months before deciding whether they are working.",
-          "For an example of local search work for a trade business, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Seam Media is based on the peninsula: our page on SEO on the Mornington Peninsula explains how we work locally, our page on SEO in Mount Eliza covers landscapers working the streets around our home base, and our landscaper marketing page covers SEO, websites and Google Ads for landscapers.",
-        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, fencerLink] },
+          "For an example of local search work for a trade business, our South East Fencer case study shows clicks from Google rising from about 3 a day in August 2025 to more than 20 a day by mid-2026. Seam Media is based on the peninsula: our page on SEO on the Mornington Peninsula explains how we work locally, our page on SEO in Mount Eliza covers landscapers working the streets around our home base, and our landscaper marketing page covers SEO, websites and Google Ads for landscapers. SEO is only one part of it: our guide to marketing for landscapers covers photos, enquiry forms and quiet seasons too.",
+        ], links: [{ title: "Marketing for landscapers: the full guide", path: "/blog/marketing-for-landscapers" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, fencerLink] },
       ],
       sources: [googleLocal, googleProfileRules, googleServiceArea, googleHelpful, googleSeoStarter, googleReviewPolicy],
       links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "SEO for tradies", path: "/tradie-seo" }, { title: "SEO and digital marketing agency in Mount Eliza", path: "/mount-eliza" }, packagesLink],
@@ -2077,8 +2091,8 @@ export const guideQueue: ScheduledGuide[] = [
           "Set up conversion tracking for completed quote forms and for calls from your ads and website, counting only calls above a minimum length. Then note which enquiries became jobs. After a few months you will know which job types and suburbs pay for themselves.",
           "Give it time. Landscaping enquiries often take weeks to turn into a signed job, so judge the campaign on quote requests and jobs won over two or three months, not on the first fortnight.",
           "Seam Media manages Google Ads for local trades. Our page on digital marketing in Frankston explains how we work with local businesses, our page on SEO in Frankston covers showing up in the unpaid results and on Google Maps as well, and our landscaper marketing page covers websites, Google Maps and Google Ads for landscapers, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-          "For the same settings worked through for another local trade, see our guide to Google Ads in Frankston for electricians.",
-        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads in Frankston for electricians", path: "/blog/google-ads-electricians-frankston" }] },
+          "For the same settings worked through for another local trade, see our guide to Google Ads in Frankston for electricians. For everything around the ads, from project photos to following up quotes, see our guide to marketing for landscapers.",
+        ], links: [{ title: "Marketing for landscapers: the full guide", path: "/blog/marketing-for-landscapers" }, { title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads in Frankston for electricians", path: "/blog/google-ads-electricians-frankston" }] },
       ],
       sources: [googleLocationTargeting, googleNegatives, googleSearchTerms, googleMatchTypes, googleAdSchedule, googleCalls],
       links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "Marketing for landscapers", path: "/landscaper-marketing" }, { title: "Google Ads management", path: "/google-ads-management" }, packagesLink],
@@ -2938,8 +2952,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Use ads carefully and measure bookings", paragraphs: [
           "Google Ads can fill gaps in the appointment book when you have capacity. Use search ads that match what people type, keep the wording factual and within Ahpra's rules, and remember Google's personalised advertising policy restricts targeting people based on health conditions. Count online bookings and calls as conversions.",
           "Ask every new patient how they found you and record the answer. After a few months, you will know which sources bring patients who stay.",
-          "Seam Media works with health practices in Frankston and across the south-east. Our page on SEO in Frankston explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+          "Seam Media works with health practices in Frankston and across the south-east. Our page on SEO in Frankston explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. If you are deciding which channels to start with, our page on digital marketing in Frankston covers how they fit together.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
       ],
       sources: [chiroBoard, ahpraGuidelines, ahpraAdvertising, googleLocal, googleReviewPolicy, googlePersonalisedAds],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
@@ -3122,8 +3136,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Measure where participants come from", paragraphs: [
           "Ask each new participant or family how they found you and record it: plan manager, local area coordinator, allied health, Google or word of mouth. Over a few months that shows which relationships to invest in.",
           "Track calls and form enquiries from your website and Google profile too, and check Search Console for the searches that bring visitors. If people find you for \"support coordinator Seaford\" or \"psychosocial support coordinator\", that tells you which pages to strengthen.",
-          "Seam Media works with NDIS providers in Frankston and across the south-east. Our page on SEO in Frankston explains how we help local businesses get found, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }] },
+          "Seam Media works with NDIS providers in Frankston and across the south-east. Our page on SEO in Frankston explains how we help local businesses get found, and our NDIS marketing page covers websites, Google Maps and Google Ads for providers, including a written 60-day review for new Google Ads clients, with the details on that page. Our page on digital marketing in Frankston covers how your website, search and social content can be planned as one.",
+        ], links: [{ title: "Digital marketing in Frankston", path: "/frankston" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }] },
       ],
       sources: [ndisCode, ndisPracticeStandards, googleLocal, googleServiceArea, googleProfileRules, wcag],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for NDIS providers", path: "/ndis-marketing" }, packagesLink],
