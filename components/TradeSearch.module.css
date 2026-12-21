@@ -1,0 +1,36 @@
+.page{background:#171817;color:white;--accent:#ff733a;letter-spacing:-.015em}
+.page header,.page footer,.hero,.page article{width:min(1170px,91%);margin:auto}
+.page header,.page footer,.page header a,.card button{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.page header{height:76px;border-bottom:1px solid #40413e;font-weight:600}
+.page header .brand{display:block;font-size:26px;font-weight:850;letter-spacing:-.07em}
+.page span,.tag{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:6%;padding:54px 0 74px}
+.tag{font:650 12px monospace;text-transform:uppercase;letter-spacing:.11em}
+.hero h1{font-size:clamp(55px,6.6vw,100px);line-height:.96;letter-spacing:-.072em;margin:24px 0 32px;text-wrap:balance}
+.page p{line-height:1.5;max-width:55ch;margin:10px 0 20px;font-size:18px}
+.hero section:first-child p{color:#deded9}
+.hero section:first-child .lead{font-size:clamp(22px,2vw,30px);font-weight:600;line-height:1.18;color:white;margin-bottom:14px}
+.price{border-left:3px solid var(--accent);padding-left:18px;font-size:15px;color:#ddd}
+.price strong{font-size:30px;color:white;letter-spacing:-.04em}
+.card{background:#f7f6f0;color:#191917;padding:clamp(20px,2.5vw,38px);border-radius:22px;scroll-margin:12px;min-width:0}
+.page h2,.page h3{letter-spacing:-.045em;font-size:clamp(26px,2.2vw,34px);line-height:1.08}
+.card p{font-size:15px;color:#4b4c46}
+.card form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card label{font-size:14px;font-weight:600}
+.card input:not([hidden]),.card select{display:block;min-width:0;width:100%;background:white;border:1px solid #cfcec6;border-radius:7px;font-size:16px;font-weight:400;height:44px;margin-top:4px;padding:0 10px}
+.wide{grid-column:1/-1}
+.card button,.jump{margin-top:6px;background:var(--accent);color:#191917;padding:15px 18px;border-radius:9px;font-size:17px;font-weight:700;cursor:pointer}
+.card button:hover,.jump:hover{background:#ff905d}
+.jump{display:none}
+.light{background:#fff;color:#171817;padding:76px 0}
+.light h2{font-size:clamp(34px,4vw,58px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:44px 0}
+.steps section{border-top:1px solid #ccc;padding-top:14px}
+.steps b{display:block;color:#ac3809;font:700 16px monospace;margin-bottom:24px}
+.page h3{font-size:25px}
+.light aside{background:#f7f6f0;padding:32px;border-radius:16px;margin-bottom:40px}
+.light p{max-width:72ch}
+.light a,.card a{text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.page footer{padding:32px 0;font-size:14px;flex-wrap:wrap}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:30px;max-width:610px;padding:36px 0}.jump{display:inline-block;margin-top:22px}.steps{grid-template-columns:1fr;gap:14px}.page header{height:64px}.light{padding:44px 0}.hero h1{margin:18px 0 24px}.page header .brand{font-size:22px}.page header a{font-size:14px}}
+@media(max-width:550px){.card form{grid-template-columns:1fr}.hero h1{font-size:clamp(44px,13vw,66px)}.card button{font-size:15px}.card p{overflow-wrap:anywhere}.light aside{padding:20px}}
