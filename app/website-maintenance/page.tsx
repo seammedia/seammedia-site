@@ -18,11 +18,12 @@ export default function WebsiteMaintenancePage() {
       <LocalWebLinks
         eyebrow="Near you"
         title="Website management for local businesses"
-        copy="We look after websites for businesses around Mount Eliza, Frankston and the Mornington Peninsula. If you also need a new or rebuilt site, these pages explain how that works in your area."
+        copy="We look after websites for businesses around Mount Eliza, Frankston and the Mornington Peninsula. If you also need a new or rebuilt site, these pages explain how that works in your area, along with how we help local businesses get found on Google."
         links={[
           { href: "/frankston/web-design", label: "Web design and website management in Frankston" },
           { href: "/mount-eliza/web-design", label: "Web design in Mount Eliza" },
           { href: "/mornington/web-design", label: "Website design in Mornington" },
+          { href: "/mornington/seo", label: "SEO on the Mornington Peninsula" },
         ]}
       />
       <WhyMaintenance />

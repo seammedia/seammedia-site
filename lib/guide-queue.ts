@@ -659,7 +659,8 @@ export const guideQueue: ScheduledGuide[] = [
           "Check every page on your own phone on mobile data. Large images and heavy page builders are the usual reasons trade sites load slowly. Make sure the call button works, the form submits and nothing covers the content.",
           "Use one consistent call to action across the site, such as \"Call now\" and \"Get a quote\", in the same colour and place on every page. Visitors should never have to hunt for how to contact you.",
           "Then measure: Search Console shows which searches and pages bring visitors, and call and form tracking shows which visitors become enquiries. Seam Media builds and looks after websites for tradies; our tradie websites page explains how, and the South East Fencer case study shows a trade website's search visibility building over time.",
-        ] },
+          "If your work is on the peninsula, a new website is only half the job. Our page on SEO on the Mornington Peninsula explains how we help local businesses show up in Google and on Maps once the site is live.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }] },
       ],
       faqs: [
         { q: "What pages does a tradie website need?", a: "Most trade businesses need a homepage, a page for each main service, area pages where you have something genuine to say, a projects or reviews page, an about page and a contact page. Start with the homepage, your most valuable services and contact, then add the rest as you collect photos and reviews." },
@@ -763,7 +764,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Follow up quotes and track what pays", paragraphs: [
           "Bigger landscaping jobs often take weeks to decide. A polite follow-up a few days after the quote, and again later, wins work that would otherwise drift to whoever called last. Keep a simple list of open quotes so none are forgotten.",
           "Record where each enquiry came from and which ones became jobs: Google Maps, search, ads, referrals or social media. Over a season this shows which channels bring the projects you want. Seam Media's landscaper marketing page explains how we run Google profiles, websites and Google Ads for landscaping businesses, and our tradie marketing page covers the wider approach.",
-        ] },
+          "Landscaping around Mornington, Mount Martha or further down the peninsula? Our page on SEO on the Mornington Peninsula covers how we help local businesses get found there.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }] },
       ],
       faqs: [
         { q: "What is the best way to market a landscaping business?", a: "Start with a complete Google Business Profile, good photos of finished jobs and a steady flow of genuine reviews. Then give each job you want more of its own website page, and add Google Ads when you have room for more work." },

@@ -293,6 +293,17 @@ export default function RankingLocallyGooglePage() {
             <li>Analyze which tactics are driving the most calls and visits</li>
             <li>Stay updated on Google's algorithm changes</li>
           </ul>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            If you would rather hand this over, our small business guide explains
+            what{" "}
+            <Link
+              href="/blog/seo-melbourne-tips"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
+            >
+              SEO management in Melbourne
+            </Link>{" "}
+            should include.
+          </p>
 
           <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-4">
             Need Help Ranking Locally?

@@ -82,7 +82,12 @@ export default function GoogleBusinessBenefitsPage() {
             <Link href="/blog/seo-for-plumbers" className="text-[#405e6b] underline">
               local SEO for plumbers
             </Link>{" "}
-            shows how a plumbing business can use both to get more calls.
+            shows how a plumbing business can use both to get more calls. For
+            other businesses, see what{" "}
+            <Link href="/blog/seo-melbourne-tips" className="text-[#405e6b] underline">
+              SEO management for a Melbourne small business
+            </Link>{" "}
+            should cover.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             Without a profile, you're essentially invisible to a huge portion of
