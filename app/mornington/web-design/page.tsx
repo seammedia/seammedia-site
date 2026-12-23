@@ -62,7 +62,8 @@ export default function MorningtonWebDesignPage() {
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Custom Design</h3>
               <p className="text-gray-700 leading-relaxed">
                 Unique, tailored designs that reflect your brand identity. No templates – every website we create is custom-built to meet your specific business needs and goals. Closer to the top of the Peninsula? See our{' '}
-                <Link href="/frankston/web-design" className="font-semibold text-[#405e6b] underline">web design in Frankston</Link>.
+                <Link href="/frankston/web-design" className="font-semibold text-[#405e6b] underline">web design in Frankston</Link> and{' '}
+                <Link href="/mount-eliza/web-design" className="font-semibold text-[#405e6b] underline">web design in Mount Eliza</Link>.
               </p>
             </div>
 

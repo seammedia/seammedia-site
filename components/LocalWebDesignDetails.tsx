@@ -35,6 +35,31 @@ const areas: Record<string, {
       { q: "Will my new website help me show up on Google in Hampton?", a: "We build each site with the search basics in place, so Google can read and index your pages. Ranking for local searches also depends on your Google Business Profile, reviews and competition, which is why our Growth package adds local SEO. We cannot guarantee positions." },
     ],
   },
+  // 23 Dec 2026 (sweep): /mount-eliza/web-design ranks 17-26 for "web design mount eliza" and was still shared template copy.
+  "mount-eliza": {
+    heading: "Web design for Mount Eliza businesses, from a team based here",
+    intro: "Seam Media is based in Mount Eliza and has built more than 100 websites. A shop, cafe or clinic around Mount Eliza Way needs opening hours, directions and a booking or call button that work on a phone. A trade or home service needs real job photos, a quote form and a clear list of the suburbs it travels to, such as Frankston South, Mornington, Moorooduc and Baxter. We plan your website around which of those customers you want more of.",
+    detail: "Most local web design starts with the Smart Website, $99 a week plus GST, billed weekly with no setup fee. It is built for your business with no cap on pages, texts back when you miss a call, replies instantly to form enquiries and sends every enquiry to your phone by SMS. Basic local SEO is included. Ecommerce, custom functionality and complex builds are quoted separately, so we agree the scope before any work starts.",
+    listTitle: "What our web design in Mount Eliza includes",
+    list: [
+      "A page for each main service, saying what you do, who it suits and how to enquire",
+      "Mobile layouts with call buttons, directions and enquiry forms we test before launch",
+      "Search foundations: page titles, descriptions, headings and internal links",
+      "Missed-call text back and every enquiry sent to your phone",
+    ],
+    links: [
+      { href: "/smart-website", label: "See how the Smart Website works" },
+      { href: "/marketing-packages", label: "Compare our marketing packages" },
+      { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza" },
+      { href: "/blog/website-builders-mount-eliza", label: "Websites for builders in Mount Eliza" },
+    ],
+    faqs: [
+      { q: "How much does web design cost in Mount Eliza?", a: "The Smart Website is $99 a week plus GST with no setup fee, billed weekly. Growth, from $235 a week plus GST, includes the Smart Website and adds social media, full local SEO and one ad platform. Complex websites and larger projects are quoted separately." },
+      { q: "Can you redesign my existing website?", a: "Yes. We first check which pages already bring visits from Google, keep useful pages and addresses where practical, and plan redirects for anything that has to move." },
+      { q: "Will a new website help me show up on Google in Mount Eliza?", a: "It gives you the base: pages Google can read that name your services and the areas you cover. Ranking for local searches also depends on your Google Business Profile, reviews and competition, which is why Growth adds full local SEO. We cannot guarantee positions." },
+      { q: "Who will build my website?", a: "Heath does the work himself from Mount Eliza, and you deal with him directly. Most of the planning and review happens online, so it doesn't matter whether your business is in Mount Eliza or further along the peninsula." },
+    ],
+  },
 };
 
 export default function LocalWebDesignDetails({ slug }: { slug: string }) {

@@ -265,7 +265,7 @@ const localSiblingLinks: Record<string, { label: string; href: string }[]> = {
     { label: "Social media in Frankston", href: "/frankston/social-media" },
   ],
   "mount-eliza": [
-    { label: "Website design in Mount Eliza", href: "/mount-eliza/web-design" },
+    { label: "Web design in Mount Eliza", href: "/mount-eliza/web-design" },
     { label: "Social media in Mount Eliza", href: "/mount-eliza/social-media" },
   ],
   mornington: [
