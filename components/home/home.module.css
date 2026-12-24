@@ -224,6 +224,7 @@
 .stats div { display: flex; flex-direction: column-reverse; }
 .stats dd { font-size: clamp(48px, 5.3vw, 88px); line-height: 1.1; font-weight: 620; letter-spacing: -.05em; }
 .stats dt { font-size: clamp(16px, 1.35vw, 22px); margin-top: 8px; }
+.areasLead a { text-decoration: underline; text-underline-offset: 4px; }
 .areas summary { font-weight: 600; width: fit-content; }
 .areas > div { margin-top: 25px; display: grid; grid-template-columns: repeat(4,1fr); gap: 28px; }
 .areas a { display: block; margin-bottom: 6px; text-decoration: underline; text-underline-offset: 3px; }

@@ -1311,11 +1311,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure calls from search", paragraphs: [
           "Rankings vary by suburb and change daily, so do not judge SEO on one ranking check. Track calls and forms from your profile and website, and check Search Console monthly to see which searches and pages bring visitors.",
-          "Seam Media works with trades across Dandenong and south-east Melbourne. Our page on SEO in Dandenong explains how we help local businesses rank in Dandenong and Dandenong South, and our electrician marketing page covers how SEO, Google Maps and Google Ads fit together for electrical businesses, including our enquiry guarantee for new Google Ads clients, with the full terms on that page.",
+          "Seam Media works with trades across Dandenong and south-east Melbourne. Our page on SEO in Dandenong explains how we help local businesses rank in Dandenong and Dandenong South, and our electrician marketing page covers how SEO, Google Maps and Google Ads fit together for electrical businesses, including our enquiry guarantee for new Google Ads clients, with the full terms on that page. For the wider picture, including your website, ads and social content, see our Dandenong marketing agency page.",
         ] },
       ],
       sources: [googleLocal, googleProfileRules, googleHelpful, googleTitleLinks, googleReviews, googleReviewPolicy],
-      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, packagesLink],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, packagesLink],
     },
   },
   {
@@ -2231,11 +2231,11 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Use ads carefully and track where families come from", paragraphs: [
           "If you run Google Ads, use search ads for services you have capacity for, in the suburbs you serve. Google's personalised advertising policy restricts targeting people based on health, so match what parents type instead. Check the search terms report for students and job seekers, and pause ads when your waitlist is long. Ask every new family how they found you.",
-          "Seam Media works with businesses across the south-east. Our page on SEO in Dandenong explains how we help local businesses show up on Google, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
+          "Seam Media works with businesses across the south-east. Our page on SEO in Dandenong explains how we help local businesses show up on Google, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. If you also want help with social content or a new website, our Dandenong marketing agency page shows how the pieces fit together.",
+        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [speechPathologyAustralia, nasrhpMembers, ahpraBoards, ndisCode, googlePersonalisedAds, googleSearchTerms],
-      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {
@@ -2416,11 +2416,11 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Build referrals and track where clients come from", paragraphs: [
           "GPs, surgeons, sports clubs, employers and support coordinators all send clients to physios. Give them a referral page with a short form, how quickly you can see new clients and a named contact. With the client's consent, a short update after the first appointment helps the referrer trust you with the next person.",
           "If you run Google Ads, use search ads for services you have capacity for, in the suburbs you serve. Google's personalised advertising policy restricts targeting people based on health, so match what people type instead. Ask every new client how they found you, and record it.",
-          "Seam Media works with businesses across the south-east. Our page on SEO in Dandenong explains how we help local businesses show up on Google, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
+          "Seam Media works with businesses across the south-east. Our page on SEO in Dandenong explains how we help local businesses show up on Google, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. To see how search, ads, your website and social content work together, read our Dandenong marketing agency page.",
+        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }] },
       ],
       sources: [ahpraGuidelines, physioBoard, ahpraAdvertising, googleLocal, googleReviewPolicy, googlePersonalisedAds],
-      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Allied health marketing", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {
@@ -2776,11 +2776,11 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Make booking and referring easy, then measure it", paragraphs: [
           "Offer online booking if your practice software supports it, plus a short enquiry form for people who prefer to be called. Give referrers their own page with a referral form, what you need and who to contact.",
           "Track bookings, calls and referral forms from the website, and ask every new client how they found you. Search Console shows which searches bring visitors to each page.",
-          "Seam Media builds websites and runs local search for health practices in the south-east. Our page on SEO in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+          "Seam Media builds websites and runs local search for health practices in the south-east. Our page on SEO in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. If the website is one part of a bigger plan, our Dandenong marketing agency page covers search, ads and social content as well.",
+        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
       ],
       sources: [ahpraBoards, ahpraGuidelines, nasrhpMembers, ndisCode, wcag, googleHelpful],
-      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {
@@ -3048,11 +3048,11 @@ export const guideQueue: ScheduledGuide[] = [
           "Searches like \"dietitian Dandenong\" show map results first. Fill in the category, services, hours, address and booking link, and make sure they match your website. Google says local results depend mainly on relevance, distance and prominence, so a complete profile and genuine reviews help.",
           "Ask each new client how they found you, whether a GP, Google, the NDIS or a friend, and record it. After a few months you will know where to focus.",
           "If you run Google Ads, use search ads that match what people type, such as \"dietitian Dandenong\" or \"diabetes dietitian\", and keep the wording factual. Google's personalised advertising policy restricts targeting people based on health conditions, so let the search itself do the targeting.",
-          "Seam Media works with health practices in Dandenong and across the south-east. Our page on SEO in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page.",
-        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
+          "Seam Media works with health practices in Dandenong and across the south-east. Our page on SEO in Dandenong explains how we help local businesses get found, and our allied health marketing page covers websites, Google Maps and Google Ads for practices, including a written 60-day review for new Google Ads clients, with the details on that page. Our Dandenong marketing agency page explains how we plan search, ads, websites and social content together.",
+        ], links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }] },
       ],
       sources: [dietitiansAustralia, nasrhpMembers, ahpraBoards, ndisCode, googleLocal, googleProfileRules, googlePersonalisedAds],
-      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
+      links: [{ title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "Marketing agency in Dandenong", path: "/dandenong" }, { title: "Marketing for allied health practices", path: "/allied-health-marketing" }, packagesLink],
     },
   },
   {

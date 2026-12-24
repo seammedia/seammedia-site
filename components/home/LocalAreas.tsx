@@ -8,6 +8,8 @@ import s from "./home.module.css";
 // 22 Oct 2026: Frankston is the exception: /frankston/seo owns every Frankston SEO search, so the hub link drops "SEO".
 // 3 Nov 2026: Mornington's SEO link names the peninsula too ("seo mornington peninsula" is its biggest search).
 // 28 Oct 2026: optional web link for suburbs whose web design page is a money-search owner ("web design frankston").
+// 24 Dec 2026: the 12 Dec redesign folded this section behind a toggle, so its links had no visible text around them.
+// One visible sentence now links the pages for the biggest local searches; the full list stays in the toggle.
 const areas: { href: string; label: string; seo?: { href: string; label: string }; web?: { href: string; label: string } }[] = [
   { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza", seo: { href: "/mount-eliza/seo", label: "SEO company in Mount Eliza" } },
   { href: "/frankston", label: "Digital marketing agency in Frankston", seo: { href: "/frankston/seo", label: "SEO company in Frankston" }, web: { href: "/frankston/web-design", label: "Web design in Frankston" } },
@@ -21,17 +23,25 @@ const areas: { href: string; label: string; seo?: { href: string; label: string 
 
 export default function LocalAreas() {
   return (
-    <details className={s.areas}>
-      <summary>Explore our local services</summary>
-      <div>
-        {areas.map(({ href, label, seo, web }) => (
-          <div key={href}>
-            <Link href={href}>{label}</Link>
-            {seo && <Link href={seo.href}>{seo.label}</Link>}
-            {web && <Link href={web.href}>{web.label}</Link>}
-          </div>
-        ))}
-      </div>
-    </details>
+    <>
+      <p className={s.areasLead}>
+        Close to home, I look after <Link href="/frankston/seo">SEO in Frankston</Link>,{" "}
+        <Link href="/frankston/web-design">web design in Frankston</Link>,{" "}
+        <Link href="/mornington/seo">SEO on the Mornington Peninsula</Link> and{" "}
+        <Link href="/dandenong">marketing for Dandenong businesses</Link>.
+      </p>
+      <details className={s.areas}>
+        <summary>Explore our local services</summary>
+        <div>
+          {areas.map(({ href, label, seo, web }) => (
+            <div key={href}>
+              <Link href={href}>{label}</Link>
+              {seo && <Link href={seo.href}>{seo.label}</Link>}
+              {web && <Link href={web.href}>{web.label}</Link>}
+            </div>
+          ))}
+        </div>
+      </details>
+    </>
   );
 }
