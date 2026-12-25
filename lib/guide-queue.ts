@@ -867,7 +867,7 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
       ],
       sources: [googleLocal, googleSeoStarter, googleHelpful, googleProfileRules, googleReviewPolicy],
-      links: [{ title: "SEO for tradies", path: "/tradie-seo" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
+      links: [{ title: "SEO for tradies", path: "/tradie-seo" }, { title: "How much SEO costs in Australia", path: "/blog/local-seo-cost-australia" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
     },
   },
   {
@@ -1994,7 +1994,7 @@ export const guideQueue: ScheduledGuide[] = [
           "Roofing sells on proof. Add before and after photos of your own jobs, with the suburb and what was done, to your website and your Google profile. Ask the homeowner's permission first and avoid showing house numbers. A few short project write-ups do more than a long list of claims.",
           "Show your registration or licence details where they apply, and your insurance, near the top of your service pages. Homeowners check those before letting someone on their roof.",
           "Short videos work well too. A quick walk around a finished roof, filmed safely, gives homeowners a better sense of your work than a single photo, and it suits both your website and your Google profile.",
-        ] },
+        ], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }] },
         { title: "Ask for reviews the right way", paragraphs: [
           "Ask every happy customer for a Google review, ideally with a short link sent by text once the job is finished. Google's policies don't allow offering discounts or gifts for reviews, or asking only happy customers in a way that filters out the rest. Reply to every review calmly, including the occasional negative one.",
           "Read your reviews for patterns. If several customers mention how tidy you left the site or how quickly you came out after a storm, lead with those points on your pages, because they are what your next customer cares about.",
@@ -2080,7 +2080,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Send clicks to pages full of your work", paragraphs: [
           "Landscaping sells on photos. Send each ad to the matching page on your website, not the homepage: a paving ad to a page of paving jobs, a makeover ad to finished backyards. Show the suburb, what was done and, where you can, before and after photos taken with the owner's permission.",
           "Keep a short quote form near the top, asking for name, phone, suburb, the type of job and a rough timeframe, with an option to upload a photo of the yard. Make the phone number tap-to-call on mobile.",
-        ], checklist: ["One landing page per job type.", "Recent project photos on every page.", "Short quote form with photo upload."] },
+        ], checklist: ["One landing page per job type.", "Recent project photos on every page.", "Short quote form with photo upload."], links: [{ title: "Web design in Frankston", path: "/frankston/web-design" }] },
         { title: "Block searches that waste money", paragraphs: [
           "Add negative keywords before you launch for searches that will never become work: jobs, apprenticeships, courses, DIY, \"how to\", landscape supplies, plants, soil, mulch and services you don't offer. Then check the search terms report every week for the first couple of months and add new negatives as they appear.",
           "Use match types deliberately. Broad match can find useful searches you hadn't thought of, but it needs watching closely on a small budget. Phrase and exact match give more control while you learn which searches turn into quotes.",
@@ -2272,7 +2272,7 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Get the technical basics right", paragraphs: [
           "Builders' websites are often slow because of large photos. Resize images before uploading, make sure the site works well on a phone and put your phone number and enquiry form on every project and service page, not just the contact page. Give each page a unique title that names the project type and area, because that title is what people see in the search results.",
           "Link your pages together sensibly: service pages to matching projects, projects back to services, and both to a clear contact page. Google's SEO starter guide explains these basics in plain language, and it is worth a read before you pay anyone for SEO.",
-        ] },
+        ], links: [{ title: "Website design in Frankston", path: "/frankston/web-design" }] },
         { title: "Track which searches bring enquiries", paragraphs: [
           "Set up Google Search Console, which is free, and check monthly which searches bring people to each page and where those pages rank. When a project or service page starts showing up for a suburb you want more work in, add another project from that area and link to it.",
           "Record where each enquiry came from and which ones became contracts. Building SEO is slow to show results, because projects are planned months ahead, so judge it over six to twelve months on enquiries and jobs won rather than on rankings alone.",
@@ -2992,7 +2992,7 @@ export const guideQueue: ScheduledGuide[] = [
           "An ad that rings an unanswered phone wastes money. Use ad scheduling so urgent ads run only when someone can pick up, and lower bids or pause outside those hours unless you genuinely offer after-hours call-outs.",
           "If you do offer after-hours work, say so in the ad and make sure the phone is answered. A missed after-hours call often goes straight to the next plumber in the results.",
           "Write ads that answer the questions an urgent caller has: how soon you can attend, which suburbs you cover, that you are licensed and how to call. Send planned-work ads to a page about that job, with photos, what affects the price and a short quote form, rather than to your home page.",
-        ] },
+        ], links: [{ title: "Web design for Frankston businesses", path: "/frankston/web-design" }] },
         { title: "Track calls and forms, not clicks", paragraphs: [
           "Clicks tell you very little. Set up call tracking from your ads and website, count completed quote forms, and decide what counts as a real enquiry, such as a call of a set length. Google explains how to measure calls from ads, including calls from the number shown in the ad itself.",
           "Once a month, compare the cost per enquiry with what an average job is worth to you. That number, not clicks or impressions, tells you whether to keep going.",

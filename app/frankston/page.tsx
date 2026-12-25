@@ -21,7 +21,7 @@ export const metadata = createMetadata({
 export default function FrankstonPage() {
   const services = [
     { href: "/frankston/social-media", label: "Social Media Management", description: "Grow your online presence with strategic social media campaigns tailored for Frankston businesses." },
-    { href: "/frankston/web-design", label: "Website Design", description: "Custom, responsive websites designed to convert visitors into customers." },
+    { href: "/frankston/web-design", label: "Web Design in Frankston", description: "Websites for Frankston businesses, with a page for each service, tap-to-call and enquiry forms that reach your phone." },
     { href: "/frankston/seo", label: "SEO in Frankston", description: "Search engine optimisation and Google Maps for Frankston businesses, so local customers find your services first." },
     { href: "/frankston/graphic-design", label: "Graphic Design", description: "Professional design services for all your branding and marketing materials." },
     { href: "/branding", label: "Branding", description: "Build a memorable brand identity that resonates with your target audience." },

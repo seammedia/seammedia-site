@@ -18,7 +18,7 @@ export default function BlogPage() {
   const scheduledPosts = releasedGuides().map((g) => ({ title: g.guide.title, excerpt: g.excerpt, slug: slugOf(g), date: new Date(`${g.date}T12:00:00Z`).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "Australia/Melbourne" }), category: g.category, image: "/images/seam-media-hero-image.png" }));
   const blogPosts = [
     ...scheduledPosts,
-    { title: "Local SEO costs in Australia: compare the scope before the price", excerpt: "Compare local SEO deliverables, reporting and extra costs, with clear weekly package scope and practical questions for your proposal.", slug: "local-seo-cost-australia", date: "6 October 2026", category: "SEO", image: "/images/seam-media-hero-image.png" },
+    { title: "How much does SEO cost in Australia?", excerpt: "Compare local SEO deliverables, reporting and extra costs, with clear weekly package scope and practical questions for your proposal.", slug: "local-seo-cost-australia", date: "6 October 2026", category: "SEO", image: "/images/seam-media-hero-image.png" },
     {
       title: "What is a Handle on Social Media?",
       excerpt:
