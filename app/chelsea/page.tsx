@@ -1,3 +1,4 @@
+import LocalAgencyIntro from "@/components/LocalAgencyIntro";
 import Section from "@/components/ui/Section";
 import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
@@ -6,14 +7,15 @@ import { locationProfiles } from "@/lib/locations";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "Digital Marketing Agency Chelsea | Seam Media",
-  description: "Professional digital marketing services in Chelsea. We offer social media management, web design, SEO, Google Ads, and more to help your business grow.",
+  // 26 Dec 2026: title, H1 and description lead with SEO; Chelsea has no separate SEO page, so this page covers it.
+  title: "SEO Chelsea | Local SEO & Digital Marketing | Seam Media",
+  description: "SEO in Chelsea for bayside businesses: Google Maps, clear service pages and reviews that turn local searches into enquiries. Social media and ads too.",
   path: "/chelsea",
 });
 
 export default function ChelseaPage() {
   const services = [
-    { href: "/social-media", label: "Social Media Management", description: "Grow your online presence with strategic social media campaigns tailored for Chelsea businesses." },
+    { href: "/social-media", label: "Social Media Marketing", description: "Social media marketing for Chelsea businesses: regular posts and campaigns that show your work to local customers." },
     { href: "/web-design", label: "Website Design", description: "Custom, responsive websites designed to convert visitors into customers." },
     { href: "/seo", label: "SEO", description: "Rank higher in search results and attract more local Chelsea customers." },
     { href: "/graphic-design", label: "Graphic Design", description: "Professional design services for all your branding and marketing materials." },
@@ -29,7 +31,7 @@ export default function ChelseaPage() {
       <Section background="white">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl lg:text-7xl font-bold text-gray-900 mb-8">
-            Digital Marketing Agency{' '}
+            SEO &amp; Digital Marketing Agency{' '}
             <span className="relative inline-block px-4">
               <span className="relative z-10 text-white">Chelsea</span>
               <span
@@ -42,11 +44,13 @@ export default function ChelseaPage() {
             </span>
           </h1>
           <p className="text-xl lg:text-2xl text-gray-700 leading-relaxed mb-8">
-            Seam Media provides comprehensive digital marketing services to businesses in Chelsea and surrounding areas.
-            From social media management to web design and SEO, we help local businesses grow their online presence and achieve measurable results.
+            Seam Media provides SEO in Chelsea and nearby bayside suburbs, helping local businesses get found on Google and turn searches into enquiries.
+            From local SEO and Google Maps to social media, websites and Google Ads, everything is planned around the work you want more of.
           </p>
         </div>
       </Section>
+
+      <LocalAgencyIntro slug="chelsea" />
 
       <LocationInsights profile={locationProfiles.chelsea} />
 

@@ -129,6 +129,34 @@ const areas: Record<string, {
     ],
   },
   // Added 15 Oct 2026: /cranbourne ranked 19.4 for "seo cranbourne" and 6.3 for "cranbourne marketing agency".
+  // 26 Dec 2026: Chelsea had template copy only. It has no /chelsea/seo page, so this hub covers SEO as well.
+  chelsea: {
+    heading: "Local SEO for Chelsea businesses",
+    intro: "Seam Media works with businesses along the bay and across Melbourne's south-east, including Chelsea, from our base in Mount Eliza. Chelsea customers search by service and suburb, often on Google Maps, so our SEO in Chelsea focuses on the searches that lead to calls and bookings: your service plus Chelsea, Bonbeach, Edithvale or Patterson Lakes.",
+    detail: "The groundwork is the same for most local businesses: a complete Google Business Profile with the right categories and service areas, a clear page for each main service, and recent reviews from real local customers. We plan SEO, your website, social media and ads together, so each one supports the others.",
+    listTitle: "What our SEO in Chelsea covers",
+    list: [
+      "Local SEO and Google Maps: your Business Profile, categories, service areas and reviews",
+      "Service pages written for the searches Chelsea customers actually use",
+      "Technical fixes: page speed, indexing, page titles and internal links",
+      "Google Ads with call and form tracking for the jobs you want more of now",
+    ],
+    nearby: "We also work with businesses in Carrum, Aspendale, Mordialloc, Frankston and across Melbourne's bayside and south-east.",
+    seoLabel: "Explore our SEO services",
+    seoHref: "/seo",
+    nearbyLink: { href: "/hampton", label: "Web design and digital marketing in Hampton" },
+    nearbySeoLink: { href: "/frankston/seo", label: "SEO company in nearby Frankston" },
+    sections: [
+      { title: "Shops and clinics, or trades on the road", copy: "A cafe, salon or clinic in Chelsea mostly needs people nearby to find it on Google Maps, see current hours and photos, and get directions. A trade or mobile service usually wants to appear in the neighbouring suburbs too, such as Bonbeach, Carrum, Edithvale and Aspendale. Those need different plans, so we start with which customers you want more of and the suburbs you genuinely cover, then make that clear on your website and Business Profile." },
+      { title: "Social media marketing in Chelsea", copy: "Many people check a business on Facebook or Instagram after finding it on Google. Regular posts showing real work, your team and the areas you cover help them feel confident to get in touch. Social media marketing works best when it is planned with your website and Google presence rather than run on its own, so the same services and areas appear everywhere." },
+    ],
+    faqs: [
+      { q: "Do you have an office in Chelsea?", a: "No. We are based in Mount Eliza and work with businesses along the bay and across the south-east. You don't need an SEO company in your own suburb: local rankings come from your business details, your Google Business Profile and pages that answer what your customers search for." },
+      { q: "Can SEO help me show up in Bonbeach, Carrum and Edithvale as well?", a: "It can help, if you genuinely serve those suburbs. We set your real service areas on your Business Profile and name the suburbs you cover on your service pages, instead of making near-identical pages for each one. Maps results also depend on how close the searcher is to your business, so we can't guarantee a position in every suburb." },
+      { q: "Should a Chelsea business start with SEO or Google Ads?", a: "SEO builds visibility over time, while Google Ads can bring enquiries sooner with a separate ad budget. We look at your current visibility, your Business Profile and the jobs you want more of, then suggest where to start. Our Growth and Complete Growth packages combine local SEO with advertising." },
+      { q: "How do you measure SEO results?", a: "We report search impressions and clicks separately from confirmed enquiries, so you can see what changed and what it brought in. Our local search plans include five tracked terms and one prioritised website or SEO improvement each month." },
+    ],
+  },
   cranbourne: {
     heading: "An SEO and marketing agency for Cranbourne businesses",
     intro: "Seam Media works with businesses across Melbourne's south-east, including Cranbourne, from our base in Mount Eliza. Cranbourne customers search by service and suburb, often on Google Maps, so our SEO in Cranbourne focuses on the searches that lead to calls and quote requests: your service plus Cranbourne, Cranbourne North, Cranbourne East or Clyde.",

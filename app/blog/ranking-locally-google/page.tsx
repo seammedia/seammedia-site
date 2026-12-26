@@ -326,12 +326,19 @@ export default function RankingLocallyGooglePage() {
             >
               SEO on the Mornington Peninsula
             </Link>
-            , or{" "}
+            ,{" "}
             <Link
               href="/cranbourne"
               className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
             >
               SEO in Cranbourne
+            </Link>
+            , or{" "}
+            <Link
+              href="/chelsea"
+              className="text-seam-800 hover:text-[#752900] font-medium transition-colors"
+            >
+              SEO in Chelsea
             </Link>
             .{" "}
             <Link

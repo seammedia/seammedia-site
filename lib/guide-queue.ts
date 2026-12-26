@@ -2789,9 +2789,11 @@ export const guideQueue: ScheduledGuide[] = [
     excerpt: "SEO for concreters in Cranbourne: a Google profile full of finished driveways and slabs, a page for each concreting job, area pages for Casey's new estates, reviews, photos and tracking which searches bring quotes.",
     guide: {
       title: "SEO for concreters in Cranbourne: driveways, slabs and Casey's new estates",
+      // 26 Dec 2026: search title without the suburb, because this guide was showing for "seo cranbourne" and "seo clyde north", which /cranbourne answers.
+      seoTitle: "SEO for Concreters: driveways, slabs and quotes",
       path: "/blog/seo-concreters-cranbourne",
-      description: "SEO for concreters in Cranbourne: Google profile, a page per concreting job, real area pages for Casey's estates, reviews, photos and tracking.",
-      published: "2026-12-13", modified: "2026-12-13",
+      description: "SEO for concreters: a Google profile full of finished work, a page per concreting job, real area pages, reviews, photos and tracking which searches bring quotes.",
+      published: "2026-12-13", modified: "2026-12-26",
       intro: [
         "Cranbourne and the estates around it, such as Cranbourne East, Cranbourne North, Clyde, Clyde North and Botanic Ridge, are full of new homes that need driveways, paths, patios and shed slabs once the builder hands over the keys. Owners usually search Google, look at photos, check reviews and ask two or three concreters for quotes. The concreters who show up with good photos and clear information get most of those requests.",
         "This guide covers the SEO that helps a concreting business get found across Cranbourne and Casey, and how to tell whether it is bringing in quotes.",
@@ -2800,7 +2802,8 @@ export const guideQueue: ScheduledGuide[] = [
         { title: "Fill your Google Business Profile with finished work", paragraphs: [
           "For searches like \"concreter Cranbourne\" or \"exposed aggregate driveway Clyde North\", Google shows map results first. Google says local results depend mainly on relevance, distance and prominence. Choose the right primary category, list each service you offer and set your service area to the suburbs you want.",
           "Add photos of finished jobs every few weeks: driveways, coloured and exposed aggregate finishes, paths, patios and slabs. For a concreter, photos are often what gets the call.",
-        ], checklist: ["Correct primary category and full service list.", "Service area set to the suburbs you want.", "New job photos added every few weeks."] },
+          "This guide is written for concreters who want to do the work themselves. If you run another kind of business, or want it done for you, start with our Cranbourne page instead.",
+        ], checklist: ["Correct primary category and full service list.", "Service area set to the suburbs you want.", "New job photos added every few weeks."], links: [{ title: "SEO in Cranbourne and Clyde North", path: "/cranbourne" }] },
         { title: "Give each concreting job its own page", paragraphs: [
           "Driveways, exposed aggregate, coloured concrete, house slabs, shed slabs and paths are different searches. A page for each lets you explain the finishes available, what affects the cost, how long the job takes, how long before the owner can drive on it and how you handle drainage and council requirements.",
           "Answer the questions you get asked on site. New-home owners often want to know about crossovers, when they can start after handover and how to avoid cracks. Those answers make a page genuinely useful, which is what Google says it wants to show.",

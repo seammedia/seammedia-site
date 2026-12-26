@@ -102,6 +102,7 @@ export const locationProfiles: Record<string, LocationProfile> = {
     ],
     question:
       "Does the Hampton page explain why someone should contact you now instead of continuing to compare providers?",
+    nearby: [{ href: "/chelsea", label: "SEO and digital marketing in Chelsea" }],
   },
   mornington: {
     name: "Mornington",

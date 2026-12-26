@@ -10,13 +10,14 @@ import s from "./home.module.css";
 // 28 Oct 2026: optional web link for suburbs whose web design page is a money-search owner ("web design frankston").
 // 24 Dec 2026: the 12 Dec redesign folded this section behind a toggle, so its links had no visible text around them.
 // One visible sentence now links the pages for the biggest local searches; the full list stays in the toggle.
+// 26 Dec 2026: Cranbourne added to that sentence.
 const areas: { href: string; label: string; seo?: { href: string; label: string }; web?: { href: string; label: string } }[] = [
   { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza", seo: { href: "/mount-eliza/seo", label: "SEO company in Mount Eliza" } },
   { href: "/frankston", label: "Digital marketing agency in Frankston", seo: { href: "/frankston/seo", label: "SEO company in Frankston" }, web: { href: "/frankston/web-design", label: "Web design in Frankston" } },
   { href: "/mornington", label: "Digital marketing agency in Mornington", seo: { href: "/mornington/seo", label: "SEO in Mornington and the Mornington Peninsula" } },
   { href: "/dandenong", label: "Digital marketing agency in Dandenong", seo: { href: "/dandenong/seo", label: "SEO company in Dandenong" } },
   { href: "/cranbourne", label: "SEO and marketing agency in Cranbourne" },
-  { href: "/chelsea", label: "Digital marketing in Chelsea" },
+  { href: "/chelsea", label: "SEO and digital marketing in Chelsea" },
   { href: "/hampton", label: "Digital marketing in Hampton" },
   { href: "/brighton", label: "Digital marketing in Brighton" },
 ];
@@ -27,7 +28,8 @@ export default function LocalAreas() {
       <p className={s.areasLead}>
         Close to home, I look after <Link href="/frankston/seo">SEO in Frankston</Link>,{" "}
         <Link href="/frankston/web-design">web design in Frankston</Link>,{" "}
-        <Link href="/mornington/seo">SEO on the Mornington Peninsula</Link> and{" "}
+        <Link href="/mornington/seo">SEO on the Mornington Peninsula</Link>,{" "}
+        <Link href="/cranbourne">SEO in Cranbourne</Link> and{" "}
         <Link href="/dandenong">marketing for Dandenong businesses</Link>.
       </p>
       <details className={s.areas}>
