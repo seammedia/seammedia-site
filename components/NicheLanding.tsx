@@ -75,6 +75,10 @@ const relatedGuides: Record<string, { href: string; label: string }> = {
     href: "/blog/tradie-website-design",
     label: "Web design for tradies: a page-by-page plan",
   },
+  "tradie-seo": {
+    href: "/blog/seo-for-tradies",
+    label: "Local SEO for tradies: a plain-English guide",
+  },
 };
 
 export default function NicheLanding({ config }: { config: NicheConfig }) {

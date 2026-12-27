@@ -12,7 +12,7 @@ import s from "./home.module.css";
 // One visible sentence now links the pages for the biggest local searches; the full list stays in the toggle.
 // 26 Dec 2026: Cranbourne added to that sentence.
 const areas: { href: string; label: string; seo?: { href: string; label: string }; web?: { href: string; label: string } }[] = [
-  { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza", seo: { href: "/mount-eliza/seo", label: "SEO company in Mount Eliza" } },
+  { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza", seo: { href: "/mount-eliza/seo", label: "SEO in Mount Eliza" } },
   { href: "/frankston", label: "Digital marketing agency in Frankston", seo: { href: "/frankston/seo", label: "SEO company in Frankston" }, web: { href: "/frankston/web-design", label: "Web design in Frankston" } },
   { href: "/mornington", label: "Digital marketing agency in Mornington", seo: { href: "/mornington/seo", label: "SEO in Mornington and the Mornington Peninsula" } },
   { href: "/dandenong", label: "Digital marketing agency in Dandenong", seo: { href: "/dandenong/seo", label: "SEO company in Dandenong" } },

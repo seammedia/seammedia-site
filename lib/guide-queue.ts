@@ -831,14 +831,20 @@ export const guideQueue: ScheduledGuide[] = [
     excerpt: "SEO for tradies, explained simply: how trade searches work, the Google profile, service and area pages, technical basics, reviews and local links, and how long results take.",
     guide: {
       title: "SEO for tradies: how to show up when locals search for your trade",
+      // 27 Dec 2026 (seo-loop-seam): search title leads with "local seo for tradies"; short answer and FAQs added.
+      seoTitle: "Local SEO for Tradies: a plain-English guide",
       path: "/blog/seo-for-tradies",
-      description: "SEO for tradies in plain English: the map pack, Google profile, service and area pages, site basics, reviews, local links and realistic timeframes.",
-      published: "2026-10-30", modified: "2026-10-30",
+      description: "Local SEO for tradies in plain English: Google Maps, your Business Profile, job and area pages, reviews, local links, costs and realistic timeframes.",
+      published: "2026-10-30", modified: "2026-12-27",
       intro: [
         "SEO for a trade business is not about tricking Google. It is about making it obvious to Google, and to the customer, which jobs you do, where you do them and why you are a safe choice. Most of the work is practical, and most of it also makes your website better at turning visitors into calls.",
         "This guide explains how local trade searches work and what to do, in order of impact, to show up more often for the jobs you want.",
       ],
       sections: [
+        { title: "Local SEO for tradies: the short answer", paragraphs: [
+          "Local SEO for tradies means showing up on Google Maps and in the normal results when someone nearby searches for your trade or a specific job. Three things do most of the work: a complete Google Business Profile with regular genuine reviews, a website page for each job you want more of, and honest information about the areas you cover.",
+          "If you only have an hour this week, start with your profile. Check the category, services, service areas and phone number, add recent job photos and ask your last few customers for a review. Then build or improve the page for your most valuable job. The sections below explain each step, and our tradie SEO page covers what we do if you would rather hand it over.",
+        ], checklist: ["Google Business Profile complete and accurate.", "A page for each job you want more of.", "Reviews requested after every job."], links: [{ title: "SEO for tradies: what we do", path: "/tradie-seo" }] },
         { title: "Know the two places you can appear", paragraphs: [
           "Search for a trade in your area and Google usually shows a map with a few businesses, then the ordinary website results. The map results come from Google Business Profiles; the results below come from websites. A good trade SEO plan works on both, because many customers call straight from the map and many others click through to compare websites.",
           "Google says local results are based mainly on relevance, distance and prominence. You cannot change where a customer is searching from, but you can make your profile and website clearly relevant to the job and build prominence through reviews, mentions and a well-known local presence.",
@@ -865,6 +871,12 @@ export const guideQueue: ScheduledGuide[] = [
           "SEO builds over months, not days. The South East Fencer case study shows a trade website going from about 3 clicks a day from Google in August 2025 to more than 20 a day by mid-2026, with normal ups and downs along the way. Results vary by trade, area and competition, so judge progress over several months.",
           "Measure the outcome that matters: calls and quote requests from search and Maps, not just rankings. Seam Media's tradie SEO page explains how we approach local SEO for trade businesses, our pages on SEO in Dandenong and SEO in Frankston show how that works in those areas, and the case study shows what that visibility looked like for one of them.",
         ] },
+      ],
+      faqs: [
+        { q: "What is local SEO for tradies?", a: "It is the work that helps a trade business appear when people nearby search for its services, both on Google Maps and in the normal website results. It covers your Google Business Profile, reviews, pages for each job and area, and the technical basics of your website." },
+        { q: "How long does SEO take for a tradie?", a: "Profile improvements often show within a few weeks once the profile is complete and reviews are coming in. New job and area pages usually take a few months to rank well. It depends on your trade, area and competition, and nobody can guarantee a position on Google." },
+        { q: "How much does local SEO for tradies cost?", a: "At Seam Media, full local SEO with tracked search terms, Google Business Profile management and weekly map-pack scans is part of the Growth package, from $235 a week plus GST. The $99 a week plus GST Smart Website includes basic local SEO only." },
+        { q: "Can I do SEO for my trade business myself?", a: "Yes, much of it. You can complete your Google Business Profile, ask customers for reviews, add job photos and write a clear page for each main job. Paying someone makes more sense when you don't have the time to keep it going or the website needs technical work." },
       ],
       sources: [googleLocal, googleSeoStarter, googleHelpful, googleProfileRules, googleReviewPolicy],
       links: [{ title: "SEO for tradies", path: "/tradie-seo" }, { title: "How much SEO costs in Australia", path: "/blog/local-seo-cost-australia" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "SEO in Dandenong", path: "/dandenong/seo" }, { title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink],
@@ -2001,8 +2013,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Track calls, not rankings", paragraphs: [
           "Rankings change from suburb to suburb and day to day, so a single ranking report can mislead. Track calls and quote requests from your profile and website, and check Search Console each month to see which searches and pages bring visitors. Over three to six months those numbers show whether the work is paying off.",
-          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, our page on SEO on the Mornington Peninsula covers roofers working further down the peninsula, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page. For roofers outside Frankston, our guide to marketing and SEO for roofing companies covers the same ground without the local detail. Roof plumbers who also take general plumbing work can use our guide to SEO for plumbers for those jobs.",
-        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "SEO for roofing companies", path: "/blog/marketing-for-roofers" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }] },
+          "Seam Media does local SEO for trades across the Mornington Peninsula and south-east. Our page on SEO in Frankston explains how we help local businesses show up on Google, our pages on SEO in Mount Eliza and SEO on the Mornington Peninsula cover roofers working further down the peninsula, and our roofer marketing page covers websites, Google Maps and Google Ads for roofers, including an enquiry guarantee for new Google Ads clients, with the terms on that page. For roofers outside Frankston, our guide to marketing and SEO for roofing companies covers the same ground without the local detail. Roof plumbers who also take general plumbing work can use our guide to SEO for plumbers for those jobs.",
+        ], links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "SEO in Mount Eliza", path: "/mount-eliza/seo" }, { title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Local SEO for tradies", path: "/blog/seo-for-tradies" }, { title: "SEO for roofing companies", path: "/blog/marketing-for-roofers" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviews, googleReviewPolicy, googleSeoStarter],
       links: [{ title: "SEO in Frankston", path: "/frankston/seo" }, { title: "Marketing for roofers", path: "/roofer-marketing" }, fencerLink, packagesLink],
@@ -2912,8 +2924,8 @@ export const guideQueue: ScheduledGuide[] = [
         ] },
         { title: "Measure calls, not just rankings", paragraphs: [
           "Rankings shift from town to town along the peninsula, so one ranking report can mislead. Track calls from your Google profile and website, completed forms and the searches in Search Console that bring visitors. Give each page a clear title naming the job and area, as Google's SEO starter guide suggests, then check which pages bring enquiries.",
-          "Seam Media helps electricians and other trades across the peninsula and the south-east get found. Our page on SEO on the Mornington Peninsula explains how we work with local businesses, and our electrician marketing page covers local SEO, Google Maps and Google Ads for electricians, including an enquiry guarantee for new Google Ads clients, with the terms on that page. Our guide to SEO for plumbers uses the same page-per-job approach for another trade that relies on urgent calls.",
-        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }] },
+          "Seam Media helps electricians and other trades across the peninsula and the south-east get found. Our page on SEO on the Mornington Peninsula explains how we work with local businesses, and our electrician marketing page covers local SEO, Google Maps and Google Ads for electricians, including an enquiry guarantee for new Google Ads clients, with the terms on that page. Our guide to SEO for plumbers uses the same page-per-job approach for another trade that relies on urgent calls, and our guide to local SEO for tradies covers the basics for any trade.",
+        ], links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, { title: "SEO for plumbers", path: "/blog/seo-for-plumbers" }, { title: "Local SEO for tradies", path: "/blog/seo-for-tradies" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviewPolicy, googleSpam, googleSeoStarter, energySafeCoes],
       links: [{ title: "SEO on the Mornington Peninsula", path: "/mornington/seo" }, { title: "Marketing for electricians", path: "/electrician-marketing" }, fencerLink, packagesLink],
@@ -3097,7 +3109,7 @@ export const guideQueue: ScheduledGuide[] = [
           "Put a tap-to-call number and a short quote form on every page, and ask for the fence length and type, the suburb and a photo if possible. Track calls, forms and the searches in Search Console that bring visitors, rather than relying on one ranking report.",
           "Reply to quote requests quickly. Owners in new estates often contact several fencers at once, and the first clear, friendly reply with a site visit time often wins the job. Give each page a title that names the fence type and area, as Google's SEO starter guide suggests, so people can see straight away that you do what they need.",
           "Seam Media helps fencing companies and other trades across Casey and the south-east get found. Our page on SEO in Cranbourne explains how we work with local businesses, and our tradie marketing page covers local SEO, Google Maps and Google Ads for trades, including an enquiry guarantee for new Google Ads clients, with the terms on that page.",
-        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for tradies", path: "/tradie-marketing" }] },
+        ], links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, { title: "Local SEO for tradies", path: "/blog/seo-for-tradies" }] },
       ],
       sources: [googleLocal, googleServiceArea, googleProfileRules, googleReviewPolicy, googleSpam, googleSeoStarter],
       links: [{ title: "SEO in Cranbourne", path: "/cranbourne" }, { title: "Marketing for tradies", path: "/tradie-marketing" }, fencerLink, packagesLink],
