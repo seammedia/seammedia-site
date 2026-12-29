@@ -87,7 +87,11 @@ export default function GoogleBusinessBenefitsPage() {
             <Link href="/blog/seo-melbourne-tips" className="text-[#405e6b] underline">
               SEO management for a Melbourne small business
             </Link>{" "}
-            should cover.
+            should cover. If your customers are closer to the bay, our page on{" "}
+            <Link href="/mornington/seo" className="text-[#405e6b] underline">
+              SEO on the Mornington Peninsula
+            </Link>{" "}
+            explains how we work on the profile and the website together.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             Without a profile, you're essentially invisible to a huge portion of
