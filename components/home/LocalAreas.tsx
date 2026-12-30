@@ -11,6 +11,7 @@ import s from "./home.module.css";
 // 24 Dec 2026: the 12 Dec redesign folded this section behind a toggle, so its links had no visible text around them.
 // One visible sentence now links the pages for the biggest local searches; the full list stays in the toggle.
 // 26 Dec 2026: Cranbourne added to that sentence. 28 Dec 2026: Frankston hub added ("digital marketing frankston"), the only Frankston money page it missed.
+// 30 Dec 2026: Dandenong SEO page added; the sentence linked only the Dandenong hub.
 const areas: { href: string; label: string; seo?: { href: string; label: string }; web?: { href: string; label: string } }[] = [
   { href: "/mount-eliza", label: "SEO and digital marketing agency in Mount Eliza", seo: { href: "/mount-eliza/seo", label: "SEO in Mount Eliza" } },
   { href: "/frankston", label: "Digital marketing agency in Frankston", seo: { href: "/frankston/seo", label: "SEO company in Frankston" }, web: { href: "/frankston/web-design", label: "Web design in Frankston" } },
@@ -30,7 +31,8 @@ export default function LocalAreas() {
         <Link href="/frankston/seo">SEO in Frankston</Link>,{" "}
         <Link href="/frankston/web-design">web design in Frankston</Link>,{" "}
         <Link href="/mornington/seo">SEO on the Mornington Peninsula</Link>,{" "}
-        <Link href="/cranbourne">SEO in Cranbourne</Link> and{" "}
+        <Link href="/cranbourne">SEO in Cranbourne</Link>,{" "}
+        <Link href="/dandenong/seo">SEO in Dandenong</Link> and{" "}
         <Link href="/dandenong">marketing for Dandenong businesses</Link>.
       </p>
       <details className={s.areas}>
