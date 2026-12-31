@@ -3682,14 +3682,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-01",
+    date: "2027-01-18",
     category: "NDIS & allied health",
     excerpt: "Google Ads for physiotherapists in Mornington: when ads make sense, starting with free appointments, searches to choose and avoid, wording within Ahpra's rules, audience limits and what to measure.",
     guide: {
       title: "Google Ads for physiotherapists in Mornington: filling the appointment book within the rules",
       path: "/blog/google-ads-physiotherapists-mornington",
       description: "Google Ads for physiotherapists in Mornington: when to advertise, searches to choose, wording under Ahpra's rules, audience limits and tracking.",
-      published: "2027-01-01", modified: "2027-01-01",
+      published: "2027-01-18", modified: "2027-01-18",
       intro: [
         "A physio clinic doesn't have an endless supply of appointments. Some weeks the diary is full, and in others a new physio is sitting beside an empty column. Google Ads suits that situation well, because you can turn it on for the service, area and hours where you have room, then turn it down again.",
         "It also needs more care than advertising a trade. Physiotherapy is a regulated health service, and Google has its own limits on health advertising. This guide covers both, with a first campaign a Mornington clinic could reasonably manage.",
@@ -3726,14 +3726,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-02",
+    date: "2027-01-19",
     category: "Trades",
     excerpt: "Google Ads for electricians in Cranbourne: new estates and older homes, a small first campaign, when to run ads, call handling, negative keywords and a weekly fifteen-minute check.",
     guide: {
       title: "Google Ads for electricians in Cranbourne: urgent faults, planned jobs and local targeting",
       path: "/blog/google-ads-electricians-cranbourne",
       description: "Google Ads for electricians in Cranbourne: jobs in new estates and older homes, a small first campaign, call handling and a weekly check.",
-      published: "2027-01-02", modified: "2027-01-02",
+      published: "2027-01-19", modified: "2027-01-19",
       intro: [
         "Cranbourne gives an electrician two markets in one. In the newer estates around Clyde and Cranbourne East, people have moved in and want fans, outdoor lights, extra power points, data cabling and car chargers. In the older streets, there are ageing switchboards, tired wiring and faults that can't wait.",
         "Google Ads can bring in both, but one campaign with one message rarely does. This guide sets out a small, sensible start for an electrician working in and around Cranbourne.",
@@ -3776,14 +3776,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-03",
+    date: "2027-01-20",
     category: "NDIS & allied health",
     excerpt: "Marketing for psychologists on the Mornington Peninsula: privacy in small towns, telehealth and in-person choices, honest availability, a first-contact page, Ahpra's rules and gentle ways to stay visible.",
     guide: {
       title: "Marketing for psychologists on the Mornington Peninsula: being easy to find and choose",
       path: "/blog/marketing-psychologists-mornington-peninsula",
       description: "Marketing for psychologists on the Mornington Peninsula: privacy in small towns, telehealth, availability, first contact and Ahpra's rules.",
-      published: "2027-01-03", modified: "2027-01-03",
+      published: "2027-01-20", modified: "2027-01-20",
       intro: [
         "Finding a psychologist on the Mornington Peninsula has a complication that people in the city don't face as often. Towns are small. A person in Somerville or Rye may worry about meeting a neighbour in the waiting room, or find that the closest practice with space is forty minutes away.",
         "Good marketing for a peninsula practice is mostly about reducing that uncertainty. It doesn't need to be loud. It needs to answer quiet questions clearly, before someone loses the nerve to get in touch.",
@@ -3820,14 +3820,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-04",
+    date: "2027-01-21",
     category: "Trades",
     excerpt: "SEO for painters in Frankston: pages for interior, exterior and pre-sale work, writing about real houses, Google Maps, suburb pages worth having, photo habits and what to check each quarter.",
     guide: {
       title: "SEO for painters in Frankston: getting found for interior, exterior and repaint jobs",
       path: "/blog/seo-painters-frankston",
       description: "SEO for painters in Frankston: pages for interior, exterior and pre-sale work, Google Maps, suburb pages, better photos and quarterly checks.",
-      published: "2027-01-04", modified: "2027-01-04",
+      published: "2027-01-21", modified: "2027-01-21",
       intro: [
         "Painting is one of the easiest trades to search for and one of the hardest to tell apart. Type \"painter Frankston\" into Google and most of the websites say the same things: quality work, attention to detail, free quotes. A homeowner can't separate them, and neither can Google.",
         "SEO for a painter is largely the work of being specific. This guide covers the pages, photos and habits that help you show up for the jobs you want and give people a reason to ring.",
@@ -3864,14 +3864,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-05",
+    date: "2027-01-22",
     category: "NDIS & allied health",
     excerpt: "Google Ads for NDIS providers in Dandenong: choosing one support with capacity, targeting the suburbs your workers reach, respectful ad wording, a page that matches, privacy and counting real enquiries.",
     guide: {
       title: "Google Ads for NDIS providers in Dandenong: local targeting, careful wording and real enquiries",
       path: "/blog/google-ads-ndis-providers-dandenong",
       description: "Google Ads for NDIS providers in Dandenong: pick one support, target suburbs workers can reach, word ads carefully and count real enquiries.",
-      published: "2027-01-05", modified: "2027-01-05",
+      published: "2027-01-22", modified: "2027-01-22",
       intro: [
         "Picture a provider based near Dandenong with two support workers who have free hours on weekday mornings. That is a clear reason to advertise. \"We'd like more participants\" is not, because it gives you no way to choose the searches, the suburbs or the budget.",
         "This guide walks through a small, careful Google Ads campaign for a local NDIS provider, from choosing the support to deciding whether the enquiries were worth the money.",
@@ -3914,7 +3914,7 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-06",
+    date: "2027-01-23",
     category: "Trades",
     excerpt: "SEO for plumbers on the Mornington Peninsula: choosing a home patch, pages for tanks, holiday houses and hot water, preparing for summer, earning local links and tracking which towns bring work.",
     guide: {
@@ -3922,7 +3922,7 @@ export const guideQueue: ScheduledGuide[] = [
       seoTitle: "Plumber SEO: getting found from Mount Eliza to Rosebud",
       path: "/blog/seo-plumbers-mornington-peninsula",
       description: "SEO for plumbers on the Mornington Peninsula: choose a home patch, build pages for local jobs, prepare for summer and track which towns bring work.",
-      published: "2027-01-06", modified: "2027-01-06",
+      published: "2027-01-23", modified: "2027-01-23",
       intro: [
         "In January, a plumber on the peninsula can spend as long in traffic as on the tools. A blocked drain in Mount Eliza and a hot water problem in Rosebud might look close on a list of jobs, but the afternoon says otherwise. Your SEO should reflect that. Being found everywhere is less useful than being found where you can turn up.",
         "This guide covers how to pick that area, which pages to build for peninsula plumbing work and what to do before each busy season.",
@@ -3959,14 +3959,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-07",
+    date: "2027-01-24",
     category: "NDIS & allied health",
     excerpt: "Marketing for chiropractors on the Mornington Peninsula: a clear first-visit page, towns and travel, visitors and locals, wording under Ahpra's guidelines, community talks and a monthly check.",
     guide: {
       title: "Marketing for chiropractors on the Mornington Peninsula: being easy to find and choose",
       path: "/blog/marketing-chiropractors-mornington-peninsula",
       description: "Marketing for chiropractors on the Mornington Peninsula: first-visit information, towns and travel, Ahpra's rules, community links and measuring.",
-      published: "2027-01-07", modified: "2027-01-07",
+      published: "2027-01-24", modified: "2027-01-24",
       intro: [
         "Two kinds of people look for a chiropractor on the Mornington Peninsula. One lives here and may stay with the same clinic for years. The other is on holiday in Dromana, has slept on a strange mattress and wants an appointment before the weekend. Your marketing has to help both without promising either of them too much.",
         "This guide covers the information those people look for, how to handle several towns and how to stay within the advertising rules for registered health practitioners.",
@@ -4003,14 +4003,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-08",
+    date: "2027-01-25",
     category: "Trades",
     excerpt: "Website for landscapers in Mornington: leading with finished gardens, project pages, coastal planting knowledge, a design and construction process, quote forms that save visits and care after launch.",
     guide: {
       title: "Website for landscapers in Mornington: projects, plants and quote requests",
       path: "/blog/website-landscapers-mornington",
       description: "Website for landscapers in Mornington: project pages, coastal planting knowledge, a clear process and quote forms that save wasted site visits.",
-      published: "2027-01-08", modified: "2027-01-08",
+      published: "2027-01-25", modified: "2027-01-25",
       intro: [
         "A landscaper's best work is usually behind a fence. The neighbours might see it, and perhaps a few friends at a barbecue, but the next customer won't unless you show them. That makes your website closer to an open garden than a brochure.",
         "This guide covers how to build a website around finished gardens in and near Mornington, and how to turn someone admiring a photo into a quote request you're glad to receive.",
@@ -4047,7 +4047,7 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-09",
+    date: "2027-01-26",
     category: "NDIS & allied health",
     excerpt: "SEO for NDIS providers in Frankston: writing in participants' words, a page for each support, Google Maps rules for mobile teams, plain English and accessible pages, local proof and useful measures.",
     guide: {
@@ -4055,7 +4055,7 @@ export const guideQueue: ScheduledGuide[] = [
       seoTitle: "NDIS provider SEO: service pages, Google Maps and plain English",
       path: "/blog/seo-ndis-providers-frankston",
       description: "SEO for NDIS providers in Frankston: pages in participants' words, Google Maps for mobile teams, plain English, local proof and useful measures.",
-      published: "2027-01-09", modified: "2027-01-09",
+      published: "2027-01-26", modified: "2027-01-26",
       intro: [
         "Search for almost any NDIS support and you'll see the same phrases: \"person-centred\", \"empowering\", \"choice and control\". They may all be true, but they don't tell a parent in Frankston North whether someone can help their teenager catch the bus. They don't tell Google much either.",
         "SEO for a local provider begins with saying exactly what you do. This guide covers the words, pages and Google profile that help people around Frankston find you, without turning your website into a list of keywords.",
@@ -4098,14 +4098,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-10",
+    date: "2027-01-27",
     category: "Trades",
     excerpt: "Google Ads for fencing companies in Frankston: which fence jobs to advertise, minimum job sizes, storm damage, boundary fence questions, negative keywords, quick quoting and judging results by metres sold.",
     guide: {
       title: "Google Ads for fencing companies in Frankston: local targeting and quotes worth giving",
       path: "/blog/google-ads-fencing-companies-frankston",
       description: "Google Ads for fencing companies in Frankston: jobs to advertise, minimum sizes, storm damage, negative keywords and quotes worth giving.",
-      published: "2027-01-10", modified: "2027-01-10",
+      published: "2027-01-27", modified: "2027-01-27",
       intro: [
         "Fencing has a quoting problem. One enquiry is for 40 metres of timber paling in Langwarrin. The next is for a single loose picket. Both might come from the same Google ad, both cost you a click and both can take an hour if you drive out to look.",
         "A good campaign brings fewer of the second kind. This guide covers how a Frankston fencing company can choose the jobs it advertises, filter enquiries before the site visit and work out which ads are paying.",
@@ -4142,14 +4142,14 @@ export const guideQueue: ScheduledGuide[] = [
     },
   },
   {
-    date: "2027-01-11",
+    date: "2027-01-28",
     category: "NDIS & allied health",
     excerpt: "Exercise physiology marketing in Dandenong: explaining the profession, separate paths for clients, GPs and case managers, languages, work injury reports, honest wording and a simple referral record.",
     guide: {
       title: "Exercise physiology marketing in Dandenong: reaching clients, GPs and case managers",
       path: "/blog/exercise-physiology-marketing-dandenong",
       description: "Exercise physiology marketing in Dandenong: explain what you do, help GPs and case managers refer, offer languages and track where clients come from.",
-      published: "2027-01-11", modified: "2027-01-11",
+      published: "2027-01-28", modified: "2027-01-28",
       intro: [
         "Ask ten people in Dandenong what an exercise physiologist does and you'll probably hear \"personal trainer\" or \"physio\" from most of them. That's the first marketing job for any practice: helping people understand the profession before asking them to book.",
         "The second is recognising that the person who chooses you often isn't the person you'll treat. This guide looks at both, with clients, GPs and case managers each getting what they need.",
